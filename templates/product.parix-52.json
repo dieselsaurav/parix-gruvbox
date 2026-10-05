@@ -51,7 +51,9 @@
         "cta_label": "Pre-order now",
         "cta2_label": "See what makes it different",
         "cta2_link": "#p52-low-profile",
-        "color_scheme": "scheme-3"
+        "color_scheme": "scheme-3",
+        "image": "shopify://shop_images/parix-52-render-assembled.png",
+        "media_caption": "Engineering render, v0.4 case. Photos of the first unit follow in October."
       }
     },
     "bar": {
@@ -160,7 +162,9 @@
         "cta_label": "",
         "cta_link": "",
         "padding_top": 72,
-        "padding_bottom": 72
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-52-render-exploded.png",
+        "media_caption": "Engineering render: shell, board, 3000 mAh cell, plate, tenting magnets"
       }
     },
     "specs": {

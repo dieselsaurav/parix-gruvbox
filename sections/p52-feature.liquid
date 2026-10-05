@@ -15,6 +15,7 @@
           {{ 'product-2' | placeholder_svg_tag: 'placeholder-svg' }}
           {%- if section.settings.shot_note != blank -%}<span class="p52-feature__shot">SHOT: {{ section.settings.shot_note | escape }}</span>{%- endif -%}
         {%- endif -%}
+        {%- if section.settings.media_caption != blank and section.settings.image != blank -%}<span class="p52-feature__shot">{{ section.settings.media_caption | escape }}</span>{%- endif -%}
       </div>
       <div class="p52-feature__copy{% if section.settings.full_bleed %} page-width{% endif %}">
         {%- if section.settings.eyebrow != blank -%}<span class="p52-eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
@@ -41,6 +42,7 @@
     { "type": "image_picker", "id": "image", "label": "Image" },
     { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
     { "type": "text", "id": "shot_note", "label": "Placeholder shot note (shown until an image is set)" },
+    { "type": "text", "id": "media_caption", "label": "Caption over the image (e.g. Engineering render)" },
     { "type": "select", "id": "media_position", "options": [ { "value": "left", "label": "Left" }, { "value": "right", "label": "Right" } ], "default": "left", "label": "Media position (desktop)" },
     { "type": "checkbox", "id": "full_bleed", "default": false, "label": "Full-bleed media with centred copy" },
     { "type": "text", "id": "cta_label", "label": "Link label" },

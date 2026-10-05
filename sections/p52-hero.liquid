@@ -43,6 +43,7 @@
       {{ 'product-1' | placeholder_svg_tag: 'placeholder-svg' }}
       <span class="p52-feature__shot">SHOT: hero — both halves, top-down, tented, RGB on, OLEDs lit</span>
     {%- endif -%}
+    {%- if section.settings.media_caption != blank -%}<span class="p52-feature__shot">{{ section.settings.media_caption | escape }}</span>{%- endif -%}
   </div>
 </section>
 {% schema %}
@@ -63,6 +64,7 @@
     { "type": "text", "id": "cta2_label", "default": "See what makes it different", "label": "Secondary button label" },
     { "type": "url", "id": "cta2_link", "label": "Secondary button link" },
     { "type": "image_picker", "id": "image", "label": "Hero image (falls back to product image, then placeholder)" },
+    { "type": "text", "id": "media_caption", "label": "Media caption (e.g. Engineering render)" },
     { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme" }
   ],
   "blocks": [
