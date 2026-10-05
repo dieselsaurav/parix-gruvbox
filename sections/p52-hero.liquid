@@ -36,7 +36,8 @@
   </div>
   <div class="p52-hero__media">
     {%- if section.settings.image != blank -%}
-      {{ section.settings.image | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 2000, 2400', alt: section.settings.image.alt | default: product.title }}
+      {%- assign hero_alt = section.settings.image.alt | default: product.title -%}
+      {{ section.settings.image | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 2000, 2400', alt: hero_alt }}
     {%- elsif product.featured_image != blank -%}
       {{ product.featured_image | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 2000, 2400' }}
     {%- else -%}

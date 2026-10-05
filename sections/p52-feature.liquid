@@ -10,7 +10,8 @@
         {%- if section.settings.video_url != blank -%}
           <video autoplay muted loop playsinline preload="metadata" poster="{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1500 }}{% endif %}"><source src="{{ section.settings.video_url }}" type="video/mp4"></video>
         {%- elsif section.settings.image != blank -%}
-          {{ section.settings.image | image_url: width: 1800 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600, 900, 1200, 1800', alt: section.settings.image.alt | default: section.settings.heading | strip_html }}
+          {%- assign media_alt = section.settings.image.alt | default: section.settings.heading | strip_html -%}
+          {{ section.settings.image | image_url: width: 1800 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600, 900, 1200, 1800', alt: media_alt }}
         {%- else -%}
           {{ 'product-2' | placeholder_svg_tag: 'placeholder-svg' }}
           {%- if section.settings.shot_note != blank -%}<span class="p52-feature__shot">SHOT: {{ section.settings.shot_note | escape }}</span>{%- endif -%}
