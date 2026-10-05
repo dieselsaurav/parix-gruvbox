@@ -80,9 +80,10 @@
 .p52-family__price { font-family: var(--font-mono-family); font-size: 1.4rem; margin-bottom: 1.6rem; display: block; }
 
 /* Buy block: option cards instead of pills (scoped to the p52 template's buy section) */
-[id$="__buy"] .product-form__input--pill { max-width: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 0 0 2.4rem; }
+[id$="__buy"] .product-form__input--pill { max-width: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0 0 2.4rem; }
+@media screen and (max-width: 749px) { [id$="__buy"] .product-form__input--pill { grid-template-columns: 1fr; } }
 [id$="__buy"] .product-form__input--pill .form__label { grid-column: 1 / -1; margin: 0 0 0.4rem; font-family: var(--font-mono-family); font-size: 1.2rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(var(--color-foreground), 0.6); }
-[id$="__buy"] .product-form__input--pill input[type='radio'] + label { display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; margin: 0; padding: 1.4rem 1.6rem; min-height: 8.4rem; text-align: left; letter-spacing: 0; font-family: var(--font-mono-family); font-size: 1.4rem; font-weight: 600; line-height: 1.3; border: 1px solid rgba(var(--color-foreground), 0.22); border-radius: 0.6rem; background: rgba(var(--color-foreground), 0.03); transition: border-color var(--duration-short) ease, background var(--duration-short) ease; }
+[id$="__buy"] .product-form__input--pill input[type='radio'] + label { display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; margin: 0; padding: 1.4rem 1.6rem; min-height: 11.5rem; height: 100%; box-sizing: border-box; text-align: left; letter-spacing: 0; font-family: var(--font-mono-family); font-size: 1.4rem; font-weight: 600; line-height: 1.3; border: 1px solid rgba(var(--color-foreground), 0.22); border-radius: 0.6rem; background: rgba(var(--color-foreground), 0.03); transition: border-color var(--duration-short) ease, background var(--duration-short) ease; }
 [id$="__buy"] .product-form__input--pill input[type='radio'] + label::before { content: none; }
 [id$="__buy"] .product-form__input--pill input[type='radio'] + label::after { content: ''; font-family: var(--font-prose-family); font-size: 1.3rem; font-weight: 400; line-height: 1.45; color: rgba(var(--color-foreground), 0.68); }
 [id$="__buy"] .product-form__input--pill input[type='radio'] + label:hover { border-color: rgba(var(--color-foreground), 0.6); }
