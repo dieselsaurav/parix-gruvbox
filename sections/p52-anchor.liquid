@@ -1,0 +1,6 @@
+<div id="{{ section.settings.anchor_id | default: 'p52-buy' }}" aria-hidden="true"></div>
+{% schema %}
+{ "name": "P52 Anchor", "tag": "div", "enabled_on": { "templates": ["product"] },
+  "settings": [ { "type": "text", "id": "anchor_id", "default": "p52-buy", "label": "Anchor id" } ],
+  "presets": [ { "name": "P52 Anchor" } ] }
+{% endschema %}

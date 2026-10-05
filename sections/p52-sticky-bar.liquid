@@ -1,0 +1,34 @@
+{{ 'section-p52.css' | asset_url | stylesheet_tag }}
+{%- assign variant = product.selected_or_first_available_variant -%}
+<div id="p52-bar" class="p52-bar color-{{ section.settings.color_scheme }} gradient" aria-hidden="true">
+  <div class="page-width p52-bar__inner">
+    <span class="p52-bar__name">{{ product.title | split: '–' | first | strip }}</span>
+    <span class="p52-bar__price">{{ variant.price | money }}</span>
+    <a href="{{ section.settings.cta_link | default: '#p52-buy' }}" class="button button--primary">{{ section.settings.cta_label | escape }}</a>
+  </div>
+</div>
+<script>
+  (function () {
+    var bar = document.getElementById('p52-bar');
+    var hero = document.getElementById('p52-hero');
+    var buy = document.getElementById('p52-buy');
+    if (!bar || !hero) return;
+    var heroGone = false, buyVisible = false;
+    function update() { var show = heroGone && !buyVisible; bar.classList.toggle('is-visible', show); bar.setAttribute('aria-hidden', show ? 'false' : 'true'); }
+    new IntersectionObserver(function (e) { heroGone = !e[0].isIntersecting; update(); }, { threshold: 0 }).observe(hero);
+    if (buy) new IntersectionObserver(function (e) { buyVisible = e[0].isIntersecting; update(); }, { threshold: 0.2 }).observe(buy);
+  })();
+</script>
+{% schema %}
+{
+  "name": "P52 Sticky buy bar",
+  "tag": "aside",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "text", "id": "cta_label", "default": "Join the waitlist", "label": "Button label" },
+    { "type": "url", "id": "cta_link", "label": "Button link (default: buy block)" },
+    { "type": "color_scheme", "id": "color_scheme", "default": "scheme-2", "label": "Color scheme" }
+  ],
+  "presets": [ { "name": "P52 Sticky buy bar" } ]
+}
+{% endschema %}

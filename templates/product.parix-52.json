@@ -1,0 +1,527 @@
+{
+  "sections": {
+    "hero": {
+      "type": "p52-hero",
+      "blocks": {
+        "b1": {
+          "type": "bullet",
+          "settings": {
+            "text": "52 keys, columnar"
+          }
+        },
+        "b2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Wireless, a battery in each half"
+          }
+        },
+        "b3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Kailh Choc low profile, hot-swap"
+          }
+        },
+        "b4": {
+          "type": "bullet",
+          "settings": {
+            "text": "Per-key RGB and dual OLED"
+          }
+        },
+        "b5": {
+          "type": "bullet",
+          "settings": {
+            "text": "Magnetic tenting, standard"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "b5"
+      ],
+      "settings": {
+        "eyebrow": "~/parix/parix-52",
+        "heading": "Build a keyboard that fits <strong>your hands</strong>, not the other way round.",
+        "heading_size": "h0",
+        "subtext": "<p>The Parix 52 is our own design. A 52-key wireless split, low profile, with per-key RGB, two displays and magnetic tenting, all standard. Hand-built in Bengaluru.</p>",
+        "show_price": true,
+        "price_note": "Everything included. No optional extras.",
+        "cta_label": "Join the waitlist",
+        "cta2_label": "See what makes it different",
+        "cta2_link": "#p52-low-profile",
+        "color_scheme": "scheme-3"
+      }
+    },
+    "bar": {
+      "type": "p52-sticky-bar",
+      "settings": {
+        "cta_label": "Join the waitlist",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "f1": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-low-profile",
+        "eyebrow": "01 / low profile",
+        "heading": "Half the travel. <strong>None of the reach.</strong>",
+        "text": "<p>Kailh Choc switches sit a few millimetres above the desk. Shorter travel means your fingers move less on every keystroke, and after a week most people stop wanting to go back.</p><p>Fifty-two keys in six columns and four rows per half, plus two thumb keys, spaced the way a hand actually rests.</p>",
+        "shot_note": "side profile at desk height, hand resting, shows thinness",
+        "media_position": "left",
+        "full_bleed": false,
+        "color_scheme": "scheme-1",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "f2": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-wireless",
+        "eyebrow": "02 / wireless",
+        "heading": "Two halves. <strong>No cable between them.</strong>",
+        "text": "<p>Each half carries its own 1000 mAh battery and talks over Bluetooth, to your laptop and to each other. Charge over USB-C. Pair once, then forget about it.</p><p>Up to five devices remembered. Switch between the laptop and the desktop from the keyboard.</p>",
+        "shot_note": "both halves apart on a desk, laptop between them, no cables",
+        "media_position": "right",
+        "full_bleed": true,
+        "color_scheme": "scheme-3",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "f3": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-light",
+        "eyebrow": "03 / light and display",
+        "heading": "<strong>It glows.</strong> And it tells you things.",
+        "text": "<p>Per-key RGB under every switch, and an OLED on each half. Use them for the layer you're on, battery level, which device you're paired to, or nothing at all. All of it is yours to change.</p>",
+        "shot_note": "close-up at night, RGB on, OLED showing layer and battery",
+        "media_position": "left",
+        "full_bleed": false,
+        "color_scheme": "scheme-1",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "f4": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-tenting",
+        "eyebrow": "04 / tenting",
+        "heading": "Tenting that <strong>snaps on.</strong>",
+        "text": "<p>Magnets in the plate, magnets in the tenting bars. Lift each half to the angle your wrists want, or lay them flat for travel. No screws, no legs to fold, no accessory to buy later. The bars ship in the box.</p>",
+        "shot_note": "tenting bar snapping onto the underside, hand holding half at angle",
+        "media_position": "right",
+        "full_bleed": false,
+        "color_scheme": "scheme-2",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "f5": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-firmware",
+        "eyebrow": "05 / firmware",
+        "heading": "Change any key. <strong>In a browser. Live.</strong>",
+        "text": "<p>The Parix 52 runs ZMK, with ZMK Studio for live remapping. Open a tab, click a key, pick what it does, and it changes on the board while you watch. No flashing, nothing to install.</p><p>Layers, home-row mods, combos, macros. Start with our layout and make it yours. We'll help with the first one.</p>",
+        "shot_note": "screen recording of ZMK Studio remapping a key, board in frame",
+        "media_position": "left",
+        "full_bleed": false,
+        "color_scheme": "scheme-1",
+        "cta_label": "Read the keymap and firmware guide",
+        "cta_link": "/pages/firmware",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "f6": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-choices",
+        "eyebrow": "06 / your build",
+        "heading": "Three choices. <strong>Then it's built for you.</strong>",
+        "text": "<p>Pick your switch: Red Pro linear, smooth and quiet, or Robin clicky, light with a crisp click. Pick white or black keycaps. Pick a white or black case. Every switch is hot-swappable, so you can change your mind later without a soldering iron.</p>",
+        "shot_note": "flat lay: both switch types, both keycap colours, both case shells",
+        "media_position": "right",
+        "full_bleed": false,
+        "color_scheme": "scheme-3",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "specs": {
+      "type": "p52-specs",
+      "blocks": {
+        "s1": {
+          "type": "row",
+          "settings": {
+            "label": "Keys",
+            "value": "52 (26 per half). 6 columns × 4 rows + 2 thumb keys per half"
+          }
+        },
+        "s2": {
+          "type": "row",
+          "settings": {
+            "label": "Layout",
+            "value": "Columnar stagger, split, Voyager-style spacing"
+          }
+        },
+        "s3": {
+          "type": "row",
+          "settings": {
+            "label": "Switches",
+            "value": "Kailh Choc v1, hot-swappable. Red Pro linear or Robin clicky"
+          }
+        },
+        "s4": {
+          "type": "row",
+          "settings": {
+            "label": "Keycaps",
+            "value": "Chosfox low-profile blanks, white or black. 48 × 1u, 2 homing, 2 × 1.5u"
+          }
+        },
+        "s5": {
+          "type": "row",
+          "settings": {
+            "label": "Controllers",
+            "value": "Pro Micro nRF52840, one per half"
+          }
+        },
+        "s6": {
+          "type": "row",
+          "settings": {
+            "label": "Connectivity",
+            "value": "Bluetooth 5, up to 5 paired devices. USB-C for charging and wired use"
+          }
+        },
+        "s7": {
+          "type": "row",
+          "settings": {
+            "label": "Battery",
+            "value": "1000 mAh per half, USB-C charging"
+          }
+        },
+        "s8": {
+          "type": "row",
+          "settings": {
+            "label": "Lighting",
+            "value": "Per-key RGB (SK6812 MINI-E), 52 LEDs"
+          }
+        },
+        "s9": {
+          "type": "row",
+          "settings": {
+            "label": "Displays",
+            "value": "OLED on each half"
+          }
+        },
+        "s10": {
+          "type": "row",
+          "settings": {
+            "label": "Tenting",
+            "value": "Magnetic tenting bars, included"
+          }
+        },
+        "s11": {
+          "type": "row",
+          "settings": {
+            "label": "Case",
+            "value": "3D-printed matte PLA, 100% infill, white or black"
+          }
+        },
+        "s12": {
+          "type": "row",
+          "settings": {
+            "label": "Firmware",
+            "value": "ZMK, open source. Live remapping with ZMK Studio"
+          }
+        },
+        "s13": {
+          "type": "row",
+          "settings": {
+            "label": "Made",
+            "value": "Designed and hand-built in Bengaluru"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "settings": {
+        "eyebrow": "cat specs.txt",
+        "heading": "Specifications",
+        "color_scheme": "scheme-3",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "box": {
+      "type": "p52-box",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "item": "Parix 52, both halves, assembled and tested"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "item": "Your switches and keycaps, fitted"
+          }
+        },
+        "i3": {
+          "type": "item",
+          "settings": {
+            "item": "Magnetic tenting bars, one pair"
+          }
+        },
+        "i4": {
+          "type": "item",
+          "settings": {
+            "item": "USB-C cable"
+          }
+        },
+        "i5": {
+          "type": "item",
+          "settings": {
+            "item": "Spare switches and a keycap puller"
+          }
+        },
+        "i6": {
+          "type": "item",
+          "settings": {
+            "item": "Link to your keymap and the firmware guide"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5",
+        "i6"
+      ],
+      "settings": {
+        "eyebrow": "ls ./box",
+        "heading": "What's in the box",
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "family": {
+      "type": "p52-family",
+      "blocks": {
+        "c1": {
+          "type": "card",
+          "settings": {
+            "title": "Corne Choc",
+            "keys": "42 keys · wireless · Choc",
+            "text": "The board most of our customers start on. Fewer keys, more layers, very portable."
+          }
+        },
+        "c2": {
+          "type": "card",
+          "settings": {
+            "title": "Parix 52",
+            "keys": "52 keys · wireless · Choc · RGB · OLED · tenting",
+            "text": "Our own design. A number row's worth of extra keys, everything built in, nothing to add later."
+          }
+        },
+        "c3": {
+          "type": "card",
+          "settings": {
+            "title": "Sofle Choc",
+            "keys": "58 keys · wireless · Choc",
+            "text": "The easiest move from a full-size board. A full number row and the most keys we make."
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "settings": {
+        "eyebrow": "tree ./keyboards",
+        "heading": "Comes from a family",
+        "text": "<p>Every Parix board is the right one for someone. Here is how the Parix 52 sits next to the boards it grew out of.</p>",
+        "color_scheme": "scheme-2",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "q1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When will it ship?",
+            "icon": "none",
+            "row_content": "<p>The first batch is built ahead of orders. Dispatch timing is shown at checkout and confirmed by email when you order.</p>"
+          }
+        },
+        "q2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "I've never used a split keyboard. Will I manage?",
+            "icon": "none",
+            "row_content": "<p>Most people are back to normal speed within one to two weeks. We send a starter layout and a short guide, and you can ask us anything on Instagram or by email.</p>"
+          }
+        },
+        "q3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I change switches later?",
+            "icon": "none",
+            "row_content": "<p>Yes. Every socket is hot-swappable. Pull a switch, push in another. No soldering.</p>"
+          }
+        },
+        "q4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does it work with Mac, Windows and Linux?",
+            "icon": "none",
+            "row_content": "<p>Yes. It's a standard Bluetooth keyboard to the computer. The layout lives on the board, so it's the same on every machine.</p>"
+          }
+        },
+        "q5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if something goes wrong?",
+            "icon": "none",
+            "row_content": "<p>Message us. We built it, so we can fix it. Repairs are done in the same workshop that made your board.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5"
+      ],
+      "settings": {
+        "caption": "man parix-52",
+        "heading": "Questions",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "color_scheme": "scheme-1",
+        "container_color_scheme": "scheme-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "buy": {
+      "type": "main-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "none"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Built in Bengaluru. Questions before you order? Email us or DM @parix_in and we'll tell you honestly whether this is the right board for you.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "variant_picker",
+        "buy_buttons",
+        "text"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-2",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "buy_anchor": {
+      "type": "p52-anchor",
+      "settings": {
+        "anchor_id": "p52-buy"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "bar",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "specs",
+    "box",
+    "family",
+    "faq",
+    "buy_anchor",
+    "buy"
+  ]
+}
