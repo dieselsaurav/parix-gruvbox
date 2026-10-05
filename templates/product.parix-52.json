@@ -6,9 +6,9 @@
       "block_order": [],
       "settings": {
         "eyebrow": "Our own design",
-        "heading": "Parix 52. <strong>Everything on the board.</strong>",
+        "heading": "Parix 52. <strong>Shaped to your hands.</strong>",
         "heading_size": "h0",
-        "subtext": "<p>A 52-key wireless low-profile split keyboard. Tented, with a trackpad built in.</p>",
+        "subtext": "<p>A wireless split keyboard with a trackpad built in. Fifty-two keys, tented, lit, designed and built in Bengaluru.</p>",
         "show_price": true,
         "price_note": "Everything included. Pre-order; first batch ships November 2026.",
         "cta_label": "Pre-order",
@@ -32,7 +32,7 @@
         "anchor": "p52-layout",
         "eyebrow": "01 / layout",
         "heading": "Fifty-two keys. <strong>Nothing out of reach.</strong>",
-        "text": "<p>Six columns, four rows and two thumb keys per half, staggered to follow your fingers rather than a typewriter's. The number row stays. Your pinkies reach less; your wrists stay straighter.</p><p>The keys sit at the ZSA Voyager's positions and 19.05 mm pitch, on Kailh Choc v2 low-profile switches: short travel, nothing cramped.</p>",
+        "text": "<p>A laptop keyboard is one flat slab with the rows shifted sideways, a shape left over from typewriters. The Parix 52 is two halves, each with six columns, four rows and two thumb keys, staggered to the length of your own fingers. Numbers, symbols and arrows all sit under your hands. Your pinkies stretch less and your wrists stay straight.</p><p>Kailh Choc v2 low-profile switches underneath: short travel, a light press, nothing cramped.</p>",
         "shot_note": "Top-down, one half, hand at rest with fingers on home row; the column stagger and the two thumb keys must read at a glance.",
         "media_position": "left",
         "full_bleed": false,
@@ -49,7 +49,7 @@
         "anchor": "p52-wireless",
         "eyebrow": "03 / wireless and tenting",
         "heading": "Each half goes <strong>where your hand is.</strong>",
-        "text": "<p>No cable between the halves, none needed to the computer. Bluetooth to your machines, switch between them from the board, USB-C to charge. Set the halves a shoulder's width apart and your wrists sit straighter.</p><p>The 10° tenting bar holds on with magnets: on for the desk, off for the bag. It's in the box, printed to match your case.</p>",
+        "text": "<p>No cable between the halves, none needed to the computer. Bluetooth to your machines, switch between them from the board, USB-C to charge. Set the halves a shoulder's width apart and your shoulders open up; your wrists stop bending inward the way they do on a single slab.</p><p>The 10° tenting bar holds on with magnets: on for the desk, off for the bag. It's in the box, printed to match your case.</p>",
         "shot_note": "Wide, both halves a shoulder apart with the laptop between them, tenting bars on, no cable anywhere in frame.",
         "media_position": "left",
         "full_bleed": true,
@@ -144,7 +144,7 @@
           "type": "row",
           "settings": {
             "label": "Layout",
-            "value": "ZSA Voyager key positions and column stagger, 19.05 mm pitch, thumbs angled 28.6°"
+            "value": "Column stagger with two thumb keys per half, 19.05 mm pitch, thumbs angled 28.6°"
           }
         },
         "s3": {
