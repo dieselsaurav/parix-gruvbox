@@ -345,7 +345,8 @@
           "settings": {
             "title": "Corne Choc",
             "keys": "42 keys · wireless · Choc",
-            "text": "The board most of our customers start on. Fewer keys, more layers, very portable."
+            "text": "The board most of our customers start on. Fewer keys, more layers, very portable.",
+            "product": "corne-choc-wireless-custom-low-profile-split-keyboard"
           }
         },
         "c2": {
@@ -353,7 +354,8 @@
           "settings": {
             "title": "Parix 52",
             "keys": "52 keys · wireless · Choc · RGB · OLED · tenting",
-            "text": "Our own design. A number row's worth of extra keys, everything built in, nothing to add later."
+            "text": "Our own design. A number row's worth of extra keys, everything built in, nothing to add later.",
+            "product": "parix-52-wireless-low-profile-split-keyboard"
           }
         },
         "c3": {
@@ -361,7 +363,8 @@
           "settings": {
             "title": "Sofle Choc",
             "keys": "58 keys · wireless · Choc",
-            "text": "The easiest move from a full-size board. A full number row and the most keys we make."
+            "text": "The easiest move from a full-size board. A full number row and the most keys we make.",
+            "product": "sofle-choc-58-key-low-profile-split-keyboard"
           }
         }
       },
