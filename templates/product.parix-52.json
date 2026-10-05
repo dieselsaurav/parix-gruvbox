@@ -18,13 +18,13 @@
         "b3": {
           "type": "bullet",
           "settings": {
-            "text": "Kailh Choc low profile, hot-swap"
+            "text": "Kailh Choc v2 low profile, hot-swap"
           }
         },
         "b4": {
           "type": "bullet",
           "settings": {
-            "text": "Per-key RGB and an OLED display"
+            "text": "Per-key RGB, OLED, and a trackpad"
           }
         },
         "b5": {
@@ -45,7 +45,7 @@
         "eyebrow": "~/parix/parix-52",
         "heading": "Build a keyboard that fits <strong>your hands</strong>, not the other way round.",
         "heading_size": "h0",
-        "subtext": "<p>The Parix 52 is our own design. The ZSA Voyager's layout, built wireless, with per-key RGB, a display and magnetic tenting, all standard. Hand-built in Bengaluru.</p>",
+        "subtext": "<p>The Parix 52 is our own design. The ZSA Voyager's layout, built wireless, with per-key RGB, a display, a trackpad and magnetic tenting, all standard. Hand-built in Bengaluru.</p>",
         "show_price": true,
         "price_note": "Everything included. No optional extras.",
         "cta_label": "Join the waitlist",
@@ -84,7 +84,7 @@
         "anchor": "p52-wireless",
         "eyebrow": "02 / wireless",
         "heading": "Two halves. <strong>No cable between them.</strong>",
-        "text": "<p>Each half carries its own flat lithium cell and a hard power switch, and talks over Bluetooth to your computer and to the other half. Charge over USB-C. Pair once, then forget about it.</p><p>Up to five devices remembered. The lights are the battery's biggest customer: with them off a charge lasts months, with them on expect to charge daily. You decide.</p>",
+        "text": "<p>Each half carries its own 3000 mAh cell and a hard power switch, and talks over Bluetooth to your computer and to the other half. Charge over USB-C. Pair once, then forget about it.</p><p>Up to five devices remembered. The lights are the battery's biggest customer: with them off a charge lasts months, with them on expect to charge every day or two. You decide.</p>",
         "shot_note": "both halves apart on a desk, laptop between them, no cables",
         "media_position": "right",
         "full_bleed": true,
@@ -101,7 +101,7 @@
         "anchor": "p52-light",
         "eyebrow": "03 / light and display",
         "heading": "<strong>It glows.</strong> And it tells you things.",
-        "text": "<p>Twenty-six RGB LEDs per half, one under every switch, shining up through the key. An OLED shows the layer you're on, battery level, or which device you're paired to. All of it is yours to change, or to switch off.</p>",
+        "text": "<p>Twenty-six RGB LEDs per half, one under every switch, shining up through the key. The OLED on the left half shows the layer you're on, battery level, or which device you're paired to. All of it is yours to change, or to switch off.</p>",
         "shot_note": "close-up at night, RGB on, OLED showing layer and battery",
         "media_position": "left",
         "full_bleed": false,
@@ -118,7 +118,7 @@
         "anchor": "p52-tenting",
         "eyebrow": "04 / tenting",
         "heading": "Tenting that <strong>snaps on.</strong>",
-        "text": "<p>Two magnets in each half, two in the tenting bar. Lift the inner edge to the angle your wrists want, or lay the halves flat for travel. No screws, no legs to fold, no accessory to buy later. The bar ships in the box, and it's printed in the same colour as your case.</p>",
+        "text": "<p>Two magnets in each half, two in the tenting bar. The bar lifts the inner edge to 10 degrees, the angle most wrists settle at, and comes off in a second when you want the halves flat for travel. No screws, no legs to fold, nothing to buy later. It ships in the box, printed to match your case.</p>",
         "shot_note": "tenting bar snapping onto the underside, hand holding half at angle",
         "media_position": "right",
         "full_bleed": false,
@@ -133,7 +133,7 @@
       "type": "p52-feature",
       "settings": {
         "anchor": "p52-firmware",
-        "eyebrow": "05 / firmware",
+        "eyebrow": "06 / firmware",
         "heading": "Change any key. <strong>In a browser. Live.</strong>",
         "text": "<p>The Parix 52 runs ZMK, with ZMK Studio for live remapping. Open a tab, click a key, pick what it does, and it changes on the board while you watch. No flashing, nothing to install.</p><p>Layers, home-row mods, combos, macros. Start with our layout and make it yours. We'll help with the first one.</p>",
         "shot_note": "screen recording of ZMK Studio remapping a key, board in frame",
@@ -150,9 +150,9 @@
       "type": "p52-feature",
       "settings": {
         "anchor": "p52-choices",
-        "eyebrow": "06 / your build",
+        "eyebrow": "07 / your build",
         "heading": "Three choices. <strong>Then it's built for you.</strong>",
-        "text": "<p>Pick your switch: Red Pro linear, smooth and quiet, or Robin clicky, light with a crisp click. Pick white or black keycaps. Pick a white or black case. Every switch is hot-swappable, so you can change your mind later without a soldering iron.</p>",
+        "text": "<p>Pick your switch feel: linear or tactile, both Kailh Choc v2. Pick white or black keycaps. Pick a white or black case. Every switch is hot-swappable, so you can change your mind later without a soldering iron.</p>",
         "shot_note": "flat lay: both switch types, both keycap colours, both case shells",
         "media_position": "right",
         "full_bleed": false,
@@ -184,80 +184,87 @@
           "type": "row",
           "settings": {
             "label": "Switches",
-            "value": "Kailh Choc low profile, hot-swappable"
+            "value": "Kailh Choc v2 (PG1353) low profile, hot-swappable"
           }
         },
         "s4": {
           "type": "row",
           "settings": {
             "label": "Keycaps",
-            "value": "Low-profile, white or black"
+            "value": "Low-profile MX-stem keycaps, 18 × 18 mm, white or black"
           }
         },
         "s5": {
+          "type": "row",
+          "settings": {
+            "label": "Trackpad",
+            "value": "Cirque 40 mm, right half, inner edge"
+          }
+        },
+        "s6": {
           "type": "row",
           "settings": {
             "label": "Controllers",
             "value": "nRF52840 (nice!nano class), one per half, socketed"
           }
         },
-        "s6": {
+        "s7": {
           "type": "row",
           "settings": {
             "label": "Connectivity",
             "value": "Bluetooth, up to 5 paired devices. USB-C on each half for charging and wired use"
           }
         },
-        "s7": {
+        "s8": {
           "type": "row",
           "settings": {
             "label": "Battery",
-            "value": "Flat lithium cell in each half, hard power switch, USB-C charging"
+            "value": "3000 mAh lithium cell in each half, hard power switch, USB-C charging"
           }
         },
-        "s8": {
+        "s9": {
           "type": "row",
           "settings": {
             "label": "Lighting",
             "value": "Per-key RGB, 26 LEDs per half, north-facing. Brightness capped in firmware"
           }
         },
-        "s9": {
-          "type": "row",
-          "settings": {
-            "label": "Display",
-            "value": "OLED, 0.91 inch"
-          }
-        },
         "s10": {
           "type": "row",
           "settings": {
-            "label": "Tenting",
-            "value": "Magnetic tenting bar, included. Two Ø8 mm magnets per half. Rubber feet"
+            "label": "Display",
+            "value": "OLED, 0.91 inch, left half"
           }
         },
         "s11": {
+          "type": "row",
+          "settings": {
+            "label": "Tenting",
+            "value": "Magnetic 10° tenting bar, included. Two Ø8 mm magnets per half. Rubber feet"
+          }
+        },
+        "s12": {
           "type": "row",
           "settings": {
             "label": "Case",
             "value": "3D-printed PLA shell and plate, M2 brass inserts, white or black"
           }
         },
-        "s12": {
+        "s13": {
           "type": "row",
           "settings": {
             "label": "Size",
             "value": "140 × 135 mm per half (board)"
           }
         },
-        "s13": {
+        "s14": {
           "type": "row",
           "settings": {
             "label": "Firmware",
             "value": "ZMK, open source. Live remapping with ZMK Studio"
           }
         },
-        "s14": {
+        "s15": {
           "type": "row",
           "settings": {
             "label": "Made",
@@ -279,7 +286,8 @@
         "s11",
         "s12",
         "s13",
-        "s14"
+        "s14",
+        "s15"
       ],
       "settings": {
         "eyebrow": "cat specs.txt",
@@ -307,7 +315,7 @@
         "i3": {
           "type": "item",
           "settings": {
-            "item": "Magnetic tenting bar, printed to match your case"
+            "item": "10° magnetic tenting bar, printed to match your case"
           }
         },
         "i4": {
@@ -361,8 +369,8 @@
           "type": "card",
           "settings": {
             "title": "Parix 52",
-            "keys": "52 keys · wireless · Choc · RGB · OLED · tenting",
-            "text": "Our own design. A number row's worth of extra keys, everything built in, nothing to add later.",
+            "keys": "52 keys · wireless · Choc v2 · RGB · OLED · trackpad · tenting",
+            "text": "Our own design. A number row's worth of extra keys, a trackpad under your thumb, everything built in, nothing to add later.",
             "product": "parix-52-wireless-low-profile-split-keyboard"
           }
         },
@@ -517,6 +525,23 @@
       "settings": {
         "anchor_id": "p52-buy"
       }
+    },
+    "f4b": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-trackpad",
+        "eyebrow": "05 / trackpad",
+        "heading": "A trackpad <strong>under your thumb.</strong>",
+        "text": "<p>A 40 mm Cirque trackpad sits on the inner edge of the right half, where your thumb already rests. Move the pointer, scroll, click, without reaching for a mouse. It runs on the same firmware as the keys, so what it does on each layer is yours to decide.</p>",
+        "shot_note": "right half close-up, thumb on the trackpad, cursor moving on screen",
+        "media_position": "left",
+        "full_bleed": false,
+        "color_scheme": "scheme-1",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
     }
   },
   "order": [
@@ -526,6 +551,7 @@
     "f2",
     "f3",
     "f4",
+    "f4b",
     "f5",
     "f6",
     "specs",
