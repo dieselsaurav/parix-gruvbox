@@ -83,7 +83,7 @@
         "anchor": "p52-bengaluru",
         "eyebrow": "06 / made here",
         "heading": "Designed and built <strong>in Bengaluru.</strong>",
-        "text": "<p>Our own board, from first schematic to last screw. Assembled, tested and, if it ever needs it, repaired in the same workshop by the people who designed it.</p><p>Every unit is built to your order: your switches, your keycap colour, your case colour. Nothing on it is an add-on.</p>",
+        "text": "<p>Our own board, from first schematic to last screw. Assembled, tested and, if it ever needs it, repaired in the same workshop by the people who designed it.</p><p>The first batch is one build, done properly: Red linear switches, black shine-through keycaps, black case. Nothing on it is an add-on.</p>",
         "shot_note": "Bench shot: bare PCB with the Parix 52 silkscreen, soldering iron, a finished half beside it. Hands allowed, no faces.",
         "media_position": "right",
         "full_bleed": true,
@@ -158,7 +158,7 @@
           "type": "row",
           "settings": {
             "label": "Keycaps",
-            "value": "Low-profile shine-through, MX stem. White or black"
+            "value": "Low-profile shine-through, MX stem. Black for the first batch"
           }
         },
         "s5": {
@@ -207,7 +207,7 @@
           "type": "row",
           "settings": {
             "label": "Case",
-            "value": "3D-printed PLA shell and plate, brass inserts. White or black"
+            "value": "3D-printed PLA shell and plate, brass inserts. Black for the first batch"
           }
         },
         "s12": {
@@ -262,13 +262,13 @@
         "i1": {
           "type": "item",
           "settings": {
-            "item": "Parix 52, both halves, assembled and tested, Kailh Choc v2 Red linear switches and your shine-through keycaps fitted"
+            "item": "Parix 52, both halves, assembled and tested, Kailh Choc v2 Red linear switches and black shine-through keycaps fitted"
           }
         },
         "i2": {
           "type": "item",
           "settings": {
-            "item": "10° magnetic tenting bars, one per half, printed to match your case"
+            "item": "10° magnetic tenting bars, one per half, printed in black to match the case"
           }
         },
         "i3": {
@@ -403,7 +403,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru. Full refund any time before dispatch. One switch for the first batch, Kailh Choc v2 Red linear; choose keycap and case colour below. Questions: DM @parix_in.",
+            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru. Full refund any time before dispatch. One configuration for the first batch: Kailh Choc v2 Red linear switches, black shine-through keycaps, black case. Questions: DM @parix_in.",
             "text_style": "body"
           }
         }

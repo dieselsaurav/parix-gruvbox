@@ -98,9 +98,9 @@
 [id$="__buy"] .product-form__input.product-form__input--pill input[value="Kailh Choc v2 Red Linear"] + label::before { content: ''; position: static; grid-row: 1 / 3; grid-column: 1; align-self: center; width: 5.6rem; height: 5.6rem; border-radius: 0.5rem; background: #fff url(https://parix.in/cdn/shop/files/kailh-choc-v2-red.jpg?width=200) center / cover no-repeat; box-shadow: none; margin: 0; }
 [id$="__buy"] .product-form__input.product-form__input--pill input[value="Kailh Choc v2 Red Linear"] + label::after { content: "Linear, 43 gf, 1.3 mm to actuate, 3.2 mm travel, clear top.\A The one switch for the first batch. Hot-swap, so you can change later."; }
 [id$="__buy"] .product-form__input.product-form__input--pill input[value="Shine-through White"] + label::after { content: "Legends and a soft glow through the whole cap."; }
-[id$="__buy"] .product-form__input.product-form__input--pill input[value="Shine-through Black"] + label::after { content: "Only the legends light up; the cap stays dark."; }
+[id$="__buy"] .product-form__input.product-form__input--pill input[value="Shine-through Black"] + label::after { content: "Only the legends light up; the cap stays dark. The first batch ships black."; }
 [id$="__buy"] .product-form__input.product-form__input--pill input[value="White"] + label::after { content: "Matte white PLA, printed here to order."; }
-[id$="__buy"] .product-form__input.product-form__input--pill input[value="Black"] + label::after { content: "Matte black PLA, printed here to order."; }
+[id$="__buy"] .product-form__input.product-form__input--pill input[value="Black"] + label::after { content: "Matte black PLA, printed here. The first batch ships black."; }
 /* button reads Pre-order while the variant is orderable; Dawn's own Sold out text shows otherwise */
 [id$="__buy"] .product-form__submit:not([disabled]) > span { font-size: 0; }
 [id$="__buy"] .product-form__submit:not([disabled]) > span::after { content: "Pre-order"; font-size: 1.5rem; letter-spacing: 0.1rem; }
