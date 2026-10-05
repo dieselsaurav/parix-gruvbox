@@ -67,98 +67,70 @@
           "type": "row",
           "settings": {
             "label": "Keys",
-            "value": "52 (26 per half): 6 columns × 4 rows plus 2 thumb keys. Outer thumb key 1.5u"
+            "value": "52, column-staggered, two thumb keys per half"
           }
         },
         "s2": {
           "type": "row",
           "settings": {
-            "label": "Layout",
-            "value": "Column stagger with two thumb keys per half, 19.05 mm pitch, thumbs angled 28.6°"
+            "label": "Switches",
+            "value": "Kailh Choc v2 Red linear, 43 gf, clear top, hot-swap"
           }
         },
         "s3": {
           "type": "row",
           "settings": {
-            "label": "Switches",
-            "value": "Kailh Choc v2 Red linear (PG1353), clear top housing, hot-swap. 43 gf, 1.3 mm actuation, 3.2 mm travel, rated 50 million presses (Kailh datasheet)"
+            "label": "Keycaps",
+            "value": "Low-profile shine-through, black"
           }
         },
         "s4": {
           "type": "row",
           "settings": {
-            "label": "Keycaps",
-            "value": "Low-profile shine-through, MX stem. Black for the first batch"
+            "label": "Trackpad",
+            "value": "40 mm Cirque, right half"
           }
         },
         "s5": {
           "type": "row",
           "settings": {
-            "label": "Trackpad",
-            "value": "Cirque 40 mm with concave overlay, right half, inner edge"
+            "label": "Wireless",
+            "value": "Bluetooth, several devices remembered; USB-C to charge or plug in"
           }
         },
         "s6": {
           "type": "row",
           "settings": {
-            "label": "Connectivity",
-            "value": "Bluetooth, several devices remembered; halves link over the air. USB-C on each half for charging, wired use and Vial"
+            "label": "Battery",
+            "value": "3000 mAh per half; weeks with the lights off, about a day with them on"
           }
         },
         "s7": {
           "type": "row",
           "settings": {
-            "label": "Battery",
-            "value": "Lithium cell in each half, 3000 mAh on the left. Hard power switch"
+            "label": "Lights and display",
+            "value": "RGB under every key; OLED on the left half for layer and charge"
           }
         },
         "s8": {
           "type": "row",
           "settings": {
-            "label": "Lighting",
-            "value": "Per-key RGB, 26 north-facing LEDs per half under shine-through legends. Brightness capped in firmware"
+            "label": "Tenting and case",
+            "value": "10° magnetic tenting bar included; matte black 3D-printed PLA"
           }
         },
         "s9": {
           "type": "row",
           "settings": {
-            "label": "Display",
-            "value": "0.91-inch OLED, left half"
+            "label": "Size",
+            "value": "140 × 135 mm per half"
           }
         },
         "s10": {
           "type": "row",
           "settings": {
-            "label": "Tenting",
-            "value": "10° magnetic bar, included. Two Ø8 mm magnets per half. Rubber feet"
-          }
-        },
-        "s11": {
-          "type": "row",
-          "settings": {
-            "label": "Case",
-            "value": "3D-printed PLA shell and plate, brass inserts. Black for the first batch"
-          }
-        },
-        "s12": {
-          "type": "row",
-          "settings": {
-            "label": "Size",
-            "value": "140 × 135 mm per half (board)"
-          }
-        },
-        "s13": {
-          "type": "row",
-          "settings": {
-            "label": "Controller",
-            "value": "nRF52840, one per half, socketed: nice!nano v2, SuperMini or Pro Micro nRF52840"
-          }
-        },
-        "s14": {
-          "type": "row",
-          "settings": {
             "label": "Firmware",
-            "value": "RMK, open source. Live remapping in Vial over USB-C"
+            "value": "RMK, open source; remap live in Vial over USB-C"
           }
         }
       },
@@ -172,11 +144,7 @@
         "s7",
         "s8",
         "s9",
-        "s10",
-        "s11",
-        "s12",
-        "s13",
-        "s14"
+        "s10"
       ],
       "settings": {
         "eyebrow": "cat specs.txt",
