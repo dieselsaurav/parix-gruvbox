@@ -32,7 +32,7 @@
         "anchor": "p52-layout",
         "eyebrow": "01 / layout",
         "heading": "Fifty-two keys. <strong>Nothing out of reach.</strong>",
-        "text": "<p>A laptop keyboard is one flat slab with the rows shifted sideways, a shape left over from typewriters. The Parix 52 is two halves, each with six columns, four rows and two thumb keys, staggered to the length of your own fingers. Numbers, symbols and arrows all sit under your hands. Your pinkies stretch less and your wrists stay straight.</p><p>Kailh Choc v2 low-profile switches underneath: short travel, a light press, nothing cramped.</p>",
+        "text": "<p>A laptop keyboard is one flat slab with the rows shifted sideways, a shape left over from typewriters. The Parix 52 is two halves, each with six columns, four rows and two thumb keys, staggered to the length of your own fingers. Numbers, symbols and arrows all sit under your hands. Your pinkies stretch less and your wrists stay straight.</p><p>Kailh Choc v2 Red linear switches underneath, with a clear top so the lights come through: 43 gf, short travel, smooth and quiet. Hot-swap, so any Choc v2 switch can go in later.</p>",
         "shot_note": "Top-down, one half, hand at rest with fingers on home row; the column stagger and the two thumb keys must read at a glance.",
         "media_position": "left",
         "full_bleed": false,
@@ -151,7 +151,7 @@
           "type": "row",
           "settings": {
             "label": "Switches",
-            "value": "Kailh Choc v2 (PG1353), hot-swap. Red linear 43 gf, Brown tactile 45 gf, Blue clicky 48 gf; 1.3 mm actuation, 3.2 mm travel, rated 50 million presses (Kailh datasheet)"
+            "value": "Kailh Choc v2 Red linear (PG1353), clear top housing, hot-swap. 43 gf, 1.3 mm actuation, 3.2 mm travel, rated 50 million presses (Kailh datasheet)"
           }
         },
         "s4": {
@@ -262,7 +262,7 @@
         "i1": {
           "type": "item",
           "settings": {
-            "item": "Parix 52, both halves, assembled and tested, your switches and shine-through keycaps fitted"
+            "item": "Parix 52, both halves, assembled and tested, Kailh Choc v2 Red linear switches and your shine-through keycaps fitted"
           }
         },
         "i2": {
@@ -315,7 +315,7 @@
           "settings": {
             "heading": "Can I change the switches later?",
             "icon": "none",
-            "row_content": "<p>Yes. Every socket is hot-swap for Kailh Choc v2. Pull one out, push another in, no soldering. The caps are MX-stem too, so other MX-stem sets fit.</p>"
+            "row_content": "<p>Yes. The first batch ships with Kailh Choc v2 Red linear switches, and every socket is hot-swap for any Kailh Choc v2. Pull one out, push another in, no soldering. The caps are MX-stem too, so other MX-stem sets fit.</p>"
           }
         },
         "q4": {
@@ -403,7 +403,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru. Full refund any time before dispatch. Questions: DM @parix_in.",
+            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru. Full refund any time before dispatch. Kailh Choc v2 Red linear switches on every board; choose keycap and case colour below. Questions: DM @parix_in.",
             "text_style": "body"
           }
         }
