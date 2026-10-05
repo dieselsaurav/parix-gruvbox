@@ -2,54 +2,17 @@
   "sections": {
     "hero": {
       "type": "p52-hero",
-      "blocks": {
-        "b1": {
-          "type": "bullet",
-          "settings": {
-            "text": "52 keys, columnar"
-          }
-        },
-        "b2": {
-          "type": "bullet",
-          "settings": {
-            "text": "Wireless, a battery in each half"
-          }
-        },
-        "b3": {
-          "type": "bullet",
-          "settings": {
-            "text": "Kailh Choc v2 low profile, hot-swap"
-          }
-        },
-        "b4": {
-          "type": "bullet",
-          "settings": {
-            "text": "Per-key RGB, OLED, and a trackpad"
-          }
-        },
-        "b5": {
-          "type": "bullet",
-          "settings": {
-            "text": "Magnetic tenting, standard"
-          }
-        }
-      },
-      "block_order": [
-        "b1",
-        "b2",
-        "b3",
-        "b4",
-        "b5"
-      ],
+      "blocks": {},
+      "block_order": [],
       "settings": {
-        "eyebrow": "~/parix/parix-52",
-        "heading": "Build a keyboard that fits <strong>your hands</strong>, not the other way round.",
+        "eyebrow": "Introducing",
+        "heading": "Parix 52",
         "heading_size": "h0",
-        "subtext": "<p>The Parix 52 is our own design. The ZSA Voyager's layout, built wireless, with per-key RGB, a display, a trackpad and magnetic tenting, all standard. Hand-built in Bengaluru.</p>",
+        "subtext": "<p>Our own split keyboard. Designed by Parix, built in Bengaluru.</p>",
         "show_price": true,
-        "price_note": "Everything included. First batch ships November 2026.",
+        "price_note": "Pre-order. First batch ships November 2026.",
         "cta_label": "Pre-order now",
-        "cta2_label": "See what makes it different",
+        "cta2_label": "Learn more",
         "cta2_link": "#p52-low-profile",
         "color_scheme": "scheme-3",
         "image": "shopify://shop_images/parix-52-render-assembled.png",
