@@ -403,7 +403,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru. Full refund any time before dispatch. Choose a switch, keycap colour and case colour below. Questions: DM @parix_in.",
+            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru. Full refund any time before dispatch. Questions: DM @parix_in.",
             "text_style": "body"
           }
         }
@@ -418,7 +418,7 @@
       "settings": {
         "enable_sticky_info": true,
         "color_scheme": "scheme-2",
-        "media_size": "medium",
+        "media_size": "small",
         "constrain_to_viewport": true,
         "media_fit": "contain",
         "gallery_layout": "stacked",
