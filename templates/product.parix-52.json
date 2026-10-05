@@ -320,7 +320,7 @@
       ],
       "settings": {
         "enable_sticky_info": true,
-        "color_scheme": "scheme-2",
+        "color_scheme": "scheme-3",
         "media_size": "small",
         "constrain_to_viewport": true,
         "media_fit": "contain",
@@ -330,7 +330,7 @@
         "mobile_thumbnails": "hide",
         "hide_variants": false,
         "enable_video_looping": false,
-        "padding_top": 40,
+        "padding_top": 24,
         "padding_bottom": 72
       }
     },
