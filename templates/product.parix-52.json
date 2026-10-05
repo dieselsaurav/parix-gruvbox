@@ -47,8 +47,8 @@
         "heading_size": "h0",
         "subtext": "<p>The Parix 52 is our own design. The ZSA Voyager's layout, built wireless, with per-key RGB, a display, a trackpad and magnetic tenting, all standard. Hand-built in Bengaluru.</p>",
         "show_price": true,
-        "price_note": "Everything included. No optional extras.",
-        "cta_label": "Join the waitlist",
+        "price_note": "Everything included. First batch ships November 2026.",
+        "cta_label": "Pre-order now",
         "cta2_label": "See what makes it different",
         "cta2_link": "#p52-low-profile",
         "color_scheme": "scheme-3"
@@ -57,7 +57,7 @@
     "bar": {
       "type": "p52-sticky-bar",
       "settings": {
-        "cta_label": "Join the waitlist",
+        "cta_label": "Pre-order now",
         "color_scheme": "scheme-2"
       }
     },
@@ -101,7 +101,7 @@
         "anchor": "p52-light",
         "eyebrow": "03 / light and display",
         "heading": "<strong>It glows.</strong> And it tells you things.",
-        "text": "<p>Twenty-six RGB LEDs per half, one under every switch, shining up through the key. The OLED on the left half shows the layer you're on, battery level, or which device you're paired to. All of it is yours to change, or to switch off.</p>",
+        "text": "<p>Twenty-six RGB LEDs per half, one under every switch, shining up through shine-through legends. The OLED on the left half shows the layer you're on, battery level, or which device you're paired to. All of it is yours to change, or to switch off.</p>",
         "shot_note": "close-up at night, RGB on, OLED showing layer and battery",
         "media_position": "left",
         "full_bleed": false,
@@ -152,8 +152,8 @@
         "anchor": "p52-choices",
         "eyebrow": "07 / your build",
         "heading": "Three choices. <strong>Then it's built for you.</strong>",
-        "text": "<p>Pick your switch feel: linear or tactile, both Kailh Choc v2. Pick white or black keycaps. Pick a white or black case. Every switch is hot-swappable, so you can change your mind later without a soldering iron.</p>",
-        "shot_note": "flat lay: both switch types, both keycap colours, both case shells",
+        "text": "<p>Pick your switch: Kailh Choc v2 Red, linear and quiet; Brown, tactile with a soft bump; or Blue, clicky. Pick white or black shine-through keycaps, so the RGB comes up through the legends. Pick a white or black case. Every switch is hot-swappable, so you can change your mind later without a soldering iron.</p>",
+        "shot_note": "flat lay: three switch colours, white and black shine-through caps lit, both case shells",
         "media_position": "right",
         "full_bleed": false,
         "color_scheme": "scheme-3",
@@ -184,14 +184,14 @@
           "type": "row",
           "settings": {
             "label": "Switches",
-            "value": "Kailh Choc v2 (PG1353) low profile, hot-swappable"
+            "value": "Kailh Choc v2 (PG1353), hot-swappable. Red linear, Brown tactile or Blue clicky"
           }
         },
         "s4": {
           "type": "row",
           "settings": {
             "label": "Keycaps",
-            "value": "Low-profile MX-stem keycaps, 18 × 18 mm, white or black"
+            "value": "Low-profile shine-through keycaps, MX stem, white or black"
           }
         },
         "s5": {
@@ -406,7 +406,7 @@
           "settings": {
             "heading": "When will it ship?",
             "icon": "none",
-            "row_content": "<p>The first batch is built ahead of orders. Dispatch timing is shown at checkout and confirmed by email when you order.</p>"
+            "row_content": "<p>This is a pre-order. The first batch is built in Bengaluru and ships in November 2026, in the order the pre-orders came in. You'll get an email with a date once your board is on the bench.</p>"
           }
         },
         "q2": {
@@ -440,10 +440,19 @@
             "icon": "none",
             "row_content": "<p>Message us. We built it, so we can fix it. Repairs are done in the same workshop that made your board.</p>"
           }
+        },
+        "q6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I cancel a pre-order?",
+            "icon": "none",
+            "row_content": "<p>Yes. Full refund, no questions, any time before your board is dispatched. Email us or DM @parix_in with your order number.</p>"
+          }
         }
       },
       "block_order": [
         "q1",
+        "q6",
         "q2",
         "q3",
         "q4",
@@ -492,7 +501,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "Built in Bengaluru. Questions before you order? Email us or DM @parix_in and we'll tell you honestly whether this is the right board for you.",
+            "text": "Pre-order. First batch ships November 2026. Pay now, full refund any time before dispatch. Questions? Email us or DM @parix_in.",
             "text_style": "body"
           }
         }
@@ -500,9 +509,9 @@
       "block_order": [
         "title",
         "price",
+        "text",
         "variant_picker",
-        "buy_buttons",
-        "text"
+        "buy_buttons"
       ],
       "settings": {
         "enable_sticky_info": true,
