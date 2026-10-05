@@ -74,14 +74,14 @@
           "type": "row",
           "settings": {
             "label": "Switches",
-            "value": "Kailh Choc v2 Red linear, 43 gf, clear top, hot-swap"
+            "value": "Kailh Choc v2 Red linear, 43 gf, hot-swap"
           }
         },
         "s3": {
           "type": "row",
           "settings": {
             "label": "Keycaps",
-            "value": "Low-profile shine-through, black"
+            "value": "Shine-through, black"
           }
         },
         "s4": {
@@ -95,28 +95,28 @@
           "type": "row",
           "settings": {
             "label": "Wireless",
-            "value": "Bluetooth, several devices remembered; USB-C to charge or plug in"
+            "value": "Bluetooth, multi-device; USB-C"
           }
         },
         "s6": {
           "type": "row",
           "settings": {
             "label": "Battery",
-            "value": "3000 mAh per half; weeks with the lights off, about a day with them on"
+            "value": "3000 mAh per half"
           }
         },
         "s7": {
           "type": "row",
           "settings": {
             "label": "Lights and display",
-            "value": "RGB under every key; OLED on the left half for layer and charge"
+            "value": "Per-key RGB; OLED, left half"
           }
         },
         "s8": {
           "type": "row",
           "settings": {
             "label": "Tenting and case",
-            "value": "10° magnetic tenting bar included; matte black 3D-printed PLA"
+            "value": "10° magnetic bar; black PLA"
           }
         },
         "s9": {
@@ -130,7 +130,7 @@
           "type": "row",
           "settings": {
             "label": "Firmware",
-            "value": "RMK, open source; remap live in Vial over USB-C"
+            "value": "RMK; remap live in Vial"
           }
         }
       },
@@ -148,10 +148,11 @@
       ],
       "settings": {
         "eyebrow": "cat specs.txt",
-        "heading": "Specifications",
+        "heading": "At a glance",
         "color_scheme": "scheme-3",
-        "padding_top": 72,
-        "padding_bottom": 72
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "columns": "5"
       }
     },
     "box": {

@@ -3,13 +3,11 @@
   <div class="page-width section-padding" style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;">
     {%- if section.settings.eyebrow != blank -%}<span class="p52-eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
     <h2 class="p52-heading h1">{{ section.settings.heading }}</h2>
-    <table class="p52-specs__table">
-      <tbody>
-        {%- for block in section.blocks -%}
-          <tr {{ block.shopify_attributes }}><th scope="row">{{ block.settings.label | escape }}</th><td>{{ block.settings.value }}</td></tr>
-        {%- endfor -%}
-      </tbody>
-    </table>
+    <dl class="p52-specs__grid p52-specs__grid--{{ section.settings.columns | default: 5 }}">
+      {%- for block in section.blocks -%}
+        <div class="p52-specs__item" {{ block.shopify_attributes }}><dt>{{ block.settings.label | escape }}</dt><dd>{{ block.settings.value }}</dd></div>
+      {%- endfor -%}
+    </dl>
   </div>
 </section>
 {% schema %}
@@ -20,6 +18,7 @@
   "enabled_on": { "templates": ["product"] },
   "settings": [
     { "type": "text", "id": "eyebrow", "default": "cat specs.txt", "label": "Eyebrow" },
+    { "type": "select", "id": "columns", "label": "Columns on desktop", "default": "5", "options": [ { "value": "3", "label": "3" }, { "value": "4", "label": "4" }, { "value": "5", "label": "5" } ] },
     { "type": "inline_richtext", "id": "heading", "default": "Specifications", "label": "Heading" },
     { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme" },
     { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding top", "default": 72 },
