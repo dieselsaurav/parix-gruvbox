@@ -221,7 +221,7 @@
           "type": "row",
           "settings": {
             "label": "Controller",
-            "value": "Pro Micro footprint, socketed, one per half: nRF52840 (nice!nano v2 / SuperMini) or Pro Micro"
+            "value": "nRF52840, one per half, socketed: nice!nano v2, SuperMini or Pro Micro nRF52840"
           }
         },
         "s14": {
