@@ -49,7 +49,7 @@
         "anchor": "p52-wireless",
         "eyebrow": "03 / wireless and tenting",
         "heading": "Each half goes <strong>where your hand is.</strong>",
-        "text": "<p>No cable between the halves, none needed to the computer. Bluetooth to your machines, switch between them from the board, USB-C to charge. Set the halves a shoulder's width apart and your shoulders open up; your wrists stop bending inward the way they do on a single slab.</p><p>The 10° tenting bar holds on with magnets: on for the desk, off for the bag. It's in the box, printed to match your case.</p>",
+        "text": "<p>No cable between the halves, none needed to the computer. Bluetooth to your machines, switch between them from the board, USB-C to charge. Set the halves a shoulder's width apart and your shoulders open up; your wrists stop bending inward the way they do on a single slab.</p><p>The 10° tenting bar holds on with magnets: on for the desk, off for the bag. An RGB LED under every key, a small OLED on the left half for layer and charge, and a 3000 mAh cell so it runs for weeks with the lights off.</p>",
         "shot_note": "Wide, both halves a shoulder apart with the laptop between them, tenting bars on, no cable anywhere in frame.",
         "media_position": "left",
         "full_bleed": true,
@@ -58,76 +58,6 @@
         "cta_link": "",
         "padding_top": 72,
         "padding_bottom": 72
-      }
-    },
-    "f3": {
-      "type": "p52-feature",
-      "settings": {
-        "anchor": "p52-light",
-        "eyebrow": "04 / light and display",
-        "heading": "Fifty-two lights. <strong>One small screen.</strong>",
-        "text": "<p>An RGB LED under every switch, shining up through the legends. The small OLED on the left half shows your layer and your charge.</p><p>Lights are the battery's biggest customer. On, expect to charge about daily. Off, a charge lasts months. Your call.</p>",
-        "shot_note": "Low light, both halves lit in one colour, OLED readable, white and black keycap options both visible if two units exist.",
-        "media_position": "right",
-        "full_bleed": false,
-        "color_scheme": "scheme-2",
-        "cta_label": "",
-        "cta_link": "",
-        "padding_top": 72,
-        "padding_bottom": 72
-      }
-    },
-    "f4": {
-      "type": "p52-feature",
-      "settings": {
-        "anchor": "p52-bengaluru",
-        "eyebrow": "06 / made here",
-        "heading": "Designed and built <strong>in Bengaluru.</strong>",
-        "text": "<p>Our own board, from first schematic to last screw. Assembled, tested and, if it ever needs it, repaired in the same workshop by the people who designed it.</p><p>The first batch is one build, done properly: Red linear switches, black shine-through keycaps, black case. Nothing on it is an add-on.</p>",
-        "shot_note": "Bench shot: bare PCB with the Parix 52 silkscreen, soldering iron, a finished half beside it. Hands allowed, no faces.",
-        "media_position": "right",
-        "full_bleed": true,
-        "color_scheme": "scheme-3",
-        "cta_label": "",
-        "cta_link": "",
-        "padding_top": 72,
-        "padding_bottom": 72
-      }
-    },
-    "f5": {
-      "type": "p52-feature",
-      "settings": {
-        "anchor": "p52-firmware",
-        "eyebrow": "05 / firmware",
-        "heading": "Plug in. <strong>Change any key, live.</strong>",
-        "text": "<p>The Parix 52 runs RMK, open-source firmware, configured in Vial. Plug in over USB-C, pick a key, choose what it does; it changes on the board as you watch. Nothing to flash.</p><p>Layers put numbers, symbols and arrows under your fingers. Start from our layout, make it yours. We'll help with the first one.</p>",
-        "shot_note": "Screen recording or still of Vial with a key selected, the board plugged in and visible in the lower third of frame.",
-        "media_position": "left",
-        "full_bleed": false,
-        "color_scheme": "scheme-1",
-        "cta_label": "Keymap and firmware guide",
-        "cta_link": "/pages/firmware",
-        "padding_top": 72,
-        "padding_bottom": 72
-      }
-    },
-    "f6": {
-      "type": "p52-feature",
-      "settings": {
-        "anchor": "p52-preorder",
-        "eyebrow": "07 / pre-order",
-        "heading": "You're buying <strong>the first batch.</strong>",
-        "text": "<p>Pay in full now. The first batch ships in November 2026, in order of pre-order. Change your mind any time before dispatch and we refund everything, no questions.</p><p>The pictures on this page are engineering renders and say so. Photographs of the first unit go up in October, and everyone who has ordered gets an email.</p>",
-        "shot_note": "Until October: the exploded render with its caption. From October: the first unit on the bench, half-assembled, OLED lit.",
-        "media_position": "left",
-        "full_bleed": false,
-        "color_scheme": "scheme-1",
-        "cta_label": "",
-        "cta_link": "",
-        "padding_top": 72,
-        "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-52-render-exploded.png",
-        "media_caption": "Engineering render: shell, board, battery, plate, tenting magnets."
       }
     },
     "specs": {
@@ -339,7 +269,7 @@
           "settings": {
             "heading": "What if something goes wrong?",
             "icon": "none",
-            "row_content": "<p>Message us. We designed and built it, so we can fix it, in the same workshop in Bengaluru that made your board. The controller, display and every switch are socketed, so most fixes are a part, not a board.</p>"
+            "row_content": "<p>Message us. We designed and built it, in our own workshop in Bengaluru, so we can fix it. The controller, display and every switch are socketed, so most fixes are a part, not a board.</p>"
           }
         },
         "q7": {
@@ -349,11 +279,20 @@
             "icon": "none",
             "row_content": "<p>No. Any USB-C cable charges each half and connects the board to Vial for remapping; you almost certainly own one already. Day to day it runs over Bluetooth and needs no cable at all.</p>"
           }
+        },
+        "q8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I change the layout, and what are the lights and screen for?",
+            "icon": "none",
+            "row_content": "<p>The board runs RMK, open-source firmware, configured in Vial: plug in over USB-C, click a key, choose what it does, and it changes on the board as you watch. Nothing to flash. Layers put numbers, symbols and arrows under your fingers; you start from our layout and we help with the first changes. <a href=\"/pages/firmware\">Keymap and firmware guide.</a></p><p>The RGB under each key shines through the legends and can be dimmed or switched off from the board; the OLED on the left half shows your active layer and charge.</p>"
+          }
         }
       },
       "block_order": [
         "q1",
         "q2",
+        "q8",
         "q3",
         "q4",
         "q5",
@@ -378,10 +317,6 @@
     "buy": {
       "type": "main-product",
       "blocks": {
-        "title": {
-          "type": "title",
-          "settings": {}
-        },
         "price": {
           "type": "price",
           "settings": {}
@@ -403,13 +338,12 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru. Full refund any time before dispatch. One configuration for the first batch: Kailh Choc v2 Red linear switches, black shine-through keycaps, black case. Questions: DM @parix_in.",
+            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru, built to order. Full refund any time before dispatch. One configuration for the first batch. Questions: DM @parix_in.",
             "text_style": "body"
           }
         }
       },
       "block_order": [
-        "title",
         "price",
         "text",
         "variant_picker",
@@ -427,7 +361,7 @@
         "mobile_thumbnails": "hide",
         "hide_variants": false,
         "enable_video_looping": false,
-        "padding_top": 72,
+        "padding_top": 40,
         "padding_bottom": 72
       }
     },
@@ -458,17 +392,13 @@
   "order": [
     "hero",
     "bar",
+    "buy_anchor",
+    "buy",
     "f1",
     "f4b",
     "f2",
-    "f3",
-    "f5",
-    "f4",
-    "f6",
     "specs",
     "box",
-    "faq",
-    "buy_anchor",
-    "buy"
+    "faq"
   ]
 }
