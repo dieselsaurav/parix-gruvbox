@@ -291,51 +291,6 @@
         "padding_bottom": 72
       }
     },
-    "family": {
-      "type": "p52-family",
-      "blocks": {
-        "c1": {
-          "type": "card",
-          "settings": {
-            "title": "Corne Choc",
-            "keys": "42 keys · wireless · Choc",
-            "text": "Suits you if you want fewer keys and are happy to put numbers on a layer.",
-            "product": "corne-choc-wireless-custom-low-profile-split-keyboard"
-          }
-        },
-        "c2": {
-          "type": "card",
-          "settings": {
-            "title": "Parix 52",
-            "keys": "52 keys · wireless · Choc v2 · trackpad · RGB · OLED · tenting",
-            "text": "Suits you if you want a number row, a trackpad on the board, and tenting, lights and a display included.",
-            "product": "parix-52-wireless-low-profile-split-keyboard"
-          }
-        },
-        "c3": {
-          "type": "card",
-          "settings": {
-            "title": "Sofle Choc",
-            "keys": "58 keys · wireless · Choc",
-            "text": "Suits you if you're coming straight from a full-size board and want the most keys we make.",
-            "product": "sofle-choc-58-key-low-profile-split-keyboard"
-          }
-        }
-      },
-      "block_order": [
-        "c1",
-        "c2",
-        "c3"
-      ],
-      "settings": {
-        "eyebrow": "tree ./keyboards",
-        "heading": "Three sizes of the same idea.",
-        "text": "<p>Every Parix board is the right one for someone. The Parix 52 sits between the <a href=\"/products/corne-choc-wireless-custom-low-profile-split-keyboard\">Corne Choc</a> and the <a href=\"/products/sofle-choc-58-key-low-profile-split-keyboard\">Sofle Choc</a>; the rest of the family is in <a href=\"/collections/split-keyboards\">Split Keyboards</a>.</p>",
-        "color_scheme": "scheme-2",
-        "padding_top": 72,
-        "padding_bottom": 72
-      }
-    },
     "faq": {
       "type": "collapsible-content",
       "blocks": {
