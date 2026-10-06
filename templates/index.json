@@ -9,24 +9,10 @@
  */
 {
   "sections": {
-    "hero": {
-      "type": "hero-split",
-      "settings": {
-        "eyebrow": "~/parix/keyboards",
-        "heading": "Hand-Built <strong>Split Keyboards</strong>",
-        "heading_size": "h1",
-        "subtext": "Hand-assembled split keyboards for developers. Built to order with open source firmware. Free shipping India-wide.",
-        "button_label": "Shop Keyboards",
-        "button_link": "shopify://collections/split-keyboards",
-        "color_scheme": "scheme-1",
-        "padding_top": 80,
-        "padding_bottom": 80
-      }
-    },
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
-        "title": "",
+        "title": "Hand-built split keyboards",
         "heading_size": "h2",
         "collection": "split-keyboards",
         "products_to_show": 12,
@@ -42,7 +28,9 @@
         "columns_mobile": "1",
         "padding_top": 64,
         "padding_bottom": 64,
-        "eyebrow": "// keyboards.md"
+        "eyebrow": "~/parix/keyboards",
+        "description": "<p>Hand-assembled in Bengaluru, built to order with open-source firmware. Free shipping India-wide.</p>",
+        "show_description": true
       }
     },
     "featured_keycaps": {
@@ -93,7 +81,7 @@
           "settings": {
             "icon_text": "firmware.flash()",
             "title": "Fully Programmable",
-            "text": "<p>QMK/ZMK firmware lets you remap every key. Macros, layers, tap-dance, combos — your keyboard, your rules. Open source, forever.</p>"
+            "text": "<p>Open-source firmware (RMK, ZMK or QMK) lets you remap every key. Macros, layers, tap-dance, combos — your keyboard, your rules. Open source, forever.</p>"
           }
         }
       },
@@ -129,8 +117,8 @@
         "column-1": {
           "type": "column",
           "settings": {
-            "title": "ZMK & QMK, Out of the Box",
-            "text": "<p>All our keyboards ship with ZMK or QMK firmware. Remap keys, build layers, flash macros — your layout, your rules. No vendor lock-in, ever.</p>",
+            "title": "Open firmware, out of the box",
+            "text": "<p>All our keyboards ship with open-source firmware — RMK, ZMK or QMK. Remap keys, build layers, flash macros — your layout, your rules. No vendor lock-in, ever.</p>",
             "link_label": "",
             "link": ""
           }
@@ -190,7 +178,6 @@
   },
   "order": [
     "parix52",
-    "hero",
     "featured_collection",
     "featured_keycaps",
     "why_split",
