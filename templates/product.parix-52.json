@@ -38,7 +38,7 @@
         "full_bleed": false,
         "color_scheme": "scheme-1",
         "cta_label": "See the default layout",
-        "cta_link": "https://github.com/dieselsaurav/paraboard",
+        "cta_link": "https://github.com/dieselsaurav/parix52",
         "padding_top": 72,
         "padding_bottom": 72,
         "image": "shopify://shop_images/parix-52-left-half.jpg",
@@ -258,7 +258,7 @@
           "settings": {
             "heading": "How do I change the layout, and what are the lights and screen for?",
             "icon": "none",
-            "row_content": "<p>The board runs RMK, open-source firmware, configured in Vial: plug in over USB-C, click a key, choose what it does, and it changes on the board as you watch. Nothing to flash. Layers put numbers, symbols and arrows under your fingers; you start from our layout and we help with the first changes. <a href=\"/pages/firmware\">Keymap and firmware guide</a>; the default layout and the board files are public at <a href=\"https://github.com/dieselsaurav/paraboard\">github.com/dieselsaurav/paraboard</a>.</p><p>The RGB under each key shines through the legends and can be dimmed or switched off from the board; the OLED on the left half shows your active layer and charge.</p>"
+            "row_content": "<p>The board runs RMK, open-source firmware, configured in Vial: plug in over USB-C, click a key, choose what it does, and it changes on the board as you watch. Nothing to flash. Layers put numbers, symbols and arrows under your fingers; you start from our layout and we help with the first changes. <a href=\"/pages/firmware\">Keymap and firmware guide</a>; the firmware and the default layout (seven layers with home-row mods, number row on top) are public at <a href=\"https://github.com/dieselsaurav/parix52\">github.com/dieselsaurav/parix52</a>.</p><p>The RGB under each key shines through the legends and can be dimmed or switched off from the board; the OLED on the left half shows your active layer and charge.</p>"
           }
         }
       },
