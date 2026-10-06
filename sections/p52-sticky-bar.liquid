@@ -13,12 +13,15 @@
     var hero = document.getElementById('p52-hero');
     var buy = document.getElementById('p52-buy');
     if (!bar || !hero) return;
-    var footer = document.querySelector('.shopify-section-group-footer-group, #shopify-section-footer, .footer');
     var heroGone = false, buyVisible = false, footerVisible = false;
     function update() { var show = heroGone && !buyVisible && !footerVisible; bar.classList.toggle('is-visible', show); bar.setAttribute('aria-hidden', show ? 'false' : 'true'); }
     new IntersectionObserver(function (e) { heroGone = !e[0].isIntersecting; update(); }, { threshold: 0 }).observe(hero);
     if (buy) new IntersectionObserver(function (e) { buyVisible = e[0].isIntersecting; update(); }, { threshold: 0.2 }).observe(buy);
-    if (footer) new IntersectionObserver(function (e) { footerVisible = e[0].isIntersecting; update(); }, { threshold: 0 }).observe(footer);
+    function watchFooter() {
+      var footer = document.querySelector('.shopify-section-group-footer-group, #shopify-section-footer, .footer');
+      if (footer) new IntersectionObserver(function (e) { footerVisible = e[0].isIntersecting; update(); }, { threshold: 0 }).observe(footer);
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watchFooter); else watchFooter();
   })();
 </script>
 {% schema %}
