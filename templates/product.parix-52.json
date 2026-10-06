@@ -15,8 +15,8 @@
         "cta2_label": "See what's on it",
         "cta2_link": "#p52-layout",
         "color_scheme": "scheme-3",
-        "image": "shopify://shop_images/parix-52-render-assembled.png",
-        "media_caption": "Engineering render. Photographs of the first unit follow in October."
+        "image": "shopify://shop_images/parix-52-hero-first-unit.jpg",
+        "media_caption": "The first unit, photographed in the workshop."
       }
     },
     "bar": {
@@ -40,7 +40,9 @@
         "cta_label": "",
         "cta_link": "",
         "padding_top": 72,
-        "padding_bottom": 72
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-52-left-half.jpg",
+        "media_caption": "Left half, first unit"
       }
     },
     "f2": {
@@ -57,7 +59,9 @@
         "cta_label": "",
         "cta_link": "",
         "padding_top": 72,
-        "padding_bottom": 72
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-52-pair-wide.jpg",
+        "media_caption": "First unit, no cable between the halves"
       }
     },
     "specs": {
@@ -354,7 +358,9 @@
         "cta_label": "",
         "cta_link": "",
         "padding_top": 72,
-        "padding_bottom": 72
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-52-right-half-trackpad.jpg",
+        "media_caption": "Right half, first unit"
       }
     }
   },
