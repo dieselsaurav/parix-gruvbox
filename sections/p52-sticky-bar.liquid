@@ -3,7 +3,7 @@
 <div id="p52-bar" class="p52-bar color-{{ section.settings.color_scheme }} gradient" aria-hidden="true">
   <div class="page-width p52-bar__inner">
     <span class="p52-bar__name">{{ product.title | split: '–' | first | strip }}</span>
-    <span class="p52-bar__price">{{ variant.price | money }}</span>
+    <span class="p52-bar__price">{{ variant.price | money_without_trailing_zeros | replace: 'Rs. ', '₹' | replace: 'Rs.', '₹' }}</span>
     <a href="{{ section.settings.cta_link | default: '#p52-buy' }}" class="button button--primary">{{ section.settings.cta_label | escape }}</a>
   </div>
 </div>

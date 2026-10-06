@@ -10,7 +10,7 @@
         "heading_size": "h0",
         "subtext": "<p>Wireless, with a trackpad built in. Fifty-two keys, tented, lit, designed and built in Bengaluru.</p>",
         "show_price": true,
-        "price_note": "Everything included. Pre-order; first batch ships November 2026.",
+        "price_note": "Everything included, free shipping across India. Pre-order; first batch ships November 2026.",
         "cta_label": "Pre-order",
         "cta2_label": "See what's on it",
         "cta2_link": "#p52-layout",
@@ -37,8 +37,8 @@
         "media_position": "left",
         "full_bleed": false,
         "color_scheme": "scheme-1",
-        "cta_label": "",
-        "cta_link": "",
+        "cta_label": "See the default layout",
+        "cta_link": "https://github.com/dieselsaurav/paraboard",
         "padding_top": 72,
         "padding_bottom": 72,
         "image": "shopify://shop_images/parix-52-left-half.jpg",
@@ -240,9 +240,9 @@
         "q6": {
           "type": "collapsible_row",
           "settings": {
-            "heading": "What if something goes wrong?",
+            "heading": "What if something goes wrong? What's the warranty?",
             "icon": "none",
-            "row_content": "<p>Message us. We designed and built it, in our own workshop in Bengaluru, so we can fix it. The controller, display and every switch are socketed, so most fixes are a part, not a board.</p>"
+            "row_content": "<p>Twelve months from dispatch, covering defects in the board, controller, display, trackpad, sockets and case under normal use. Message us; we designed and built it in our own workshop in Bengaluru, so we can fix it. The controller, display and every switch are socketed, so most fixes are a part, not a board, and we cover return shipping within India. Changing switches, keycaps or the keymap does not affect the warranty. <a href=\"/pages/parix-52-warranty\">Full terms.</a></p>"
           }
         },
         "q7": {
@@ -258,7 +258,7 @@
           "settings": {
             "heading": "How do I change the layout, and what are the lights and screen for?",
             "icon": "none",
-            "row_content": "<p>The board runs RMK, open-source firmware, configured in Vial: plug in over USB-C, click a key, choose what it does, and it changes on the board as you watch. Nothing to flash. Layers put numbers, symbols and arrows under your fingers; you start from our layout and we help with the first changes. <a href=\"/pages/firmware\">Keymap and firmware guide.</a></p><p>The RGB under each key shines through the legends and can be dimmed or switched off from the board; the OLED on the left half shows your active layer and charge.</p>"
+            "row_content": "<p>The board runs RMK, open-source firmware, configured in Vial: plug in over USB-C, click a key, choose what it does, and it changes on the board as you watch. Nothing to flash. Layers put numbers, symbols and arrows under your fingers; you start from our layout and we help with the first changes. <a href=\"/pages/firmware\">Keymap and firmware guide</a>; the default layout and the board files are public at <a href=\"https://github.com/dieselsaurav/paraboard\">github.com/dieselsaurav/paraboard</a>.</p><p>The RGB under each key shines through the legends and can be dimmed or switched off from the board; the OLED on the left half shows your active layer and charge.</p>"
           }
         }
       },
@@ -311,7 +311,14 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru, built to order. Full refund any time before dispatch. One configuration for the first batch. Questions: DM @parix_in.",
+            "text": "Pre-order. Pay now; the first batch ships November 2026 from Bengaluru, built to order. Full refund any time before dispatch, 12-month warranty after it. Free shipping across India. One configuration for the first batch. Questions: DM @parix_in.",
+            "text_style": "body"
+          }
+        },
+        "founder": {
+          "type": "text",
+          "settings": {
+            "text": "From Saurav, founder — I've hand-built more than 150 split keyboards in Bengaluru since Parix started. The 52 is the board I designed to be the one I use every day. Every unit is assembled and tested here before it ships, and if anything goes wrong in the first 12 months, we fix it.",
             "text_style": "body"
           }
         }
@@ -320,7 +327,8 @@
         "price",
         "text",
         "variant_picker",
-        "buy_buttons"
+        "buy_buttons",
+        "founder"
       ],
       "settings": {
         "enable_sticky_info": true,

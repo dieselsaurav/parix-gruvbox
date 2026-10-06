@@ -21,7 +21,7 @@
     {%- endif -%}
     {%- if section.settings.show_price and product != blank -%}
       <p class="p52-hero__price">
-        {{ variant.price | money }}
+        {{ variant.price | money_without_trailing_zeros | replace: 'Rs. ', '₹' | replace: 'Rs.', '₹' }}
         {%- if section.settings.price_note != blank -%}<small>{{ section.settings.price_note | escape }}</small>{%- endif -%}
       </p>
     {%- endif -%}
