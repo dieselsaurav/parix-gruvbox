@@ -167,10 +167,30 @@
         "padding_top": 64,
         "padding_bottom": 64
       }
+    },
+    "parix52": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "parix-52",
+        "eyebrow": "New · pre-order open",
+        "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
+        "text": "<p>Our own design: fifty-two keys, wireless, a trackpad built in, tented and lit. Designed and built in Bengaluru. ₹21,999, everything included; the first batch ships November 2026.</p>",
+        "image": "shopify://shop_images/parix-52-hero-first-unit.jpg",
+        "media_caption": "The first unit, photographed in the workshop.",
+        "shot_note": "",
+        "media_position": "left",
+        "full_bleed": true,
+        "cta_label": "See the Parix 52",
+        "cta_link": "/products/parix-52-wireless-low-profile-split-keyboard",
+        "color_scheme": "scheme-3",
+        "padding_top": 0,
+        "padding_bottom": 72
+      }
     }
   },
   "order": [
     "hero",
+    "parix52",
     "featured_collection",
     "featured_keycaps",
     "why_split",
