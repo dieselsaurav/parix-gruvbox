@@ -51,7 +51,7 @@
         "anchor": "p52-wireless",
         "eyebrow": "03 / wireless and tenting",
         "heading": "Each half goes <strong>where your hand is.</strong>",
-        "text": "<p>No cable between the halves, none needed to the computer. Bluetooth to your machines, switch between them from the board, USB-C to charge. Set the halves a shoulder's width apart and your shoulders open up; your wrists stop bending inward the way they do on a single slab.</p><p>The 10° tenting bar holds on with magnets: on for the desk, off for the bag. An RGB LED under every key, a small OLED on the left half for layer and charge, and a 3000 mAh cell so it runs for weeks with the lights off.</p>",
+        "text": "<p>No cable between the halves, none needed to the computer. Bluetooth to your machines, switch between them from the board, USB-C to charge. Set the halves a shoulder's width apart and your shoulders open up; your wrists stop bending inward the way they do on a single slab.</p><p>The 10° tenting bar holds on with magnets: on for the desk, off for the bag. An RGB LED under every key, a small OLED on the left half for layer and charge, and a 1200 mAh cell in each half, so it runs for weeks with the lights off.</p>",
         "shot_note": "Wide, both halves a shoulder apart with the laptop between them, tenting bars on, no cable anywhere in frame.",
         "media_position": "left",
         "full_bleed": true,
@@ -106,7 +106,7 @@
           "type": "row",
           "settings": {
             "label": "Battery",
-            "value": "3000 mAh per half"
+            "value": "1200 mAh per half"
           }
         },
         "s7": {
