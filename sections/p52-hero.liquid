@@ -35,7 +35,16 @@
     </div>
   </div>
   <div class="p52-hero__media">
-    {%- if section.settings.image != blank -%}
+    {%- if section.settings.video_url != blank -%}
+      {%- liquid
+        if section.settings.image != blank
+          assign hero_poster = section.settings.image | image_url: width: 2000
+        elsif product.featured_image != blank
+          assign hero_poster = product.featured_image | image_url: width: 2000
+        endif
+      -%}
+      <video autoplay muted loop playsinline preload="metadata"{% if hero_poster %} poster="{{ hero_poster }}"{% endif %} aria-label="{{ product.title | escape }}"><source src="{{ section.settings.video_url }}" type="video/mp4"></video>
+    {%- elsif section.settings.image != blank -%}
       {%- assign hero_alt = section.settings.image.alt | default: product.title -%}
       {{ section.settings.image | image_url: width: 2400 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '100vw', widths: '750, 1100, 1500, 2000, 2400', alt: hero_alt }}
     {%- elsif product.featured_image != blank -%}
@@ -64,6 +73,7 @@
     { "type": "url", "id": "cta_link", "label": "Primary button link (default: buy block)" },
     { "type": "text", "id": "cta2_label", "default": "See what makes it different", "label": "Secondary button label" },
     { "type": "url", "id": "cta2_link", "label": "Secondary button link" },
+    { "type": "text", "id": "video_url", "label": "MP4 video URL (optional; replaces the image, which becomes the poster)" },
     { "type": "image_picker", "id": "image", "label": "Hero image (falls back to product image, then placeholder)" },
     { "type": "text", "id": "media_caption", "label": "Media caption (e.g. Engineering render)" },
     { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme" }

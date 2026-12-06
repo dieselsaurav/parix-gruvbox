@@ -10,19 +10,20 @@
         "heading_size": "h0",
         "subtext": "<p>Wireless, with a trackpad built in. Fifty-two keys, tented, lit, designed and built in Bengaluru.</p>",
         "show_price": true,
-        "price_note": "Everything included, free shipping across India. Pre-order; first batch ships November 2026.",
-        "cta_label": "Pre-order",
+        "price_note": "Everything included, free shipping across India. Built to order. Ships in 3–4 weeks.",
+        "cta_label": "Order now",
         "cta2_label": "See what's on it",
         "cta2_link": "#p52-layout",
         "color_scheme": "scheme-3",
-        "image": "shopify://shop_images/parix-52-hero-first-unit.jpg",
-        "media_caption": "The first unit, photographed in the workshop."
+        "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-product-angled-1080p-v2.mp4?v=1792396362",
+        "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
+        "media_caption": "The first unit, filmed in the workshop."
       }
     },
     "bar": {
       "type": "p52-sticky-bar",
       "settings": {
-        "cta_label": "Pre-order",
+        "cta_label": "Order now",
         "color_scheme": "scheme-2"
       }
     },
@@ -41,7 +42,7 @@
         "cta_link": "https://github.com/dieselsaurav/parix52",
         "padding_top": 72,
         "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-52-left-half.jpg",
+        "image": "shopify://shop_images/parix-52-left-half-black.jpg",
         "media_caption": "Left half, first unit"
       }
     },
@@ -60,7 +61,7 @@
         "cta_link": "",
         "padding_top": 72,
         "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-52-pair-wide.jpg",
+        "image": "shopify://shop_images/parix-52-pair-wide-black.jpg",
         "media_caption": "First unit, no cable between the halves"
       }
     },
@@ -173,18 +174,11 @@
           "settings": {
             "item": "10° magnetic tenting bars, one per half, printed in black to match the case"
           }
-        },
-        "i3": {
-          "type": "item",
-          "settings": {
-            "item": "Link to your keymap and the firmware guide"
-          }
         }
       },
       "block_order": [
         "i1",
-        "i2",
-        "i3"
+        "i2"
       ],
       "settings": {
         "eyebrow": "ls ./box",
@@ -202,7 +196,7 @@
           "settings": {
             "heading": "When does it ship, and can I cancel?",
             "icon": "none",
-            "row_content": "<p>The first batch ships from Bengaluru in November 2026, in order of pre-order; we email you a date when your board is on the bench. Cancel any time before dispatch for a full refund: email us or DM @parix_in with your order number.</p>"
+            "row_content": "<p>We build each board to order. Yours ships 3–4 weeks after you order, from Bengaluru; we email you a date when your board is on the bench. Cancel any time before dispatch for a full refund: email us or DM @parix_in with your order number.</p>"
           }
         },
         "q2": {
@@ -258,7 +252,7 @@
           "settings": {
             "heading": "How do I change the layout, and what are the lights and screen for?",
             "icon": "none",
-            "row_content": "<p>The board runs RMK, open-source firmware, configured in Vial: plug in over USB-C, click a key, choose what it does, and it changes on the board as you watch. Nothing to flash. Layers put numbers, symbols and arrows under your fingers; you start from our layout and we help with the first changes. <a href=\"/pages/firmware\">Keymap and firmware guide</a>; the firmware and the default layout (seven layers with home-row mods, number row on top) are public at <a href=\"https://github.com/dieselsaurav/parix52\">github.com/dieselsaurav/parix52</a>.</p><p>The RGB under each key shines through the legends and can be dimmed or switched off from the board; the OLED on the left half shows your active layer and charge.</p>"
+            "row_content": "<p>The board runs RMK, open-source firmware, configured in Vial: plug in over USB-C, click a key, choose what it does, and it changes on the board as you watch. Nothing to flash. Layers put numbers, symbols and arrows under your fingers; you start from our layout and we help with the first changes. <a href=\"/pages/firmware\">Keymap and firmware guide</a>; the firmware and the default layout (seven layers with home-row mods, number row on top) are public at <a href=\"https://github.com/dieselsaurav/parix52\">github.com/dieselsaurav/parix52</a>.</p><p>The RGB under each key shines through the legends and can be dimmed or switched off from the board. With every LED on, expect about a day between charges; dimmed or off, weeks. The OLED on the left half shows your active layer and charge.</p>"
           }
         }
       },
@@ -311,7 +305,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "Pre-order: pay now, the first batch ships November 2026 from Bengaluru. Full refund any time before dispatch; 12-month warranty after it.",
+            "text": "Built to order: pay now, ships in 3–4 weeks from Bengaluru. Full refund any time before dispatch; 12-month warranty after it.",
             "text_style": "body"
           }
         },
@@ -367,7 +361,7 @@
         "cta_link": "",
         "padding_top": 72,
         "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-52-right-half-trackpad.jpg",
+        "image": "shopify://shop_images/parix-52-right-half-trackpad-black.jpg",
         "media_caption": "Right half, first unit"
       }
     }

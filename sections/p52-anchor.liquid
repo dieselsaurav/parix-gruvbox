@@ -1,4 +1,5 @@
-<div id="{{ section.settings.anchor_id | default: 'p52-buy' }}" aria-hidden="true"></div>
+{%- comment -%} base.css hides div:empty; .p52-anchor in section-p52.css forces this one back to display:block so in-page links can jump to it (2026-10-21). {%- endcomment -%}
+<div id="{{ section.settings.anchor_id | default: 'p52-buy' }}" class="p52-anchor" aria-hidden="true"></div>
 {% schema %}
 { "name": "P52 Anchor", "tag": "div", "enabled_on": { "templates": ["product"] },
   "settings": [ { "type": "text", "id": "anchor_id", "default": "p52-buy", "label": "Anchor id" } ],
