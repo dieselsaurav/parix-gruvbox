@@ -1,0 +1,31 @@
+{{ 'section-p52.css' | asset_url | stylesheet_tag }}
+<section id="p52-box" class="p52-box color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width" style="padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;">
+    {%- if section.settings.eyebrow != blank -%}<span class="p52-eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
+    <h2 class="p52-heading h1">{{ section.settings.heading }}</h2>
+    {%- if section.settings.text != blank -%}<div class="p52-text">{{ section.settings.text }}</div>{%- endif -%}
+    <ul class="p52-box__list">
+      {%- for block in section.blocks -%}
+        <li class="p52-box__item" {{ block.shopify_attributes }}>{{ block.settings.item | escape }}</li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{% schema %}
+{
+  "name": "P52 In the box",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "text", "id": "eyebrow", "default": "ls ./box", "label": "Eyebrow" },
+    { "type": "inline_richtext", "id": "heading", "default": "What's in the box", "label": "Heading" },
+    { "type": "richtext", "id": "text", "label": "Text" },
+    { "type": "color_scheme", "id": "color_scheme", "default": "scheme-1", "label": "Color scheme" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding top", "default": 72 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding bottom", "default": 72 }
+  ],
+  "blocks": [ { "type": "item", "name": "Item", "settings": [ { "type": "text", "id": "item", "default": "Item", "label": "Item" } ] } ],
+  "presets": [ { "name": "P52 In the box" } ]
+}
+{% endschema %}

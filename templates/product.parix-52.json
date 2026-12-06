@@ -1,0 +1,381 @@
+{
+  "sections": {
+    "hero": {
+      "type": "p52-hero",
+      "blocks": {},
+      "block_order": [],
+      "settings": {
+        "eyebrow": "Our own design",
+        "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
+        "heading_size": "h0",
+        "subtext": "<p>Wireless, with a trackpad built in. Fifty-two keys, tented, lit, designed and built in Bengaluru.</p>",
+        "show_price": true,
+        "price_note": "Everything included, free shipping across India. Built to order. Ships in 3–4 weeks.",
+        "cta_label": "Order now",
+        "cta2_label": "See what's on it",
+        "cta2_link": "#p52-layout",
+        "color_scheme": "scheme-3",
+        "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-product-angled-1080p-v2.mp4?v=1792396362",
+        "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
+        "media_caption": "The first unit, filmed in the workshop."
+      }
+    },
+    "bar": {
+      "type": "p52-sticky-bar",
+      "settings": {
+        "cta_label": "Order now",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "f1": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-layout",
+        "eyebrow": "01 / layout",
+        "heading": "Fifty-two keys. <strong>Nothing out of reach.</strong>",
+        "text": "<p>A laptop keyboard is one flat slab with the rows shifted sideways, a shape left over from typewriters. The Parix 52 is two halves, each with six columns, four rows and two thumb keys, staggered to the length of your own fingers. Numbers, symbols and arrows all sit under your hands. Your pinkies stretch less and your wrists stay straight.</p><p>Kailh Choc v2 Red linear switches underneath, with a clear top so the lights come through: 43 gf, short travel, smooth and quiet. Hot-swap, so any Choc v2 switch can go in later.</p>",
+        "shot_note": "Top-down, one half, hand at rest with fingers on home row; the column stagger and the two thumb keys must read at a glance.",
+        "media_position": "left",
+        "full_bleed": false,
+        "color_scheme": "scheme-1",
+        "cta_label": "See the default layout",
+        "cta_link": "https://github.com/dieselsaurav/parix52",
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-52-left-half-black.jpg",
+        "media_caption": "Left half, first unit"
+      }
+    },
+    "f2": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-wireless",
+        "eyebrow": "03 / wireless and tenting",
+        "heading": "Each half goes <strong>where your hand is.</strong>",
+        "text": "<p>No cable between the halves, none needed to the computer. Bluetooth to your machines, switch between them from the board, USB-C to charge. Set the halves a shoulder's width apart and your shoulders open up; your wrists stop bending inward the way they do on a single slab.</p><p>The 10° tenting bar holds on with magnets: on for the desk, off for the bag. An RGB LED under every key, a small OLED on the left half for layer and charge, and a 1200 mAh cell in each half, so it runs for weeks with the lights off.</p>",
+        "shot_note": "Wide, both halves a shoulder apart with the laptop between them, tenting bars on, no cable anywhere in frame.",
+        "media_position": "left",
+        "full_bleed": true,
+        "color_scheme": "scheme-1",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-52-pair-wide-black.jpg",
+        "media_caption": "First unit, no cable between the halves"
+      }
+    },
+    "specs": {
+      "type": "p52-specs",
+      "blocks": {
+        "s1": {
+          "type": "row",
+          "settings": {
+            "label": "Keys",
+            "value": "52, column-staggered, two thumb keys per half"
+          }
+        },
+        "s2": {
+          "type": "row",
+          "settings": {
+            "label": "Switches",
+            "value": "Kailh Choc v2 Red linear, 43 gf, hot-swap"
+          }
+        },
+        "s3": {
+          "type": "row",
+          "settings": {
+            "label": "Keycaps",
+            "value": "Shine-through, black"
+          }
+        },
+        "s4": {
+          "type": "row",
+          "settings": {
+            "label": "Trackpad",
+            "value": "40 mm Cirque, right half"
+          }
+        },
+        "s5": {
+          "type": "row",
+          "settings": {
+            "label": "Wireless",
+            "value": "Bluetooth, multi-device; USB-C"
+          }
+        },
+        "s6": {
+          "type": "row",
+          "settings": {
+            "label": "Battery",
+            "value": "1200 mAh per half"
+          }
+        },
+        "s7": {
+          "type": "row",
+          "settings": {
+            "label": "Lights and display",
+            "value": "Per-key RGB; OLED, left half"
+          }
+        },
+        "s8": {
+          "type": "row",
+          "settings": {
+            "label": "Tenting and case",
+            "value": "10° magnetic bar; black PLA"
+          }
+        },
+        "s9": {
+          "type": "row",
+          "settings": {
+            "label": "Size",
+            "value": "140 × 135 mm per half"
+          }
+        },
+        "s10": {
+          "type": "row",
+          "settings": {
+            "label": "Firmware",
+            "value": "RMK; remap live in Vial"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "settings": {
+        "eyebrow": "cat specs.txt",
+        "heading": "At a glance",
+        "color_scheme": "scheme-3",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "columns": "5"
+      }
+    },
+    "box": {
+      "type": "p52-box",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "item": "Parix 52, both halves, assembled and tested, Kailh Choc v2 Red linear switches and black shine-through keycaps fitted"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "item": "10° magnetic tenting bars, one per half, printed in black to match the case"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2"
+      ],
+      "settings": {
+        "eyebrow": "ls ./box",
+        "heading": "What's in the box",
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "q1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When does it ship, and can I cancel?",
+            "icon": "none",
+            "row_content": "<p>We build each board to order. Yours ships 3–4 weeks after you order, from Bengaluru; we email you a date when your board is on the bench. Cancel any time before dispatch for a full refund: email us or DM @parix_in with your order number.</p>"
+          }
+        },
+        "q2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "I've never used a split keyboard. Will I manage?",
+            "icon": "none",
+            "row_content": "<p>Yes, with a little patience. The stagger and thumb keys feel odd for a few days, then obvious; most people are back to their usual speed within two weeks. You get a starter layout and <a href=\"/pages/firmware\">a short guide</a>, and you can ask us anything.</p>"
+          }
+        },
+        "q3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I change the switches later?",
+            "icon": "none",
+            "row_content": "<p>Yes. The first batch ships with Kailh Choc v2 Red linear switches, and every socket is hot-swap for any Kailh Choc v2. Pull one out, push another in, no soldering. The caps are MX-stem too, so other MX-stem sets fit.</p>"
+          }
+        },
+        "q4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Does it work with Mac, Windows and Linux?",
+            "icon": "none",
+            "row_content": "<p>Yes. To the computer it is a standard Bluetooth keyboard, or a USB keyboard when plugged in. The layout lives on the board, so it is identical on every machine you pair, and you switch between them from the keys.</p>"
+          }
+        },
+        "q5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What does the trackpad do?",
+            "icon": "none",
+            "row_content": "<p>A 40 mm Cirque pad on the right half, a thumb's reach from the keys, with a concave overlay so your thumb finds the centre. Move the pointer, scroll and click without lifting your hand. For drawing or gaming, keep a mouse.</p>"
+          }
+        },
+        "q6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if something goes wrong? What's the warranty?",
+            "icon": "none",
+            "row_content": "<p>Twelve months from dispatch, the same warranty as every Parix board, covering defects in the board, controller, display, trackpad, sockets and case under normal use. Message us; we designed and built it in our own workshop in Bengaluru, so we can fix it. The controller, display and every switch are socketed, so most fixes are a part, not a board, and we cover return shipping within India. Changing switches, keycaps or the keymap does not affect the warranty. <a href=\"/pages/warranty\">Full terms.</a></p>"
+          }
+        },
+        "q7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is there a cable in the box?",
+            "icon": "none",
+            "row_content": "<p>No. Any USB-C cable charges each half and connects the board to Vial for remapping; you almost certainly own one already. Day to day it runs over Bluetooth and needs no cable at all.</p>"
+          }
+        },
+        "q8": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "How do I change the layout, and what are the lights and screen for?",
+            "icon": "none",
+            "row_content": "<p>The board runs RMK, open-source firmware, configured in Vial: plug in over USB-C, click a key, choose what it does, and it changes on the board as you watch. Nothing to flash. Layers put numbers, symbols and arrows under your fingers; you start from our layout and we help with the first changes. <a href=\"/pages/firmware\">Keymap and firmware guide</a>; the firmware and the default layout (seven layers with home-row mods, number row on top) are public at <a href=\"https://github.com/dieselsaurav/parix52\">github.com/dieselsaurav/parix52</a>.</p><p>The RGB under each key shines through the legends and can be dimmed or switched off from the board. With every LED on, expect about a day between charges; dimmed or off, weeks. The OLED on the left half shows your active layer and charge.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q8",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7"
+      ],
+      "settings": {
+        "caption": "man parix-52",
+        "heading": "Questions",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "color_scheme": "scheme-1",
+        "container_color_scheme": "scheme-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "buy": {
+      "type": "main-product",
+      "blocks": {
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "none"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Built to order: pay now, ships in 3–4 weeks from Bengaluru. Full refund any time before dispatch; 12-month warranty after it.",
+            "text_style": "body"
+          }
+        },
+        "founder": {
+          "type": "text",
+          "settings": {
+            "text": "From Saurav, founder — I've hand-built more than 200 split keyboards in Bengaluru since Parix started. The 52 is the board I designed to be the one I use every day. Every unit is assembled and tested here before it ships, and if anything goes wrong in the first 12 months, we fix it.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "price",
+        "text",
+        "variant_picker",
+        "buy_buttons",
+        "founder"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-3",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 24,
+        "padding_bottom": 72
+      }
+    },
+    "buy_anchor": {
+      "type": "p52-anchor",
+      "settings": {
+        "anchor_id": "p52-buy"
+      }
+    },
+    "f4b": {
+      "type": "p52-feature",
+      "settings": {
+        "anchor": "p52-trackpad",
+        "eyebrow": "02 / trackpad",
+        "heading": "Point, scroll, click. <strong>Without leaving home row.</strong>",
+        "text": "<p>A 40 mm Cirque trackpad on the inner edge of the right half, a thumb's reach from the keys. Move the pointer, scroll, click, then carry on typing. Your hand stays on the board.</p><p>No mouse in the bag. No reach to the right every time you need a cursor.</p>",
+        "shot_note": "Right half, three-quarter view, thumb on the concave overlay, cursor visible on the screen behind.",
+        "media_position": "right",
+        "full_bleed": false,
+        "color_scheme": "scheme-3",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-52-right-half-trackpad-black.jpg",
+        "media_caption": "Right half, first unit"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "bar",
+    "buy_anchor",
+    "buy",
+    "f1",
+    "f4b",
+    "f2",
+    "specs",
+    "box",
+    "faq"
+  ]
+}
