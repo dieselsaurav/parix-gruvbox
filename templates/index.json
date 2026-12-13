@@ -73,8 +73,8 @@
         "padding_top": 64,
         "padding_bottom": 64,
         "eyebrow": "~/parix/keyboards/parix",
-        "description": "<p>Hand-assembled in Bengaluru, built to order with open-source firmware. Free shipping India-wide.</p>",
-        "show_description": true
+        "description": "<p>Hand-assembled in Bengaluru, with open-source firmware. Free shipping India-wide.</p>",
+        "show_description": false
       }
     },
     "classic_keyboards": {
