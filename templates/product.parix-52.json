@@ -364,6 +364,22 @@
         "image": "shopify://shop_images/parix-52-right-half-trackpad-black.jpg",
         "media_caption": "Right half, first unit"
       }
+    },
+    "other_board": {
+      "type": "parix-showcase",
+      "settings": {
+        "product": "parix-42-wireless-low-profile-split-keyboard",
+        "link": "/products/parix-42-wireless-low-profile-split-keyboard",
+        "price": "₹14,999",
+        "eyebrow": "New · in stock",
+        "heading": "Parix 42. <strong>The compact split keyboard.</strong>",
+        "cta_label": "See the Parix 42",
+        "image": "shopify://shop_images/parix-42-hero-black-topdown.jpg",
+        "media_caption": "Engineering render",
+        "tone": "light",
+        "color_scheme": "scheme-3",
+        "padding_bottom": 0
+      }
     }
   },
   "order": [
@@ -376,6 +392,7 @@
     "f2",
     "specs",
     "box",
-    "faq"
+    "faq",
+    "other_board"
   ]
 }

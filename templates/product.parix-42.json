@@ -387,6 +387,23 @@
         "image": "shopify://shop_images/parix-42-right-half-trackpad-black.jpg",
         "media_caption": "Engineering render"
       }
+    },
+    "other_board": {
+      "type": "parix-showcase",
+      "settings": {
+        "product": "parix-52-wireless-low-profile-split-keyboard",
+        "link": "/products/parix-52-wireless-low-profile-split-keyboard",
+        "price": "₹21,999",
+        "eyebrow": "Order now · built to order",
+        "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
+        "cta_label": "See the Parix 52",
+        "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
+        "media_caption": "The first unit, filmed in the workshop.",
+        "tone": "dark",
+        "color_scheme": "scheme-3",
+        "padding_bottom": 72,
+        "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-home-topdown-720p.mp4?v=1792399208"
+      }
     }
   },
   "order": [
@@ -399,6 +416,7 @@
     "f2",
     "specs",
     "box",
-    "faq"
+    "faq",
+    "other_board"
   ]
 }

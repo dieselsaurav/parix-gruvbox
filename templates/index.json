@@ -122,7 +122,7 @@
           "settings": {
             "icon_text": "firmware.flash()",
             "title": "Fully Programmable",
-            "text": "<p>Open-source firmware (RMK, ZMK or QMK) lets you remap every key. Macros, layers, tap-dance, combos — your keyboard, your rules. Open source, forever.</p>"
+            "text": "<p>Open-source firmware lets you remap every key. Macros, layers, tap-dance, combos — your keyboard, your rules. Open source, forever.</p>"
           }
         }
       },
@@ -159,7 +159,7 @@
           "type": "column",
           "settings": {
             "title": "Open firmware, out of the box",
-            "text": "<p>All our keyboards ship with open-source firmware — RMK, ZMK or QMK. Remap keys, build layers, flash macros — your layout, your rules. No vendor lock-in, ever.</p>",
+            "text": "<p>All our keyboards ship with open-source firmware. Remap keys, build layers, flash macros — your layout, your rules. No vendor lock-in, ever.</p>",
             "link_label": "",
             "link": ""
           }
@@ -167,8 +167,8 @@
         "column-2": {
           "type": "column",
           "settings": {
-            "title": "Made to Order, Not Off a Shelf",
-            "text": "<p>We build your keyboard after you order it — hand-assembled, tested, and dispatched in 3–4 weeks. Free shipping anywhere in India.</p>",
+            "title": "In Stock or Built to Order",
+            "text": "<p>The Parix 42 is in stock and dispatched the same week. The Parix 52 is built after you order it and ships in 3–4 weeks. Free shipping anywhere in India.</p>",
             "link_label": "",
             "link": ""
           }
