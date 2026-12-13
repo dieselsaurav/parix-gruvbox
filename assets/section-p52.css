@@ -122,3 +122,15 @@ div.p52-anchor[aria-hidden] { display: block; height: 0; margin: 0; padding: 0; 
 /* button reads Order now while the variant is orderable; Dawn's own Sold out text shows otherwise */
 [id$="__buy"] .product-form__submit:not([disabled]) > span { font-size: 0; }
 [id$="__buy"] .product-form__submit:not([disabled]) > span::after { content: "Order now"; font-size: 1.5rem; letter-spacing: 0.1rem; }
+
+/* Featured keyboards carousel (home): full-bleed feature slides on a scroll-snap track */
+.p52-carousel { position: relative; }
+.p52-carousel__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -ms-overflow-style: none; }
+.p52-carousel__track::-webkit-scrollbar { display: none; }
+.p52-carousel__slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; }
+.p52-carousel .p52-feature--full .p52-feature__media { border-top: 0; margin-bottom: 3.6rem; }
+.p52-carousel__nav { display: flex; align-items: center; justify-content: center; gap: 2rem; margin-top: 3rem; font-family: var(--font-mono-family); font-size: 1.4rem; }
+.p52-carousel__nav[hidden] { display: none; }
+.p52-carousel__btn { appearance: none; background: none; border: 0; padding: 0.8rem 0.6rem; cursor: pointer; font: inherit; color: rgba(var(--color-foreground), 0.75); }
+.p52-carousel__btn:hover, .p52-carousel__btn:focus-visible { color: var(--gruvbox-yellow, #FABD2F); }
+.p52-carousel__count { color: rgba(var(--color-foreground), 0.55); letter-spacing: 0.08em; }
