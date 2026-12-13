@@ -57,6 +57,14 @@ div.p52-anchor[aria-hidden] { display: block; height: 0; margin: 0; padding: 0; 
 .p52-feature--full .p52-feature__grid { grid-template-columns: 1fr; }
 .p52-feature--full .p52-feature__copy { max-width: 78rem; margin: 0 auto; text-align: center; }
 
+/* Feature detail rows: short label / value pairs under the copy */
+.p52-feature__rows { margin: 2.4rem 0 2rem; padding: 0; border-top: 1px solid rgba(var(--color-foreground), 0.12); text-align: left; }
+.p52-feature__row { display: grid; grid-template-columns: 1fr; gap: 0.4rem; padding: 1.3rem 0; border-bottom: 1px solid rgba(var(--color-foreground), 0.12); }
+.p52-feature__row dt { font-family: var(--font-mono-family); font-size: 1.1rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(var(--color-foreground), 0.55); margin: 0; }
+.p52-feature__row dd { margin: 0; font-family: var(--font-prose-family); font-size: 1.5rem; line-height: 1.4; color: rgba(var(--color-foreground), 0.92); }
+@media screen and (min-width: 750px) { .p52-feature__row { grid-template-columns: 14rem 1fr; gap: 2rem; align-items: baseline; } }
+.p52-feature--full .p52-feature__rows { max-width: 56rem; margin-left: auto; margin-right: auto; }
+
 /* Specs */
 .p52-specs__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin: 2.4rem 0 0; border-top: 1px solid rgba(var(--color-foreground), 0.12); }
 .p52-specs__item { padding: 1.8rem 1.6rem 1.8rem 0; border-bottom: 1px solid rgba(var(--color-foreground), 0.12); margin: 0; min-width: 0; }

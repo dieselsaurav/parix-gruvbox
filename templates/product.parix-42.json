@@ -1,0 +1,404 @@
+{
+  "sections": {
+    "hero": {
+      "type": "p52-hero",
+      "blocks": {},
+      "block_order": [],
+      "settings": {
+        "eyebrow": "New from the workshop",
+        "heading": "Parix 42. <strong>The compact split keyboard.</strong>",
+        "heading_size": "h0",
+        "subtext": "<p>Wireless, with a trackpad under your right thumb. Forty-two keys, tented, hand-built in Bengaluru.</p>",
+        "show_price": true,
+        "price_note": "Everything included, free shipping across India. In stock. Dispatched the same week.",
+        "cta_label": "Order now",
+        "cta2_label": "See what's on it",
+        "cta2_link": "#p42-layout",
+        "color_scheme": "scheme-3",
+        "image": "shopify://shop_images/parix-42-hero-black-topdown.jpg",
+        "media_caption": "Engineering render"
+      }
+    },
+    "bar": {
+      "type": "p52-sticky-bar",
+      "settings": {
+        "cta_label": "Order now",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "f1": {
+      "type": "p52-feature",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "label": "Keys",
+            "value": "42, column-staggered"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "label": "Spacing",
+            "value": "19.05 mm"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "label": "Switches",
+            "value": "Kailh Choc v2 Red linear, hot-swap"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "settings": {
+        "anchor": "p42-layout",
+        "eyebrow": "01 / layout",
+        "heading": "Forty-two keys. <strong>Every one under a finger.</strong>",
+        "text": "<p>Two halves, each with three rows of six keys and three thumb keys, staggered in columns to the length of your fingers. There is no number row: layers put numbers, symbols and navigation under your hands, so they stay on the home row.</p><p>Kailh Choc v2 Red linear switches under plain black low-profile caps, no legends. Hot-swap, so any Choc v2 switch can go in later.</p>",
+        "shot_note": "",
+        "media_position": "left",
+        "full_bleed": false,
+        "color_scheme": "scheme-1",
+        "cta_label": "Keymap and firmware guide",
+        "cta_link": "/pages/firmware",
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-42-left-half-black.jpg",
+        "media_caption": "Engineering render"
+      }
+    },
+    "f2": {
+      "type": "p52-feature",
+      "blocks": {},
+      "block_order": [],
+      "settings": {
+        "anchor": "p42-wireless",
+        "eyebrow": "03 / wireless and tenting",
+        "heading": "Each half goes <strong>where your hand is.</strong>",
+        "text": "<p>No cable between the halves, none needed to the computer. The halves link to each other over Bluetooth, and the keyboard connects to your machine over Bluetooth or USB-C. A rechargeable cell in each half charges over USB-C.</p><p>Two magnetic legs per half tent the board at 10°: on for the desk, off for the bag. A small OLED on the left half shows your active layer. There is no backlight.</p>",
+        "shot_note": "",
+        "media_position": "left",
+        "full_bleed": true,
+        "color_scheme": "scheme-1",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-42-pair-wide-black.jpg",
+        "media_caption": "Engineering render"
+      }
+    },
+    "specs": {
+      "type": "p52-specs",
+      "blocks": {
+        "s1": {
+          "type": "row",
+          "settings": {
+            "label": "Keys",
+            "value": "42, column-staggered, three thumb keys per half"
+          }
+        },
+        "s2": {
+          "type": "row",
+          "settings": {
+            "label": "Switches",
+            "value": "Kailh Choc v2 Red linear, hot-swap"
+          }
+        },
+        "s3": {
+          "type": "row",
+          "settings": {
+            "label": "Keycaps",
+            "value": "Low-profile black, MX stem"
+          }
+        },
+        "s4": {
+          "type": "row",
+          "settings": {
+            "label": "Trackpad",
+            "value": "Azoteq TPS43, 43 × 40 mm, right half"
+          }
+        },
+        "s5": {
+          "type": "row",
+          "settings": {
+            "label": "Wireless",
+            "value": "Bluetooth, multi-device; USB-C"
+          }
+        },
+        "s6": {
+          "type": "row",
+          "settings": {
+            "label": "Display",
+            "value": "OLED, left half"
+          }
+        },
+        "s7": {
+          "type": "row",
+          "settings": {
+            "label": "Lighting",
+            "value": "None"
+          }
+        },
+        "s8": {
+          "type": "row",
+          "settings": {
+            "label": "Tenting and case",
+            "value": "10° magnetic legs; black PLA"
+          }
+        },
+        "s9": {
+          "type": "row",
+          "settings": {
+            "label": "Firmware",
+            "value": "RMK; remap live in Vial"
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "settings": {
+        "eyebrow": "cat specs.txt",
+        "heading": "At a glance",
+        "color_scheme": "scheme-3",
+        "padding_top": 56,
+        "padding_bottom": 56,
+        "columns": "3"
+      }
+    },
+    "box": {
+      "type": "p52-box",
+      "blocks": {
+        "i1": {
+          "type": "item",
+          "settings": {
+            "item": "Parix 42, both halves, assembled and tested, Kailh Choc v2 Red linear switches and black low-profile keycaps fitted"
+          }
+        },
+        "i2": {
+          "type": "item",
+          "settings": {
+            "item": "10° magnetic tenting legs, two per half, in black to match the case"
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2"
+      ],
+      "settings": {
+        "eyebrow": "ls ./box",
+        "heading": "What's in the box",
+        "color_scheme": "scheme-1",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "q1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When does it ship?",
+            "icon": "none",
+            "row_content": "<p>It is in stock and dispatched the same week, from Bengaluru, with free shipping across India.</p>"
+          }
+        },
+        "q2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "I've never used a split keyboard. Will I manage?",
+            "icon": "none",
+            "row_content": "<p>Yes, with a little patience. The stagger and thumb keys feel odd for a few days, then obvious; most people are back to their usual speed within two weeks. You get a starter layout and <a href=\"/pages/firmware\">a short guide</a>, and you can ask us anything.</p>"
+          }
+        },
+        "q3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "There is no number row. Where are the numbers?",
+            "icon": "none",
+            "row_content": "<p>On a layer. Hold a thumb key and the keys under your hand become numbers, symbols or navigation, so your fingers never leave the home row. The board runs RMK, open-source firmware, configured in Vial: plug in over USB-C, click a key, choose what it does, and it changes on the board as you watch. Nothing to flash. <a href=\"/pages/firmware\">Keymap and firmware guide.</a></p>"
+          }
+        },
+        "q4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What does the trackpad do?",
+            "icon": "none",
+            "row_content": "<p>An Azoteq TPS43 pad, 43 × 40 mm, on the right half under your thumb. Move the pointer, tap to click, tap with two fingers for a right click, scroll with two fingers, tap and hold to drag. For drawing or gaming, keep a mouse.</p>"
+          }
+        },
+        "q5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if something goes wrong? What's the warranty?",
+            "icon": "none",
+            "row_content": "<p>Twelve months from dispatch, the same warranty as every Parix board, covering defects in the board, controller, display, trackpad, sockets and case under normal use. Message us; we build it in our own workshop in Bengaluru, so we can fix it. The controller and every switch are socketed, so most fixes are a part, not a board, and we cover return shipping within India. Changing switches, keycaps or the keymap does not affect the warranty. <a href=\"/pages/warranty\">Full terms.</a></p>"
+          }
+        },
+        "q6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is there a cable in the box?",
+            "icon": "none",
+            "row_content": "<p>No. Any USB-C cable charges each half and connects the board to Vial for remapping; you almost certainly own one already. Day to day it runs over Bluetooth and needs no cable at all.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6"
+      ],
+      "settings": {
+        "caption": "man parix-42",
+        "heading": "Questions",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "color_scheme": "scheme-1",
+        "container_color_scheme": "scheme-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "buy": {
+      "type": "main-product",
+      "blocks": {
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "In stock: dispatched the same week from Bengaluru. Free shipping across India; 12-month warranty.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "price",
+        "text",
+        "buy_buttons"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-3",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 24,
+        "padding_bottom": 72
+      }
+    },
+    "buy_anchor": {
+      "type": "p52-anchor",
+      "settings": {
+        "anchor_id": "p52-buy"
+      }
+    },
+    "f4b": {
+      "type": "p52-feature",
+      "blocks": {
+        "r1": {
+          "type": "row",
+          "settings": {
+            "label": "Trackpad",
+            "value": "Azoteq TPS43, 43 × 40 mm"
+          }
+        },
+        "r2": {
+          "type": "row",
+          "settings": {
+            "label": "Click",
+            "value": "Tap to click; two-finger tap for right click"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "label": "Scroll",
+            "value": "Two fingers"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "label": "Drag",
+            "value": "Tap, then hold"
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4"
+      ],
+      "settings": {
+        "anchor": "p42-trackpad",
+        "eyebrow": "02 / trackpad",
+        "heading": "Point, scroll, click. <strong>Without leaving home row.</strong>",
+        "text": "<p>An Azoteq TPS43 trackpad on the right half, under your thumb. Touch it and the pointer moves, then carry on typing. Your hand stays on the board.</p>",
+        "shot_note": "",
+        "media_position": "right",
+        "full_bleed": false,
+        "color_scheme": "scheme-3",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 72,
+        "padding_bottom": 72,
+        "image": "shopify://shop_images/parix-42-right-half-trackpad-black.jpg",
+        "media_caption": "Engineering render"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "bar",
+    "buy_anchor",
+    "buy",
+    "f1",
+    "f4b",
+    "f2",
+    "specs",
+    "box",
+    "faq"
+  ]
+}

@@ -22,6 +22,13 @@
         {%- if section.settings.eyebrow != blank -%}<span class="p52-eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
         <h2 class="p52-heading h1">{{ section.settings.heading }}</h2>
         <div class="p52-text">{{ section.settings.text }}</div>
+        {%- if section.blocks.size > 0 -%}
+          <dl class="p52-feature__rows">
+            {%- for block in section.blocks -%}
+              <div class="p52-feature__row" {{ block.shopify_attributes }}><dt>{{ block.settings.label | escape }}</dt><dd>{{ block.settings.value }}</dd></div>
+            {%- endfor -%}
+          </dl>
+        {%- endif -%}
         {%- if section.settings.cta_label != blank -%}
           <a href="{{ section.settings.cta_link }}" class="link">{{ section.settings.cta_label | escape }} &rarr;</a>
         {%- endif -%}
@@ -52,6 +59,9 @@
     { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding top", "default": 72 },
     { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding bottom", "default": 72 }
   ],
+  "blocks": [ { "type": "row", "name": "Detail row", "limit": 5, "settings": [
+    { "type": "text", "id": "label", "default": "Trackpad", "label": "Label" },
+    { "type": "inline_richtext", "id": "value", "default": "43 × 40 mm", "label": "Value" } ] } ],
   "presets": [ { "name": "P52 Feature" } ]
 }
 {% endschema %}
