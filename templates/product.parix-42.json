@@ -81,7 +81,7 @@
         "anchor": "p42-wireless",
         "eyebrow": "03 / wireless and tenting",
         "heading": "Each half goes <strong>where your hand is.</strong>",
-        "text": "<p>No cable between the halves, none needed to the computer. The halves link to each other over Bluetooth, and the keyboard connects to your machine over Bluetooth or USB-C. A rechargeable cell in each half charges over USB-C.</p><p>Two magnetic legs per half tent the board at 10°: on for the desk, off for the bag. There is no backlight.</p>",
+        "text": "<p>No cable between the halves, none needed to the computer. The halves link to each other over Bluetooth, and the keyboard connects to your machine over Bluetooth or USB-C. A rechargeable cell in each half charges over USB-C.</p><p>Two magnetic legs per half tent the board at 10°: on for the desk, off for the bag. A small OLED on the left half shows your active layer. There is no backlight.</p>",
         "shot_note": "",
         "media_position": "left",
         "full_bleed": true,
@@ -136,7 +136,7 @@
           "type": "row",
           "settings": {
             "label": "Display",
-            "value": "None"
+            "value": "OLED, left half"
           }
         },
         "s7": {
@@ -249,7 +249,7 @@
           "settings": {
             "heading": "What if something goes wrong? What's the warranty?",
             "icon": "none",
-            "row_content": "<p>Twelve months from dispatch, the same warranty as every Parix board, covering defects in the board, controller, trackpad, sockets and case under normal use. Message us; we build it in our own workshop in Bengaluru, so we can fix it. The controller and every switch are socketed, so most fixes are a part, not a board, and we cover return shipping within India. Changing switches, keycaps or the keymap does not affect the warranty. <a href=\"/pages/warranty\">Full terms.</a></p>"
+            "row_content": "<p>Twelve months from dispatch, the same warranty as every Parix board, covering defects in the board, controller, display, trackpad, sockets and case under normal use. Message us; we build it in our own workshop in Bengaluru, so we can fix it. The controller and every switch are socketed, so most fixes are a part, not a board, and we cover return shipping within India. Changing switches, keycaps or the keymap does not affect the warranty. <a href=\"/pages/warranty\">Full terms.</a></p>"
           }
         },
         "q6": {
