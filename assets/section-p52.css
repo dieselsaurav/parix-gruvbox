@@ -129,10 +129,10 @@ div.p52-anchor[aria-hidden] { display: block; height: 0; margin: 0; padding: 0; 
 .p52-carousel__track::-webkit-scrollbar { display: none; }
 .p52-carousel__slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; }
 .p52-carousel .p52-feature--full .p52-feature__media { border-top: 0; margin-bottom: 3.6rem; }
-/* Controls sit on the image, bottom right: the nav is an overlay the same shape as the media */
-.p52-carousel__nav { position: absolute; top: 0; left: 0; right: 0; aspect-ratio: 21 / 9; z-index: 2; pointer-events: none; display: flex; align-items: flex-end; justify-content: flex-end; gap: 0.4rem; padding: 1rem; font-family: var(--font-mono-family); font-size: 1.3rem; }
+/* Controls sit on the image: the nav is an overlay the same shape as the media, arrows mid-height at either edge, counter bottom right */
+.p52-carousel__nav { position: absolute; top: 0; left: 0; right: 0; aspect-ratio: 21 / 9; z-index: 2; pointer-events: none; display: flex; align-items: center; justify-content: space-between; padding: 1rem; font-family: var(--font-mono-family); font-size: 1.4rem; }
 .p52-carousel__nav[hidden] { display: none; }
 .p52-carousel__nav > * { pointer-events: auto; background: rgba(29,32,33,0.7); border-radius: 0.3rem; }
-.p52-carousel__btn { appearance: none; border: 0; padding: 0.6rem 0.8rem; cursor: pointer; font: inherit; color: rgba(235,219,178,0.9); }
+.p52-carousel__btn { appearance: none; border: 0; padding: 1rem 0.9rem; cursor: pointer; font: inherit; color: rgba(235,219,178,0.9); }
 .p52-carousel__btn:hover, .p52-carousel__btn:focus-visible { color: var(--gruvbox-yellow, #FABD2F); }
-.p52-carousel__count { padding: 0.6rem 0.8rem; color: rgba(235,219,178,0.75); letter-spacing: 0.08em; }
+.p52-carousel__count { position: absolute; right: 1rem; bottom: 1rem; font-size: 1.1rem; padding: 0.3rem 0.6rem; color: rgba(235,219,178,0.75); letter-spacing: 0.08em; }
