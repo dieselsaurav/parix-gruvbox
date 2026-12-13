@@ -1,7 +1,7 @@
 {{ 'section-p52.css' | asset_url | stylesheet_tag }}
 {%- comment -%}
-  One banner for the featured keyboards: each block is a slide in the full-bleed
-  p52-feature layout (media on top, centred copy). Scroll-snap track, so it swipes
+  One banner for the featured keyboards: each block is a slide, image and copy
+  side by side as one block (stacked on small screens). Scroll-snap track, so it swipes
   on touch and works without JavaScript; the script only adds the buttons, the
   counter and the optional auto-advance.
 {%- endcomment -%}
@@ -20,7 +20,7 @@
   <div class="p52-carousel__track" tabindex="0">
     {%- for block in section.blocks -%}
       <div
-        class="p52-carousel__slide p52-feature p52-feature--full"
+        class="p52-carousel__slide p52-feature"
         id="ParixSlide-{{ section.id }}-{{ forloop.index }}"
         role="group"
         aria-roledescription="slide"
@@ -39,13 +39,13 @@
             {%- if block.settings.video_url != blank -%}
               <video autoplay muted loop playsinline preload="metadata" poster="{% if block.settings.image != blank %}{{ block.settings.image | image_url: width: 1500 }}{% endif %}" aria-label="{{ media_alt | escape }}"><source src="{{ block.settings.video_url }}" type="video/mp4"></video>
             {%- elsif block.settings.image != blank -%}
-              {{ block.settings.image | image_url: width: 2400 | image_tag: loading: slide_loading, sizes: '100vw', widths: '750, 1100, 1500, 2000, 2400', alt: media_alt }}
+              {{ block.settings.image | image_url: width: 2400 | image_tag: loading: slide_loading, sizes: '(min-width: 990px) 60vw, 100vw', widths: '750, 1100, 1500, 2000, 2400', alt: media_alt }}
             {%- else -%}
               {{ 'product-2' | placeholder_svg_tag: 'placeholder-svg' }}
             {%- endif -%}
             {%- if block.settings.media_caption != blank -%}<span class="p52-feature__shot">{{ block.settings.media_caption | escape }}</span>{%- endif -%}
           </div>
-          <div class="p52-feature__copy page-width">
+          <div class="p52-feature__copy">
             {%- if block.settings.eyebrow != blank -%}<span class="p52-eyebrow">{{ block.settings.eyebrow | escape }}</span>{%- endif -%}
             <h2 class="p52-heading h1">{{ block.settings.heading }}</h2>
             <div class="p52-text">{{ block.settings.text }}</div>
