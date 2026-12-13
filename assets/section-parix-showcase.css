@@ -1,0 +1,21 @@
+/* Home: one full-width showcase per flagship keyboard. Centred name, tagline and button, with the
+   keyboard large underneath on the same background. Two tones: "light" matches the white studio
+   renders so the picture runs into the page; "dark" uses the site colours. Flat colours only. */
+.pxs { --pxs-accent: var(--gruvbox-yellow, #FABD2F); --pxs-eyebrow: var(--gruvbox-aqua, #8EC07C); --pxs-fg: rgb(var(--color-foreground)); --pxs-dim: rgba(var(--color-foreground), 0.7); text-align: center; overflow: hidden; }
+.pxs--light { --pxs-accent: #b57614; --pxs-eyebrow: #427b58; --pxs-fg: #282828; --pxs-dim: #504945; background: #f0f0f0; color: #282828; }
+.pxs__copy { max-width: 90rem; margin: 0 auto; padding: 5.6rem 1.5rem 0; }
+.pxs__eyebrow { display: block; font-family: var(--font-mono-family); font-size: 1.3rem; letter-spacing: 0.02em; color: var(--pxs-eyebrow); margin-bottom: 1.6rem; }
+.pxs__name { margin: 0; color: var(--pxs-fg); font-size: clamp(5.6rem, 9vw, 12rem); line-height: 0.92; letter-spacing: -0.03em; }
+.pxs__name strong { display: block; margin-top: 1.6rem; font-size: clamp(2rem, 0.3em, 3.4rem); line-height: 1.2; letter-spacing: 0; font-weight: 700; color: var(--pxs-accent); }
+.pxs__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.6rem 2.8rem; margin-top: 3.2rem; }
+.pxs__price { font-family: var(--font-mono-family); font-size: 2.2rem; line-height: 1; color: var(--pxs-dim); }
+.pxs__media { position: relative; display: block; max-width: 160rem; margin: 3.2rem auto 0; }
+.pxs__media img, .pxs__media video { display: block; width: 100%; height: auto; }
+.pxs__media .placeholder-svg { display: block; width: 100%; aspect-ratio: 21 / 9; opacity: 0.2; }
+.pxs--dark .pxs__media { margin-top: 4.8rem; }
+.pxs__caption { position: absolute; left: 1.2rem; bottom: 1.2rem; font-family: var(--font-mono-family); font-size: 1.1rem; line-height: 1.4; color: rgba(235, 219, 178, 0.8); background: rgba(29, 32, 33, 0.78); padding: 0.3rem 0.7rem; border-radius: 0.3rem; }
+@media screen and (min-width: 750px) {
+  .pxs__copy { padding-top: 7.2rem; }
+  /* The renders have empty space above the keyboard, so the picture can tuck up under the button */
+  .pxs--light .pxs__media { margin-top: -2rem; }
+}

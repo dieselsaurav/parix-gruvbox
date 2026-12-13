@@ -1,0 +1,64 @@
+{{ 'section-parix-showcase.css' | asset_url | stylesheet_tag }}
+{%- comment -%}
+  Home: a full-width showcase for one flagship keyboard. Centred name, tagline, price and
+  button, then the keyboard large underneath on the same background. Stack one per keyboard.
+{%- endcomment -%}
+{%- liquid
+  assign p = section.settings.product
+  assign show_url = section.settings.link
+  assign show_price = section.settings.price
+  if p != blank
+    assign show_url = p.url
+    assign show_price = p.price | money_without_currency | remove: '.00' | prepend: '₹'
+  endif
+  assign media_alt = section.settings.image.alt | default: section.settings.heading | strip_html
+  assign name_tag = 'h2'
+  assign img_loading = 'lazy'
+  if section.index == 1
+    assign name_tag = 'h1'
+    assign img_loading = 'eager'
+  endif
+-%}
+<div class="pxs pxs--{{ section.settings.tone }}{% if section.settings.tone == 'dark' %} color-{{ section.settings.color_scheme }} gradient{% endif %}" style="padding-bottom: {{ section.settings.padding_bottom }}px;">
+  <div class="pxs__copy">
+    {%- if section.settings.eyebrow != blank -%}<span class="pxs__eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
+    <{{ name_tag }} class="pxs__name">{{ section.settings.heading }}</{{ name_tag }}>
+    <div class="pxs__actions">
+      {%- if section.settings.cta_label != blank -%}<a href="{{ show_url }}" class="button button--primary">{{ section.settings.cta_label | escape }}</a>{%- endif -%}
+      {%- if show_price != blank -%}<span class="pxs__price">{{ show_price | escape }}</span>{%- endif -%}
+    </div>
+  </div>
+  <a class="pxs__media" href="{{ show_url }}" tabindex="-1" aria-hidden="true">
+    {%- if section.settings.video_url != blank -%}
+      <video autoplay muted loop playsinline preload="metadata" poster="{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1500 }}{% endif %}"><source src="{{ section.settings.video_url }}" type="video/mp4"></video>
+    {%- elsif section.settings.image != blank -%}
+      {{ section.settings.image | image_url: width: 3200 | image_tag: loading: img_loading, sizes: '(min-width: 1600px) 1600px, 100vw', widths: '750, 1100, 1500, 2000, 2400, 3200', alt: media_alt }}
+    {%- else -%}
+      {{ 'product-2' | placeholder_svg_tag: 'placeholder-svg' }}
+    {%- endif -%}
+    {%- if section.settings.media_caption != blank -%}<span class="pxs__caption">{{ section.settings.media_caption | escape }}</span>{%- endif -%}
+  </a>
+</div>
+{% schema %}
+{
+  "name": "Keyboard showcase",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["index"] },
+  "settings": [
+    { "type": "product", "id": "product", "label": "Product", "info": "Supplies the price and the link once the product is active." },
+    { "type": "url", "id": "link", "label": "Link (used while the product is a draft)" },
+    { "type": "text", "id": "price", "label": "Price (used while the product is a draft)" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "inline_richtext", "id": "heading", "default": "Parix 52. <strong>The split ergonomic keyboard.</strong>", "label": "Name and tagline", "info": "Bold text becomes the smaller line under the name." },
+    { "type": "text", "id": "cta_label", "label": "Button label" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
+    { "type": "text", "id": "media_caption", "label": "Caption over the picture" },
+    { "type": "select", "id": "tone", "label": "Tone", "default": "dark", "options": [ { "value": "light", "label": "Light, for white studio renders" }, { "value": "dark", "label": "Dark, site colours" } ] },
+    { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme (dark tone)" },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding bottom", "default": 0 }
+  ],
+  "presets": [ { "name": "Keyboard showcase" } ]
+}
+{% endschema %}

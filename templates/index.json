@@ -9,140 +9,37 @@
  */
 {
   "sections": {
-    "hero": {
-      "type": "parix-hero-carousel",
-      "blocks": {
-        "parix42": {
-          "type": "slide",
-          "settings": {
-            "tab_label": "Parix 42",
-            "eyebrow": "New · in stock",
-            "heading": "Parix 42. <strong>The compact split keyboard.</strong>",
-            "text": "<p>Forty-two keys, wireless, a trackpad under your right thumb, tented. Hand-built in Bengaluru. ₹14,999, everything included. In stock, dispatched the same week.</p>",
-            "image": "shopify://shop_images/parix-42-hero-black-topdown.jpg",
-            "media_caption": "Engineering render",
-            "cta_label": "See the Parix 42",
-            "cta_link": "/products/parix-42-wireless-low-profile-split-keyboard"
-          }
-        },
-        "parix52": {
-          "type": "slide",
-          "settings": {
-            "tab_label": "Parix 52",
-            "eyebrow": "Order now · built to order",
-            "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
-            "text": "<p>Our own design: fifty-two keys, wireless, a trackpad built in, tented and lit. Designed and built in Bengaluru. ₹21,999, everything included. Built to order, ships in 3–4 weeks.</p>",
-            "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
-            "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-home-topdown-720p.mp4?v=1792399208",
-            "media_caption": "The first unit, filmed in the workshop.",
-            "cta_label": "See the Parix 52",
-            "cta_link": "/products/parix-52-wireless-low-profile-split-keyboard"
-          }
-        }
-      },
-      "block_order": [
-        "parix42",
-        "parix52"
-      ],
+    "show42": {
+      "type": "parix-showcase",
       "settings": {
-        "label": "Featured keyboards",
-        "autoplay": 7,
-        "color_scheme": "scheme-3",
-        "padding_bottom": 24
-      }
-    },
-    "chapter42": {
-      "type": "parix-chapter",
-      "blocks": {
-        "f1": {
-          "type": "tile",
-          "settings": {
-            "image": "shopify://shop_images/parix-42-left-half-black.jpg",
-            "eyebrow": "01 / layout",
-            "heading": "Forty-two keys. <strong>Every one under a finger.</strong>",
-            "anchor": "#p42-layout"
-          }
-        },
-        "f4b": {
-          "type": "tile",
-          "settings": {
-            "image": "shopify://shop_images/parix-42-right-half-trackpad-black.jpg",
-            "eyebrow": "02 / trackpad",
-            "heading": "Point, scroll, click. <strong>Without leaving home row.</strong>",
-            "anchor": "#p42-trackpad"
-          }
-        },
-        "f2": {
-          "type": "tile",
-          "settings": {
-            "image": "shopify://shop_images/parix-42-pair-wide-black.jpg",
-            "eyebrow": "03 / wireless and tenting",
-            "heading": "Each half goes <strong>where your hand is.</strong>",
-            "anchor": "#p42-wireless"
-          }
-        }
-      },
-      "block_order": [
-        "f1",
-        "f4b",
-        "f2"
-      ],
-      "settings": {
-        "name": "Parix 42",
         "product": "parix-42-wireless-low-profile-split-keyboard",
         "link": "/products/parix-42-wireless-low-profile-split-keyboard",
         "price": "₹14,999",
+        "eyebrow": "New · in stock",
+        "heading": "Parix 42. <strong>The compact split keyboard.</strong>",
         "cta_label": "See the Parix 42",
+        "image": "shopify://shop_images/parix-42-hero-black-topdown.jpg",
+        "media_caption": "Engineering render",
+        "tone": "light",
         "color_scheme": "scheme-3",
-        "padding_top": 72,
-        "padding_bottom": 72
+        "padding_bottom": 0
       }
     },
-    "chapter52": {
-      "type": "parix-chapter",
-      "blocks": {
-        "f1": {
-          "type": "tile",
-          "settings": {
-            "image": "shopify://shop_images/parix-52-left-half-black.jpg",
-            "eyebrow": "01 / layout",
-            "heading": "Fifty-two keys. <strong>Nothing out of reach.</strong>",
-            "anchor": "#p52-layout"
-          }
-        },
-        "f4b": {
-          "type": "tile",
-          "settings": {
-            "image": "shopify://shop_images/parix-52-right-half-trackpad-black.jpg",
-            "eyebrow": "02 / trackpad",
-            "heading": "Point, scroll, click. <strong>Without leaving home row.</strong>",
-            "anchor": "#p52-trackpad"
-          }
-        },
-        "f2": {
-          "type": "tile",
-          "settings": {
-            "image": "shopify://shop_images/parix-52-pair-wide-black.jpg",
-            "eyebrow": "03 / wireless and tenting",
-            "heading": "Each half goes <strong>where your hand is.</strong>",
-            "anchor": "#p52-wireless"
-          }
-        }
-      },
-      "block_order": [
-        "f1",
-        "f4b",
-        "f2"
-      ],
+    "show52": {
+      "type": "parix-showcase",
       "settings": {
-        "name": "Parix 52",
         "product": "parix-52-wireless-low-profile-split-keyboard",
         "link": "/products/parix-52-wireless-low-profile-split-keyboard",
         "price": "₹21,999",
+        "eyebrow": "Order now · built to order",
+        "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
         "cta_label": "See the Parix 52",
-        "color_scheme": "scheme-2",
-        "padding_top": 72,
-        "padding_bottom": 72
+        "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
+        "media_caption": "The first unit, filmed in the workshop.",
+        "tone": "dark",
+        "color_scheme": "scheme-3",
+        "padding_bottom": 72,
+        "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-home-topdown-720p.mp4?v=1792399208"
       }
     },
     "classic_keyboards": {
@@ -302,12 +199,11 @@
     }
   },
   "order": [
-    "hero",
-    "chapter42",
-    "chapter52",
-    "multicolumn",
-    "why_split",
+    "show42",
+    "show52",
     "classic_keyboards",
+    "why_split",
+    "multicolumn",
     "featured_keycaps"
   ]
 }
