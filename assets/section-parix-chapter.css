@@ -1,0 +1,23 @@
+/* Home: one chapter per flagship keyboard. Name and price on one line, then three picture tiles
+   that each open the matching part of the product page. Flat colours only. */
+.pxc { --pxc-yellow: var(--gruvbox-yellow, #FABD2F); --pxc-aqua: var(--gruvbox-aqua, #8EC07C); --pxc-line: rgba(var(--color-foreground), 0.14); }
+.pxc__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.2rem 3rem; padding-bottom: 2.4rem; margin-bottom: 3.2rem; border-bottom: 1px solid var(--pxc-line); }
+.pxc__name { margin: 0; font-size: clamp(4rem, 5vw, 7.2rem); line-height: 0.95; letter-spacing: -0.02em; }
+.pxc__name a { color: inherit; text-decoration: none; }
+.pxc__aside { display: flex; align-items: baseline; gap: 2.4rem; font-family: var(--font-mono-family); }
+.pxc__price { font-size: 2rem; color: rgba(var(--color-foreground), 0.85); }
+.pxc__more { font-size: 1.5rem; color: var(--pxc-yellow); text-decoration: underline; text-underline-offset: 0.4rem; }
+.pxc__more:hover { color: rgb(var(--color-foreground)); }
+
+.pxc__tiles { display: grid; grid-template-columns: minmax(0, 1fr); gap: 3.2rem 2.4rem; }
+.pxc__tile { display: block; color: inherit; text-decoration: none; }
+.pxc__media { position: relative; display: block; aspect-ratio: 4 / 3; background: #1d2021; overflow: hidden; }
+.pxc__media img, .pxc__media .placeholder-svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.pxc__tile:hover .pxc__media img { transform: scale(1.03); }
+.pxc__eyebrow { display: block; margin-top: 1.8rem; font-family: var(--font-mono-family); font-size: 1.2rem; letter-spacing: 0.02em; color: var(--pxc-aqua); }
+.pxc__heading { margin: 0.8rem 0 0; font-size: clamp(2rem, 1.9vw, 2.6rem); line-height: 1.2; }
+.pxc__heading strong { display: block; font-weight: 700; color: var(--pxc-yellow); }
+@media (prefers-reduced-motion: reduce) { .pxc__media img { transition: none; } .pxc__tile:hover .pxc__media img { transform: none; } }
+@media screen and (min-width: 750px) {
+  .pxc__tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

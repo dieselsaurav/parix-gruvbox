@@ -1,0 +1,42 @@
+/* Home hero: featured keyboards. One block per keyboard (copy left on the site grid, media right to the
+   viewport edge), on a scroll-snap track; model tabs below double as the progress indicator. Flat colours only. */
+.pxh { position: relative; --pxh-yellow: var(--gruvbox-yellow, #FABD2F); --pxh-aqua: var(--gruvbox-aqua, #8EC07C); }
+.pxh__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -ms-overflow-style: none; }
+.pxh__track::-webkit-scrollbar { display: none; }
+.pxh__slide { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; display: grid; grid-template-columns: minmax(0, 1fr); }
+
+.pxh__media { position: relative; order: -1; aspect-ratio: 16 / 9; background: #1d2021; overflow: hidden; }
+.pxh__media img, .pxh__media video, .pxh__media .placeholder-svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pxh__media .placeholder-svg { opacity: 0.2; }
+.pxh__caption { position: absolute; right: 1.2rem; bottom: 1.2rem; font-family: var(--font-mono-family); font-size: 1.1rem; line-height: 1.4; color: rgba(235, 219, 178, 0.8); background: rgba(29, 32, 33, 0.78); padding: 0.3rem 0.7rem; border-radius: 0.3rem; }
+
+.pxh__copy { align-self: center; padding: 3.2rem 1.5rem 3.6rem; }
+.pxh__eyebrow { display: block; font-family: var(--font-mono-family); font-size: 1.25rem; letter-spacing: 0.02em; color: var(--pxh-aqua); margin-bottom: 1.6rem; }
+.pxh__heading { margin: 0 0 2rem; font-size: clamp(4.8rem, 5vw, 8rem); line-height: 0.95; letter-spacing: -0.02em; }
+.pxh__heading strong { display: block; margin-top: 1.2rem; font-size: 0.4em; line-height: 1.2; letter-spacing: 0; font-weight: 700; color: var(--pxh-yellow); text-wrap: balance; }
+.pxh__text { max-width: 46rem; margin: 0 0 2.8rem; font-family: var(--font-prose-family); font-size: 1.7rem; line-height: 1.6; color: rgba(var(--color-foreground), 0.8); }
+.pxh__text p { margin: 0; }
+
+.pxh__tabs { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 1.6rem; max-width: var(--page-width); margin: 0 auto; padding: 2.4rem 1.5rem 0; }
+.pxh__tabs[hidden] { display: none; }
+.pxh__tab { appearance: none; background: none; border: 0; margin: 0; padding: 0 0 1.2rem; width: 100%; text-align: left; cursor: pointer; font-family: var(--font-mono-family); font-size: 1.3rem; line-height: 1.4; color: rgba(var(--color-foreground), 0.55); }
+.pxh__tab:hover { color: rgba(var(--color-foreground), 0.9); }
+.pxh__tab:focus-visible { outline: 2px solid var(--pxh-yellow); outline-offset: 0.4rem; }
+.pxh__tab.is-active { color: rgb(var(--color-foreground)); }
+.pxh__bar { display: block; position: relative; height: 2px; margin-bottom: 1.4rem; background: rgba(var(--color-foreground), 0.15); overflow: hidden; }
+.pxh__fill { position: absolute; inset: 0; background: var(--pxh-yellow); transform: scaleX(0); transform-origin: left center; }
+.pxh__tab.is-active .pxh__fill { transform: scaleX(1); }
+.pxh.is-playing .pxh__tab.is-active .pxh__fill { animation: pxh-fill var(--pxh-seconds, 7s) linear forwards; }
+.pxh.is-paused .pxh__tab.is-active .pxh__fill { animation-play-state: paused; }
+.pxh__num { margin-right: 1rem; color: var(--pxh-aqua); }
+@keyframes pxh-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+@media screen and (min-width: 750px) {
+  .pxh__copy { padding: 4rem 5rem 4.4rem; }
+  .pxh__tabs { padding-left: 5rem; padding-right: 5rem; gap: 2.4rem; }
+}
+@media screen and (min-width: 990px) {
+  .pxh__slide { grid-template-columns: minmax(0, 46fr) minmax(0, 54fr); }
+  .pxh__media { order: 0; max-height: 72rem; }
+  .pxh__copy { padding: 4rem 4.8rem 4rem max(5rem, calc((100vw - var(--page-width)) / 2 + 5rem)); }
+}
