@@ -15,10 +15,14 @@
         "title": "Hand-built split keyboards",
         "heading_size": "h2",
         "collection": "split-keyboards",
+        "products": [
+          "parix-52-wireless-low-profile-split-keyboard",
+          "parix-42-wireless-low-profile-split-keyboard"
+        ],
         "products_to_show": 12,
-        "columns_desktop": 3,
+        "columns_desktop": 2,
         "color_scheme": "scheme-3",
-        "show_view_all": true,
+        "show_view_all": false,
         "view_all_style": "link",
         "swipe_on_mobile": false,
         "image_ratio": "square",
@@ -31,6 +35,38 @@
         "eyebrow": "~/parix/keyboards",
         "description": "<p>Hand-assembled in Bengaluru, built to order with open-source firmware. Free shipping India-wide.</p>",
         "show_description": true
+      }
+    },
+    "classic_keyboards": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Classic",
+        "heading_size": "h2",
+        "collection": "split-keyboards",
+        "products": [
+          "corne-choc-wireless-custom-low-profile-split-keyboard",
+          "corne-mx-wireless-custom-split-keyboard",
+          "sofle-choc-58-key-low-profile-split-keyboard",
+          "sofle-mx-58-key-wireless-split-keyboard",
+          "totem-low-profile-split-keyboard",
+          "forager-34-key-wireless-split-keyboard",
+          "cheapino2-custom-split-keyboard"
+        ],
+        "products_to_show": 12,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-3",
+        "show_view_all": true,
+        "view_all_style": "link",
+        "swipe_on_mobile": false,
+        "image_ratio": "square",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 64,
+        "padding_bottom": 64,
+        "eyebrow": "~/parix/keyboards/classic",
+        "show_description": false
       }
     },
     "featured_keycaps": {
@@ -180,6 +216,7 @@
   "order": [
     "parix52",
     "featured_collection",
+    "classic_keyboards",
     "featured_keycaps",
     "why_split",
     "multicolumn"
