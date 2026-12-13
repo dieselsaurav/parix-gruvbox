@@ -10,11 +10,12 @@
 {
   "sections": {
     "featured_carousel": {
-      "type": "parix-featured-carousel",
+      "type": "parix-hero-carousel",
       "blocks": {
         "parix42": {
           "type": "slide",
           "settings": {
+            "tab_label": "Parix 42",
             "eyebrow": "New · in stock",
             "heading": "Parix 42. <strong>The compact split keyboard.</strong>",
             "text": "<p>Forty-two keys, wireless, a trackpad under your right thumb, tented. Hand-built in Bengaluru. ₹14,999, everything included. In stock, dispatched the same week.</p>",
@@ -27,6 +28,7 @@
         "parix52": {
           "type": "slide",
           "settings": {
+            "tab_label": "Parix 52",
             "eyebrow": "Order now · built to order",
             "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
             "text": "<p>Our own design: fifty-two keys, wireless, a trackpad built in, tented and lit. Designed and built in Bengaluru. ₹21,999, everything included. Built to order, ships in 3–4 weeks.</p>",
@@ -46,7 +48,7 @@
         "label": "Featured keyboards",
         "autoplay": 7,
         "color_scheme": "scheme-3",
-        "padding_bottom": 0
+        "padding_bottom": 24
       }
     },
     "featured_collection": {

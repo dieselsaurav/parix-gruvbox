@@ -1,0 +1,148 @@
+{{ 'section-parix-hero.css' | asset_url | stylesheet_tag }}
+{%- comment -%}
+  Home hero for the featured keyboards. Each block is one keyboard: copy on the left,
+  aligned to the site grid, media on the right running to the viewport edge. The track
+  is scroll-snap, so it swipes on touch and works without JavaScript; the script adds
+  the model tabs, whose top line fills while a slide is on show and moves on when full.
+{%- endcomment -%}
+{%- style -%}
+  .section-{{ section.id }}-padding { padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px; }
+  @media screen and (min-width: 750px) { .section-{{ section.id }}-padding { padding-bottom: {{ section.settings.padding_bottom }}px; } }
+{%- endstyle -%}
+<div
+  id="ParixHero-{{ section.id }}"
+  class="pxh color-{{ section.settings.color_scheme }} gradient section-{{ section.id }}-padding"
+  role="region"
+  aria-roledescription="carousel"
+  aria-label="{{ section.settings.label | escape }}"
+  data-autoplay="{{ section.settings.autoplay }}"
+  style="--pxh-seconds: {{ section.settings.autoplay }}s;"
+>
+  <div class="pxh__track" tabindex="0">
+    {%- for block in section.blocks -%}
+      {%- liquid
+        assign slide_loading = 'lazy'
+        if forloop.first
+          assign slide_loading = 'eager'
+        endif
+        assign media_alt = block.settings.image.alt | default: block.settings.heading | strip_html
+      -%}
+      <article
+        class="pxh__slide"
+        id="ParixHeroSlide-{{ section.id }}-{{ forloop.index }}"
+        role="group"
+        aria-roledescription="slide"
+        aria-label="{{ forloop.index }} / {{ section.blocks.size }}"
+        {{ block.shopify_attributes }}
+      >
+        <div class="pxh__copy">
+          {%- if block.settings.eyebrow != blank -%}<span class="pxh__eyebrow">{{ block.settings.eyebrow | escape }}</span>{%- endif -%}
+          <h2 class="pxh__heading">{{ block.settings.heading }}</h2>
+          {%- if block.settings.text != blank -%}<div class="pxh__text">{{ block.settings.text }}</div>{%- endif -%}
+          {%- if block.settings.cta_label != blank -%}
+            <a href="{{ block.settings.cta_link }}" class="button button--primary">{{ block.settings.cta_label | escape }}</a>
+          {%- endif -%}
+        </div>
+        <div class="pxh__media">
+          {%- if block.settings.video_url != blank -%}
+            <video autoplay muted loop playsinline preload="metadata" poster="{% if block.settings.image != blank %}{{ block.settings.image | image_url: width: 1500 }}{% endif %}" aria-label="{{ media_alt | escape }}"><source src="{{ block.settings.video_url }}" type="video/mp4"></video>
+          {%- elsif block.settings.image != blank -%}
+            {{ block.settings.image | image_url: width: 2400 | image_tag: loading: slide_loading, sizes: '(min-width: 990px) 54vw, 100vw', widths: '750, 1100, 1500, 2000, 2400', alt: media_alt }}
+          {%- else -%}
+            {{ 'product-2' | placeholder_svg_tag: 'placeholder-svg' }}
+          {%- endif -%}
+          {%- if block.settings.media_caption != blank -%}<span class="pxh__caption">{{ block.settings.media_caption | escape }}</span>{%- endif -%}
+        </div>
+      </article>
+    {%- endfor -%}
+  </div>
+  {%- if section.blocks.size > 1 -%}
+    <div class="pxh__tabs" hidden>
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign tab_label = block.settings.tab_label
+          if tab_label == blank
+            assign tab_label = block.settings.heading | split: '<strong>' | first | strip_html | strip
+          endif
+          assign tab_num = forloop.index | prepend: '0'
+        -%}
+        <button type="button" class="pxh__tab{% if forloop.first %} is-active{% endif %}" data-slide="{{ forloop.index0 }}"{% if forloop.first %} aria-current="true"{% endif %}>
+          <span class="pxh__bar" aria-hidden="true"><span class="pxh__fill"></span></span>
+          <span class="pxh__num" aria-hidden="true">{{ tab_num }}</span>{{ tab_label | escape }}
+        </button>
+      {%- endfor -%}
+    </div>
+    <script>
+      (function () {
+        var root = document.getElementById('ParixHero-{{ section.id }}');
+        if (!root) return;
+        var track = root.querySelector('.pxh__track');
+        var slides = track.children;
+        var nav = root.querySelector('.pxh__tabs');
+        var tabs = nav.querySelectorAll('.pxh__tab');
+        var index = 0;
+        var seconds = parseInt(root.getAttribute('data-autoplay'), 10) || 0;
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        nav.hidden = false;
+        function setActive(i) {
+          index = i;
+          Array.prototype.forEach.call(tabs, function (t, n) {
+            t.classList.toggle('is-active', n === i);
+            if (n === i) t.setAttribute('aria-current', 'true'); else t.removeAttribute('aria-current');
+          });
+        }
+        function go(i) {
+          i = (i + slides.length) % slides.length;
+          track.scrollTo({ left: slides[i].offsetLeft - track.offsetLeft, behavior: reduced ? 'auto' : 'smooth' });
+        }
+        function stop() { root.classList.remove('is-playing', 'is-paused'); }
+        Array.prototype.forEach.call(slides, function (s, n) {
+          new IntersectionObserver(function (entries) {
+            if (entries[0].isIntersecting && n !== index) setActive(n);
+          }, { root: track, threshold: 0.6 }).observe(s);
+        });
+        nav.addEventListener('click', function (e) {
+          var t = e.target.closest('.pxh__tab');
+          if (!t) return;
+          stop();
+          go(parseInt(t.getAttribute('data-slide'), 10));
+        });
+        // The active tab's line is the clock: when it has filled, move on.
+        nav.addEventListener('animationend', function () {
+          if (root.classList.contains('is-playing')) go(index + 1);
+        });
+        root.addEventListener('mouseenter', function () { root.classList.add('is-paused'); });
+        root.addEventListener('mouseleave', function () { root.classList.remove('is-paused'); });
+        root.addEventListener('focusin', function () { root.classList.add('is-paused'); });
+        root.addEventListener('focusout', function () { root.classList.remove('is-paused'); });
+        root.addEventListener('touchstart', stop, { passive: true });
+        if (seconds > 0 && !reduced) root.classList.add('is-playing');
+      })();
+    </script>
+  {%- endif -%}
+</div>
+{% schema %}
+{
+  "name": "Hero carousel",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["index"] },
+  "settings": [
+    { "type": "text", "id": "label", "default": "Featured keyboards", "label": "Carousel name (for screen readers)" },
+    { "type": "range", "id": "autoplay", "min": 0, "max": 12, "step": 1, "unit": "s", "default": 7, "label": "Auto-advance every", "info": "0 turns it off. Pauses while the visitor hovers; stops when they tap or pick a tab." },
+    { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme" },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding bottom", "default": 24 }
+  ],
+  "blocks": [ { "type": "slide", "name": "Keyboard", "limit": 4, "settings": [
+    { "type": "text", "id": "tab_label", "label": "Tab label", "info": "The model name shown on the tab, e.g. Parix 42. Blank uses the first part of the heading." },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "inline_richtext", "id": "heading", "default": "Parix 52. <strong>The split ergonomic keyboard.</strong>", "label": "Heading", "info": "Bold text becomes the smaller line under the name." },
+    { "type": "richtext", "id": "text", "default": "<p>Two or three sentences.</p>", "label": "Text" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
+    { "type": "text", "id": "media_caption", "label": "Caption over the image (e.g. Engineering render)" },
+    { "type": "text", "id": "cta_label", "label": "Button label" },
+    { "type": "url", "id": "cta_link", "label": "Button link" } ] } ],
+  "presets": [ { "name": "Hero carousel", "blocks": [ { "type": "slide" }, { "type": "slide" } ] } ]
+}
+{% endschema %}
