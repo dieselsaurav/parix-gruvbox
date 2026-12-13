@@ -27,6 +27,6 @@
 @media screen and (min-width: 1420px) {
   .pxs--dark .pxs__media { margin-left: auto; margin-right: auto; }
 }
-/* Intro clip: sits exactly over the picture while it plays; the picture keeps the space and shows again when the clip ends */
-.pxs__media--intro img { visibility: hidden; }
-.pxs__media .pxs__intro { position: absolute; inset: 0; height: 100%; object-fit: cover; }
+/* Intro clip: sits exactly over the picture, shown only once it is playing; the picture stays underneath and remains when the clip ends */
+.pxs__media .pxs__intro { position: absolute; inset: 0; height: 100%; object-fit: cover; visibility: hidden; }
+.pxs__media .pxs__intro--on { visibility: visible; }

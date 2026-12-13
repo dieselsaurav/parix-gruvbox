@@ -34,17 +34,16 @@
     {%- elsif section.settings.image != blank -%}
       {{ section.settings.image | image_url: width: 3200 | image_tag: loading: img_loading, sizes: '(min-width: 1600px) 1600px, 100vw', widths: '750, 1100, 1500, 2000, 2400, 3200', alt: media_alt }}
       {%- if section.settings.intro_video_url != blank -%}
-        {%- comment -%} A short clip that plays once over the picture and ends on it. Without JS, with reduced motion, or if the clip is slow to start, the picture simply shows. {%- endcomment -%}
+        {%- comment -%} A short clip that plays once over the picture; it must start and end on the picture's framing. The picture shows throughout, and the clip only appears over it once it is playing, so without JS, with reduced motion, or if the clip is slow to start, the picture simply stays. {%- endcomment -%}
         <video class="pxs__intro" muted playsinline preload="auto" hidden><source src="{{ section.settings.intro_video_url }}" type="video/mp4"></video>
         <script>
           (function () {
-            var v = document.currentScript.previousElementSibling, m = v.parentNode, done = false;
-            function end() { if (done) return; done = true; m.classList.remove('pxs__media--intro'); v.remove(); }
+            var v = document.currentScript.previousElementSibling, done = false;
+            function end() { if (done) return; done = true; v.remove(); }
             if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.remove(); return; }
-            m.classList.add('pxs__media--intro');
             v.hidden = false;
             var late = setTimeout(end, 2500);
-            v.addEventListener('playing', function () { clearTimeout(late); });
+            v.addEventListener('playing', function () { clearTimeout(late); v.classList.add('pxs__intro--on'); });
             v.addEventListener('ended', end);
             v.addEventListener('error', end, true);
             var p = v.play();
@@ -73,7 +72,7 @@
     { "type": "text", "id": "cta_label", "label": "Button label" },
     { "type": "image_picker", "id": "image", "label": "Image" },
     { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
-    { "type": "text", "id": "intro_video_url", "label": "MP4 intro clip URL (optional)", "info": "Plays once over the picture when the page loads, then the picture stays. Its last frame should be the picture." },
+    { "type": "text", "id": "intro_video_url", "label": "MP4 intro clip URL (optional)", "info": "Plays once over the picture when the page loads, then the picture stays. Its first and last frames should match the picture." },
     { "type": "text", "id": "media_caption", "label": "Caption over the picture" },
     { "type": "select", "id": "tone", "label": "Tone", "default": "dark", "options": [ { "value": "light", "label": "Light, for white studio renders" }, { "value": "dark", "label": "Dark, site colours" } ] },
     { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme (dark tone)" },
