@@ -43,6 +43,10 @@
 .pxs--scroll::after { content: ""; display: block; height: 150vh; }
 /* Phones: the render has empty floor either side of the keyboard, so show it 28% larger and let the sides run off the screen */
 @media screen and (max-width: 749px) {
+  /* A smaller button and price on phones, so the keyboard is the largest thing in the block */
+  .pxs__actions { gap: 1.2rem 2rem; margin-top: 2rem; }
+  .pxs__actions .button { min-height: 3.8rem; min-width: 0; padding: 0 2rem; font-size: 1.3rem; }
+  .pxs__price { font-size: 1.8rem; }
   .pxs--studio .pxs__media { overflow: hidden; margin-top: -10.5vw; }
   .pxs--studio .pxs__media img { width: 128%; max-width: none; margin-left: -14%; }
   .pxs--studio .pxs__media .pxs__intro, .pxs--studio .pxs__media .pxs__frames { width: 128%; left: -14%; right: auto; }
