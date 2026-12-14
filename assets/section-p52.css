@@ -54,6 +54,8 @@ div.p52-anchor[aria-hidden] { display: block; height: 0; margin: 0; padding: 0; 
 .p52-feature__media { border: 1px dashed rgba(var(--color-foreground), 0.18); }
 .p52-feature__shot { position: absolute; left: 1rem; bottom: 1rem; font-family: var(--font-mono-family); font-size: 1.1rem; color: rgba(var(--color-foreground), 0.5); background: rgba(29,32,33,0.7); padding: 0.3rem 0.6rem; border-radius: 0.3rem; }
 .p52-feature--full .p52-feature__media { aspect-ratio: 21 / 9; border-radius: 0; margin-bottom: 3rem; order: -1; border-left: 0; border-right: 0; }
+/* Phones: the wide picture gets the same margin and rounded frame as the other feature pictures */
+@media screen and (max-width: 749px) { .p52-feature--full .p52-feature__media { margin-left: 1.5rem; margin-right: 1.5rem; border-radius: 0.6rem; border: 1px dashed rgba(var(--color-foreground), 0.18); } }
 .p52-feature--full .p52-feature__grid { grid-template-columns: 1fr; }
 .p52-feature--full .p52-feature__copy { max-width: 78rem; margin: 0 auto; text-align: center; }
 

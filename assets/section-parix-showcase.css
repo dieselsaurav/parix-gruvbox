@@ -30,3 +30,9 @@
 /* Intro clip: sits exactly over the picture, shown only once it is playing; the picture stays underneath and remains when the clip ends */
 .pxs__media .pxs__intro { position: absolute; inset: 0; height: 100%; object-fit: cover; visibility: hidden; }
 .pxs__media .pxs__intro--on { visibility: visible; }
+/* Phones: the render has empty floor either side of the keyboard, so show it 28% larger and let the sides run off the screen */
+@media screen and (max-width: 749px) {
+  .pxs--light .pxs__media { overflow: hidden; margin-top: -10.5vw; }
+  .pxs--light .pxs__media img { width: 128%; max-width: none; margin-left: -14%; }
+  .pxs--light .pxs__media .pxs__intro { width: 128%; left: -14%; right: auto; }
+}
