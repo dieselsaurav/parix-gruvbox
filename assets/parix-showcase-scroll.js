@@ -25,6 +25,7 @@
       while (i > 0 && !ready(i)) i--;
       if (i === shown) return;
       shown = i;
+      root.style.setProperty('--pxs-zoom', (1 + 0.07 * (1 - i / (n - 1))).toFixed(4)); /* phones only use this: zoom eases out as the board gets wider in frame */
       if (i === 0) { cv.hidden = true; still.style.visibility = ''; return; }
       var f = frames[i];
       if (cv.width !== f.naturalWidth || cv.height !== f.naturalHeight) { cv.width = f.naturalWidth; cv.height = f.naturalHeight; }

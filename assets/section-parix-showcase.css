@@ -47,7 +47,7 @@
   .pxs--studio .pxs__media img { width: 128%; max-width: none; margin-left: -14%; }
   .pxs--studio .pxs__media .pxs__intro, .pxs--studio .pxs__media .pxs__frames { width: 128%; left: -14%; right: auto; }
   .pxs--scroll .pxs__pin { top: max(var(--header-height, 0px), 10vh); }
-  /* With scroll frames the low front view is wider than the top-down one, so enlarge less and keep the whole board on screen */
-  .pxs--frames.pxs--studio .pxs__media img { width: 116%; margin-left: -8%; }
-  .pxs--frames.pxs--studio .pxs__media .pxs__frames { width: 116%; left: -8%; }
+  /* With scroll frames, show the keyboard as large as the screen allows: the low front view is wider than the top-down one, so the script eases the zoom out as the camera drops (--pxs-zoom, 1.07 at the top-down picture to 1 at the last frame) */
+  .pxs--frames.pxs--studio .pxs__media img { width: 126%; margin-left: -13%; transform: scale(var(--pxs-zoom, 1.07)); transform-origin: 50% 45%; }
+  .pxs--frames.pxs--studio .pxs__media .pxs__frames { width: 126%; left: -13%; transform: scale(var(--pxs-zoom, 1.07)); transform-origin: 50% 45%; }
 }
