@@ -249,7 +249,7 @@
           "settings": {
             "heading": "What if something goes wrong? What's the warranty?",
             "icon": "none",
-            "row_content": "<p>Twelve months from dispatch, covering defects in the board, controller, display, trackpad, sockets and case under normal use. We build it in our own workshop, so we can fix it: the controller and every switch are socketed, so most fixes are a part, not a board. We cover return shipping within India. Changing switches, keycaps or the keymap does not affect the warranty. <a href=\"/pages/warranty\">Full terms.</a></p>"
+            "row_content": "<p>Twelve months from dispatch, the same warranty as every Parix board, covering defects in the board, controller, display, trackpad, sockets and case under normal use. We build it in our own workshop, so we can fix it: the controller and every switch are socketed, so most fixes are a part, not a board. We cover return shipping within India. Changing switches, keycaps or the keymap does not affect the warranty. <a href=\"/pages/warranty\">Full terms.</a></p>"
           }
         },
         "q6": {
