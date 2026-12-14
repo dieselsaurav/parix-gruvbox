@@ -12,6 +12,10 @@
     assign show_price = p.price | money_without_currency | remove: '.00' | prepend: '₹'
   endif
   assign media_alt = section.settings.image.alt | default: section.settings.heading | strip_html
+  assign scroll_on = false
+  if section.settings.scroll_frames != blank and section.settings.scroll_count > 1 and section.settings.image != blank and section.settings.video_url == blank
+    assign scroll_on = true
+  endif
   assign name_tag = 'h2'
   assign img_loading = 'lazy'
   if section.index == 1
@@ -19,7 +23,8 @@
     assign img_loading = 'eager'
   endif
 -%}
-<div class="pxs pxs--{{ section.settings.tone }}{% if section.settings.tone != 'dark' %} pxs--studio{% endif %}{% if section.settings.tone != 'light' %} color-{{ section.settings.color_scheme }} gradient{% endif %}" style="padding-bottom: {{ section.settings.padding_bottom }}px;">
+<div class="pxs pxs--{{ section.settings.tone }}{% if section.settings.tone != 'dark' %} pxs--studio{% endif %}{% if scroll_on %} pxs--frames{% endif %}{% if section.settings.tone != 'light' %} color-{{ section.settings.color_scheme }} gradient{% endif %}" style="padding-bottom: {{ section.settings.padding_bottom }}px;">
+  <div class="pxs__pin">
   <div class="pxs__copy">
     {%- if section.settings.lead_in != blank -%}<p class="pxs__leadin">{{ section.settings.lead_in | escape }}</p>{%- endif -%}
     {%- if section.settings.eyebrow != blank -%}<span class="pxs__eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
@@ -52,12 +57,40 @@
           })();
         </script>
       {%- endif -%}
+      {%- if scroll_on -%}
+        {%- comment -%} Scroll frames: the block pins while the page scrolls and the picture steps through numbered frames (assets named prefix-s-00.webp / prefix-l-00.webp, small and large). Frame 0 must match the picture. Without JS or with reduced motion the picture simply stays. {%- endcomment -%}
+        <canvas class="pxs__frames" hidden></canvas>
+        <script type="application/json" data-pxs-frames>
+          {%- liquid
+            assign last = section.settings.scroll_count | minus: 1
+            echo '{"s":['
+            for i in (0..last)
+              assign n = i | prepend: '0' | slice: -2, 2
+              echo section.settings.scroll_frames | append: '-s-' | append: n | append: '.webp' | asset_url | json
+              unless forloop.last
+                echo ','
+              endunless
+            endfor
+            echo '],"l":['
+            for i in (0..last)
+              assign n = i | prepend: '0' | slice: -2, 2
+              echo section.settings.scroll_frames | append: '-l-' | append: n | append: '.webp' | asset_url | json
+              unless forloop.last
+                echo ','
+              endunless
+            endfor
+            echo ']}'
+          -%}
+        </script>
+      {%- endif -%}
     {%- else -%}
       {{ 'product-2' | placeholder_svg_tag: 'placeholder-svg' }}
     {%- endif -%}
     {%- if section.settings.media_caption != blank -%}<span class="pxs__caption">{{ section.settings.media_caption | escape }}</span>{%- endif -%}
   </a>
+  </div>
 </div>
+{%- if scroll_on -%}<script src="{{ 'parix-showcase-scroll.js' | asset_url }}" defer="defer"></script>{%- endif -%}
 {% schema %}
 {
   "name": "Keyboard showcase",
@@ -76,6 +109,8 @@
     { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
     { "type": "text", "id": "intro_video_url", "label": "MP4 intro clip URL (optional)", "info": "Plays once over the picture when the page loads, then the picture stays. Its first and last frames should match the picture." },
     { "type": "text", "id": "media_caption", "label": "Caption over the picture" },
+    { "type": "text", "id": "scroll_frames", "label": "Scroll frames: asset name prefix (optional)", "info": "Pins the block while the page scrolls and steps the picture through frames. Needs theme assets named prefix-s-00.webp and prefix-l-00.webp onwards; frame 00 must match the picture." },
+    { "type": "number", "id": "scroll_count", "label": "Scroll frames: how many", "default": 0 },
     { "type": "select", "id": "tone", "label": "Tone", "default": "dark", "options": [ { "value": "light", "label": "Light, for white studio renders" }, { "value": "render", "label": "Dark, for renders on the site colour" }, { "value": "dark", "label": "Dark, framed film" } ] },
     { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme (dark tones)" },
     { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding bottom", "default": 0 }
