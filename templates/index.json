@@ -18,10 +18,9 @@
         "eyebrow": "New · in stock",
         "heading": "Parix 42. <strong>The compact split keyboard with a trackpad.</strong>",
         "cta_label": "See the Parix 42",
-        "image": "shopify://shop_images/parix-42-hero-black-topdown-yellow.jpg",
-        "intro_video_url": "https://cdn.shopify.com/videos/c/o/v/eef6b2a28312499d9a696cb2c8e1d658.mp4",
+        "image": "shopify://shop_images/parix-42-hero-black-topdown-yellow-dark.jpg",
         "media_caption": "Engineering render",
-        "tone": "light",
+        "tone": "render",
         "color_scheme": "scheme-3",
         "padding_bottom": 0
       }

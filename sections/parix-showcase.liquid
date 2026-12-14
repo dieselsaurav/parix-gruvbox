@@ -19,7 +19,7 @@
     assign img_loading = 'eager'
   endif
 -%}
-<div class="pxs pxs--{{ section.settings.tone }}{% if section.settings.tone == 'dark' %} color-{{ section.settings.color_scheme }} gradient{% endif %}" style="padding-bottom: {{ section.settings.padding_bottom }}px;">
+<div class="pxs pxs--{{ section.settings.tone }}{% if section.settings.tone != 'dark' %} pxs--studio{% endif %}{% if section.settings.tone != 'light' %} color-{{ section.settings.color_scheme }} gradient{% endif %}" style="padding-bottom: {{ section.settings.padding_bottom }}px;">
   <div class="pxs__copy">
     {%- if section.settings.lead_in != blank -%}<p class="pxs__leadin">{{ section.settings.lead_in | escape }}</p>{%- endif -%}
     {%- if section.settings.eyebrow != blank -%}<span class="pxs__eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
@@ -76,8 +76,8 @@
     { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
     { "type": "text", "id": "intro_video_url", "label": "MP4 intro clip URL (optional)", "info": "Plays once over the picture when the page loads, then the picture stays. Its first and last frames should match the picture." },
     { "type": "text", "id": "media_caption", "label": "Caption over the picture" },
-    { "type": "select", "id": "tone", "label": "Tone", "default": "dark", "options": [ { "value": "light", "label": "Light, for white studio renders" }, { "value": "dark", "label": "Dark, site colours" } ] },
-    { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme (dark tone)" },
+    { "type": "select", "id": "tone", "label": "Tone", "default": "dark", "options": [ { "value": "light", "label": "Light, for white studio renders" }, { "value": "render", "label": "Dark, for renders on the site colour" }, { "value": "dark", "label": "Dark, framed film" } ] },
+    { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme (dark tones)" },
     { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding bottom", "default": 0 }
   ],
   "presets": [ { "name": "Keyboard showcase" } ]

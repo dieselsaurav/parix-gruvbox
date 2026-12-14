@@ -1,6 +1,7 @@
 /* Home: one full-width showcase per flagship keyboard. Centred name, tagline and button, with the
-   keyboard large underneath on the same background. Two tones: "light" matches the white studio
-   renders so the picture runs into the page; "dark" uses the site colours. Flat colours only. */
+   keyboard large underneath on the same background. Three tones: "light" matches the white studio
+   renders so the picture runs into the page; "render" is the same layout for renders made on the
+   site's dark colour; "dark" frames a film in the site colours. Flat colours only. */
 .pxs { --pxs-accent: var(--gruvbox-yellow, #FABD2F); --pxs-eyebrow: var(--gruvbox-aqua, #8EC07C); --pxs-fg: rgb(var(--color-foreground)); --pxs-dim: rgba(var(--color-foreground), 0.7); text-align: center; overflow: hidden; }
 .pxs--light { --pxs-accent: #b57614; --pxs-eyebrow: #427b58; --pxs-fg: #282828; --pxs-dim: #504945; background: #f0f0f0; color: #282828; }
 .pxs__copy { position: relative; z-index: 1; max-width: 90rem; margin: 0 auto; padding: 4rem 1.5rem 0; }
@@ -17,10 +18,10 @@
 /* Dark tone: the film sits in a frame, cropped wide so it does not fill more than a screen */
 .pxs--dark .pxs__media { margin: 4.8rem 1.5rem 0; aspect-ratio: 21 / 9; border-radius: 0.8rem; overflow: hidden; }
 .pxs--dark .pxs__media img, .pxs--dark .pxs__media video { position: absolute; inset: 0; height: 100%; object-fit: cover; }
-/* Light tone: fade the render's top edge out so it runs into the page colour without a line */
-.pxs--light .pxs__media img, .pxs--light .pxs__media video { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%), linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent 0, #000 22%), linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%); mask-composite: intersect; }
+/* Studio layout (light and render tones): fade the render's top edge out so it runs into the page colour without a line */
+.pxs--studio .pxs__media img, .pxs--studio .pxs__media video { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%), linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent 0, #000 22%), linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%); mask-composite: intersect; }
 /* The renders are about 30% empty above the keyboard: cap the width and pull the picture up under the button so the keyboard shows on the first screen */
-.pxs--light .pxs__media { max-width: 120rem; margin-top: calc(min(100vw, 120rem) * -0.08); }
+.pxs--studio .pxs__media { max-width: 120rem; margin-top: calc(min(100vw, 120rem) * -0.08); }
 .pxs__caption { position: absolute; left: 1.2rem; bottom: 1.2rem; font-family: var(--font-mono-family); font-size: 1.1rem; line-height: 1.4; color: rgba(235, 219, 178, 0.8); background: rgba(29, 32, 33, 0.78); padding: 0.3rem 0.7rem; border-radius: 0.3rem; }
 @media screen and (min-width: 750px) {
   .pxs__copy { padding-top: 4.8rem; }
@@ -34,7 +35,7 @@
 .pxs__media .pxs__intro--on { visibility: visible; }
 /* Phones: the render has empty floor either side of the keyboard, so show it 28% larger and let the sides run off the screen */
 @media screen and (max-width: 749px) {
-  .pxs--light .pxs__media { overflow: hidden; margin-top: -10.5vw; }
-  .pxs--light .pxs__media img { width: 128%; max-width: none; margin-left: -14%; }
-  .pxs--light .pxs__media .pxs__intro { width: 128%; left: -14%; right: auto; }
+  .pxs--studio .pxs__media { overflow: hidden; margin-top: -10.5vw; }
+  .pxs--studio .pxs__media img { width: 128%; max-width: none; margin-left: -14%; }
+  .pxs--studio .pxs__media .pxs__intro { width: 128%; left: -14%; right: auto; }
 }
