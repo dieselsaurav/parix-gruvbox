@@ -10,7 +10,7 @@
         "heading_size": "h0",
         "subtext": "<p>Wireless, with a trackpad built in. Fifty-two keys, tented, lit, designed and built in Bengaluru.</p>",
         "show_price": true,
-        "price_note": "Everything included, free shipping across India. Built to order. Ships in 3–4 weeks.",
+        "price_note": "Everything included, free shipping across India. Pre-order. Ships in 3–4 weeks.",
         "cta_label": "Order now",
         "cta2_label": "See what's on it",
         "cta2_link": "#p52-layout",
@@ -196,7 +196,7 @@
           "settings": {
             "heading": "When does it ship, and can I cancel?",
             "icon": "none",
-            "row_content": "<p>We build each board to order. Yours ships 3–4 weeks after you order, from Bengaluru; we email you a date when your board is on the bench. Cancel any time before dispatch for a full refund: email us or DM @parix_in with your order number.</p>"
+            "row_content": "<p>The Parix 52 is on pre-order. Yours ships 3–4 weeks after you order, from Bengaluru; we email you a date when your board is on the bench. Cancel any time before dispatch for a full refund: email us or DM @parix_in with your order number.</p>"
           }
         },
         "q2": {
@@ -305,7 +305,7 @@
         "text": {
           "type": "text",
           "settings": {
-            "text": "Built to order: pay now, ships in 3–4 weeks from Bengaluru. Full refund any time before dispatch; 12-month warranty after it.",
+            "text": "Pre-order: pay now, ships in 3–4 weeks from Bengaluru. Full refund any time before dispatch; 12-month warranty after it.",
             "text_style": "body"
           }
         },

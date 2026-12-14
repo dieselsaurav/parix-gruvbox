@@ -32,7 +32,7 @@
         "product": "parix-52-wireless-low-profile-split-keyboard",
         "link": "/products/parix-52-wireless-low-profile-split-keyboard",
         "price": "₹21,999",
-        "eyebrow": "Order now · built to order",
+        "eyebrow": "Pre-order · ships in 3–4 weeks",
         "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
         "cta_label": "See the Parix 52",
         "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
@@ -168,8 +168,8 @@
         "column-2": {
           "type": "column",
           "settings": {
-            "title": "In Stock or Built to Order",
-            "text": "<p>The Parix 42 is in stock and dispatched the same week. The Parix 52 is built after you order it and ships in 3–4 weeks. Free shipping anywhere in India.</p>",
+            "title": "In Stock or Pre-order",
+            "text": "<p>The Parix 42 is in stock and dispatched the same week. The Parix 52 is on pre-order and ships in 3–4 weeks. Free shipping anywhere in India.</p>",
             "link_label": "",
             "link": ""
           }
