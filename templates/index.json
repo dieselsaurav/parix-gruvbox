@@ -115,7 +115,7 @@
           "settings": {
             "icon_text": "typing.optimize()",
             "title": "Fewer Keys, More Speed",
-            "text": "<p>Thumb clusters and layers replace reaching for distant keys. Your fingers travel less, and every key is within one key of home row.</p>"
+            "text": "<p>Thumb clusters and layers replace reaching for distant keys. Your fingers travel less and stay close to home row.</p>"
           }
         },
         "benefit-2": {
@@ -160,7 +160,7 @@
           "type": "column",
           "settings": {
             "title": "Open firmware, out of the box",
-            "text": "<p>All our keyboards ship with open-source firmware. Remap keys, build layers, flash macros — your layout, your rules. No vendor lock-in, ever.</p>",
+            "text": "<p>All our keyboards ship with open-source firmware. Remap keys, build layers, set up macros — your layout, your rules. No vendor lock-in, ever.</p>",
             "link_label": "",
             "link": ""
           }
