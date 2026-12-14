@@ -1,4 +1,4 @@
-/* Keyboard showcase, scroll frames: pins the block while the page scrolls and draws the frame for the scroll position on a canvas over the picture. Frame 0 is the picture itself, so the canvas stays hidden until the page has scrolled. Not used with reduced motion. */
+/* Keyboard showcase, scroll frames: pins the block while the page scrolls and draws the frame for the scroll position on a canvas over the picture. Frame 0 is the picture itself, so the canvas stays hidden until the page has scrolled. The frames have a clear background and sit straight on the page colour. Not used with reduced motion. */
 (function () {
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   if (!(window.CSS && CSS.supports && CSS.supports('position', 'sticky'))) return;
@@ -6,7 +6,8 @@
     var root = tag.closest('.pxs');
     var pin = root && root.querySelector('.pxs__pin');
     var cv = root && root.querySelector('.pxs__frames');
-    if (!pin || !cv) return;
+    var still = root.querySelector('.pxs__media img');
+    if (!pin || !cv || !still) return;
     var data;
     try { data = JSON.parse(tag.textContent); } catch (e) { return; }
     var urls = window.innerWidth * (window.devicePixelRatio || 1) > 1100 ? data.l : data.s;
@@ -24,12 +25,13 @@
       while (i > 0 && !ready(i)) i--;
       if (i === shown) return;
       shown = i;
-      if (i === 0) { cv.hidden = true; return; }
+      if (i === 0) { cv.hidden = true; still.style.visibility = ''; return; }
       var f = frames[i];
       if (cv.width !== f.naturalWidth || cv.height !== f.naturalHeight) { cv.width = f.naturalWidth; cv.height = f.naturalHeight; }
       ctx.clearRect(0, 0, cv.width, cv.height);
       ctx.drawImage(f, 0, 0);
       cv.hidden = false;
+      still.style.visibility = 'hidden'; /* the frames have a clear background, so the picture must not show through */
     }
     function queue() { if (!queued) { queued = true; requestAnimationFrame(draw); } }
     function load() {
