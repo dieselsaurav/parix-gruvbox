@@ -15,8 +15,7 @@
         "cta2_label": "See what's on it",
         "cta2_link": "#p42-trackpad",
         "color_scheme": "scheme-3",
-        "image": "shopify://shop_images/parix-42-hero-black-topdown-yellow.jpg",
-        "media_caption": "Engineering render"
+        "image": "shopify://shop_images/parix-42-hero-black-topdown-yellow.jpg"
       }
     },
     "bar": {
@@ -69,8 +68,7 @@
         "cta_link": "/pages/firmware",
         "padding_top": 72,
         "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-42-left-half-black-yellow.jpg",
-        "media_caption": "Engineering render"
+        "image": "shopify://shop_images/parix-42-left-half-black-yellow.jpg"
       }
     },
     "f2": {
@@ -90,8 +88,7 @@
         "cta_link": "",
         "padding_top": 72,
         "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-42-pair-wide-black-yellow.jpg",
-        "media_caption": "Engineering render"
+        "image": "shopify://shop_images/parix-42-pair-wide-black-yellow.jpg"
       }
     },
     "specs": {
@@ -401,8 +398,7 @@
         "cta_link": "",
         "padding_top": 72,
         "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-42-right-half-trackpad-black-yellow.jpg",
-        "media_caption": "Engineering render"
+        "image": "shopify://shop_images/parix-42-right-half-trackpad-black-yellow.jpg"
       }
     },
     "other_board": {
