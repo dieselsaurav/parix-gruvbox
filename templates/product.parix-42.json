@@ -241,7 +241,7 @@
           "settings": {
             "heading": "What does the trackpad do?",
             "icon": "none",
-            "row_content": "<p>Move the pointer, tap to click, two-finger tap for a right click, two-finger scroll, tap and hold to drag. For drawing or gaming, keep a mouse.</p>"
+            "row_content": "<p>Move the pointer, tap to click, two-finger tap for a right click, two-finger scroll, tap and hold to drag. While the pointer moves, the left thumb keys become left, right and middle click, two keys step the pointer speed up or down, and holding another slows it for fine work. A touch also wakes the board from sleep. For drawing or gaming, keep a mouse.</p>"
           }
         },
         "q5": {
@@ -372,19 +372,27 @@
             "label": "Drag",
             "value": "Tap, then hold"
           }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "label": "Pointer",
+            "value": "Speed in nine steps; hold a key to slow it for fine work"
+          }
         }
       },
       "block_order": [
         "r1",
         "r2",
         "r3",
-        "r4"
+        "r4",
+        "r5"
       ],
       "settings": {
         "anchor": "p42-trackpad",
         "eyebrow": "02 / trackpad",
         "heading": "Point, scroll, click. <strong>Without leaving home row.</strong>",
-        "text": "<p>An Azoteq TPS43 trackpad sits under your right thumb. Move the pointer, then carry on typing; your hand never leaves the board.</p>",
+        "text": "<p>An Azoteq TPS43 trackpad sits under your right thumb. Move the pointer, then carry on typing; your hand never leaves the board.</p><p>While the pointer moves, the left thumb keys become mouse buttons. Touch the pad and a sleeping board wakes.</p>",
         "shot_note": "",
         "media_position": "right",
         "full_bleed": false,
