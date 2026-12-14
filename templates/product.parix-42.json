@@ -101,7 +101,7 @@
           "type": "row",
           "settings": {
             "label": "Keys",
-            "value": "42, column-staggered, three thumb keys per half"
+            "value": "42, Corne layout, column-staggered, three thumb keys per half"
           }
         },
         "s2": {
@@ -259,6 +259,14 @@
             "icon": "none",
             "row_content": "<p>No. Any USB-C cable charges each half and connects the board to Vial for remapping; you almost certainly own one already. Day to day it runs over Bluetooth and needs no cable at all.</p>"
           }
+        },
+        "q7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is it a Corne?",
+            "icon": "none",
+            "row_content": "<p>Yes, in layout. The Parix 42 is based on the open-source Corne V4 PCB, in our own case, with a trackpad, tenting legs and RMK firmware.</p>"
+          }
         }
       },
       "block_order": [
@@ -267,7 +275,8 @@
         "q3",
         "q4",
         "q5",
-        "q6"
+        "q6",
+        "q7"
       ],
       "settings": {
         "caption": "man parix-42",
