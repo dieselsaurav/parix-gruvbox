@@ -10,6 +10,7 @@
 .pxs__eyebrow { display: block; font-family: var(--font-mono-family); font-size: 1.3rem; letter-spacing: 0.02em; color: var(--pxs-eyebrow); margin-bottom: 1.6rem; }
 .pxs__name { margin: 0; color: var(--pxs-fg); font-size: clamp(4rem, 4.4vw, 6.4rem); line-height: 1; letter-spacing: -0.02em; }
 .pxs__name strong { display: block; text-wrap: balance; margin-top: 1.2rem; font-size: clamp(1.8rem, 0.36em, 2.4rem); line-height: 1.2; letter-spacing: 0; font-weight: 700; color: var(--pxs-accent); }
+.pxs__note { margin: 1.4rem auto 0; max-width: 56rem; font-family: var(--font-mono-family); font-size: 1.4rem; line-height: 1.5; color: var(--pxs-fg); opacity: 0.7; text-wrap: balance; }
 .pxs__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.6rem 2.8rem; margin-top: 2.4rem; }
 .pxs__price { font-family: var(--font-mono-family); font-size: 2.2rem; line-height: 1; color: var(--pxs-dim); }
 .pxs__media { position: relative; display: block; max-width: 160rem; margin: 3.2rem auto 0; }

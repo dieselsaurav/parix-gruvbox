@@ -17,6 +17,7 @@
         "price": "₹14,999",
         "eyebrow": "New · in stock",
         "heading": "Parix 42. <strong>The compact split keyboard with a trackpad.</strong>",
+        "note": "42 keys, numbers on a layer, no lights. The smaller one.",
         "cta_label": "See the Parix 42",
         "image": "shopify://shop_images/parix-42-hero-black-topdown-yellow-dark-black-case-bright.jpg",
         "scroll_frames": "p42-scroll",
@@ -34,6 +35,7 @@
         "price": "₹21,999",
         "eyebrow": "Pre-order · ships in 3–4 weeks",
         "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
+        "note": "52 keys with a number row and per-key RGB. Our own design.",
         "cta_label": "See the Parix 52",
         "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
         "media_caption": "The first unit, filmed in the workshop.",
@@ -159,8 +161,8 @@
         "column-1": {
           "type": "column",
           "settings": {
-            "title": "Open firmware, out of the box",
-            "text": "<p>All our keyboards ship with open-source firmware. Remap keys, build layers, set up macros — your layout, your rules. No vendor lock-in, ever.</p>",
+            "title": "200+ built",
+            "text": "<p>More than 200 split keyboards hand-built in Bengaluru since Parix started. Every unit is assembled and tested here before it ships.</p>",
             "link_label": "",
             "link": ""
           }
@@ -202,9 +204,9 @@
   "order": [
     "show42",
     "show52",
-    "classic_keyboards",
     "why_split",
     "multicolumn",
+    "classic_keyboards",
     "featured_keycaps"
   ]
 }
