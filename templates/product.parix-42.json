@@ -15,7 +15,8 @@
         "cta2_label": "See what's on it",
         "cta2_link": "#p42-trackpad",
         "color_scheme": "scheme-3",
-        "image": "shopify://shop_images/parix-42-hero-black-topdown-yellow-dark-black-case-bright.jpg"
+        "image": "shopify://shop_images/parix-42-hero-black-topdown-yellow-dark-black-case-bright.jpg",
+        "compact": true
       }
     },
     "bar": {

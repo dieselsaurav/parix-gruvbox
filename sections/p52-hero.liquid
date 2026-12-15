@@ -3,7 +3,7 @@
   assign variant = product.selected_or_first_available_variant
   assign cta_link = section.settings.cta_link | default: '#p52-buy'
 -%}
-<section id="p52-hero" class="p52-hero color-{{ section.settings.color_scheme }} gradient">
+<section id="p52-hero" class="p52-hero{% if section.settings.compact %} p52-hero--compact{% endif %} color-{{ section.settings.color_scheme }} gradient">
   <div class="p52-hero__content">
     {%- if section.settings.eyebrow != blank -%}
       <span class="p52-eyebrow">{{ section.settings.eyebrow | escape }}</span>
@@ -73,6 +73,7 @@
     { "type": "url", "id": "cta_link", "label": "Primary button link (default: buy block)" },
     { "type": "text", "id": "cta2_label", "default": "See what makes it different", "label": "Secondary button label" },
     { "type": "url", "id": "cta2_link", "label": "Secondary button link" },
+    { "type": "checkbox", "id": "compact", "label": "Compact: keyboard on the first screen", "info": "Smaller text, and the picture is pulled up under the buttons. Needs a picture on the section colour.", "default": false },
     { "type": "text", "id": "video_url", "label": "MP4 video URL (optional; replaces the image, which becomes the poster)" },
     { "type": "image_picker", "id": "image", "label": "Hero image (falls back to product image, then placeholder)" },
     { "type": "text", "id": "media_caption", "label": "Media caption (e.g. Engineering render)" },
