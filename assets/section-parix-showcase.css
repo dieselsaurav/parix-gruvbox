@@ -40,8 +40,8 @@
 .pxs__frames[hidden] { display: none; }
 /* Fade the bottom edge as well as the top and sides, so the picture has no hard edge on any side */
 .pxs--frames.pxs--studio .pxs__media img, .pxs--frames.pxs--studio .pxs__media canvas { -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%), linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%), linear-gradient(to top, transparent 0, #000 12%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent 0, #000 22%), linear-gradient(to right, transparent 0, #000 6%, #000 94%, transparent 100%), linear-gradient(to top, transparent 0, #000 12%); mask-composite: intersect; }
-/* Scroll-frame block: as large as the window allows (the vh cap keeps the whole keyboard on a short screen), with the empty floor at the bottom of the render trimmed */
-.pxs--frames { --pxs-w: min(100vw, 150rem, 165vh); }
+/* Scroll-frame block: as large as the window allows (the height term is the room left under the text, so the whole keyboard fits a short laptop screen), with the empty floor at the bottom of the render trimmed */
+.pxs--frames { --pxs-w: min(100vw, 150rem, max(76rem, 350vh - 150rem)); }
 .pxs--frames.pxs--studio .pxs__media { max-width: var(--pxs-w); margin-top: calc(var(--pxs-w) * -0.08); margin-bottom: calc(var(--pxs-w) * -0.045); }
 .pxs--scroll { overflow: visible; }
 .pxs--scroll .pxs__pin { position: sticky; top: var(--header-height, 0px); overflow: hidden; }

@@ -3,7 +3,7 @@
   .section-{{ section.id }}-padding { padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px; padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px; }
   @media screen and (min-width: 750px) { .section-{{ section.id }}-padding { padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px; } }
 {%- endstyle -%}
-<section id="{{ section.settings.anchor | default: section.id }}" class="p52-feature color-{{ section.settings.color_scheme }} gradient p52-feature--media-{{ section.settings.media_position }}{% if section.settings.full_bleed %} p52-feature--full{% endif %}">
+<section id="{{ section.settings.anchor | default: section.id }}" class="p52-feature color-{{ section.settings.color_scheme }} gradient p52-feature--media-{{ section.settings.media_position }}{% if section.settings.full_bleed %} p52-feature--full{% endif %}{% if section.settings.trim %} p52-feature--trim{% endif %}">
   <div class="{% unless section.settings.full_bleed %}page-width {% endunless %}section-{{ section.id }}-padding">
     <div class="p52-feature__grid">
       <div class="p52-feature__media">
@@ -53,6 +53,7 @@
     { "type": "text", "id": "media_caption", "label": "Caption over the image (e.g. Engineering render)" },
     { "type": "select", "id": "media_position", "options": [ { "value": "left", "label": "Left" }, { "value": "right", "label": "Right" } ], "default": "left", "label": "Media position (desktop)" },
     { "type": "checkbox", "id": "full_bleed", "default": false, "label": "Full-bleed media with centred copy" },
+    { "type": "checkbox", "id": "trim", "label": "Trim the picture", "info": "Crops the empty space above and below the keyboard. For pictures rendered on the section colour.", "default": false },
     { "type": "text", "id": "cta_label", "label": "Link label" },
     { "type": "url", "id": "cta_link", "label": "Link" },
     { "type": "color_scheme", "id": "color_scheme", "default": "scheme-1", "label": "Color scheme" },

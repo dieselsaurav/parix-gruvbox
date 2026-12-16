@@ -32,7 +32,20 @@
 .p52-hero--compact .p52-heading { font-size: clamp(4.8rem, 6.2vw, 7.6rem); margin-bottom: 1.2rem; }
 .p52-hero--compact .p52-text { font-size: clamp(1.6rem, 1.5vw, 1.9rem); }
 .p52-hero--compact .p52-hero__price { margin: 1.6rem 0 1.4rem; }
-.p52-hero--compact .p52-hero__media { max-width: 110rem; max-height: none; margin: calc(min(100vw, 110rem) * -0.08) auto 0; background: none; }
+.p52-hero--compact { --p52-w: min(100vw, 130rem, max(76rem, 350vh - 170rem)); }
+.p52-hero--compact .p52-hero__media { max-width: var(--p52-w); max-height: none; margin: calc(var(--p52-w) * -0.08) auto calc(var(--p52-w) * -0.03); background: none; }
+/* Short laptop screens: tighter text, so the whole keyboard still shows */
+@media screen and (min-width: 750px) and (max-height: 760px) {
+  .p52-hero--compact .p52-hero__content { padding-top: 1.6rem; max-width: 100rem; }
+  .p52-hero--compact .p52-heading { font-size: 5.2rem; margin-bottom: 0.8rem; }
+  .p52-hero--compact .p52-text { max-width: none; font-size: 1.6rem; }
+  .p52-hero--compact .p52-hero__price { margin: 1rem 0; }
+}
+/* Phones: the render has empty floor either side of the keyboard, so show it larger and let the sides run off the screen */
+@media screen and (max-width: 749px) {
+  .p52-hero--compact .p52-hero__media { max-width: none; aspect-ratio: 1.75 / 1; margin: -11vw 0 -5vw; overflow: hidden; }
+  .p52-hero--compact .p52-hero__media img { width: 134%; max-width: none; left: -17%; right: auto; }
+}
 .p52-hero__price { font-family: var(--font-mono-family); font-size: 2rem; margin: 2.4rem 0 2rem; }
 .p52-hero__price small { display: block; font-size: 1.2rem; opacity: 0.6; margin-top: 0.4rem; }
 .p52-hero__ctas { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; }
@@ -63,6 +76,15 @@ div.p52-anchor[aria-hidden] { display: block; height: 0; margin: 0; padding: 0; 
 @media screen and (max-width: 749px) { .p52-feature--full .p52-feature__media { margin-left: 1.5rem; margin-right: 1.5rem; border-radius: 0.6rem; } }
 .p52-feature--full .p52-feature__grid { grid-template-columns: 1fr; }
 .p52-feature--full .p52-feature__copy { max-width: 78rem; margin: 0 auto; text-align: center; }
+
+/* Trimmed picture: for renders on the section colour, where the empty floor above and below the keyboard would read as a gap */
+.p52-feature--trim .p52-feature__media { aspect-ratio: 3 / 2; background: none; border-radius: 0; }
+.p52-feature--trim.p52-feature--full .p52-feature__media { aspect-ratio: 3.4 / 1; width: 100%; max-width: 150rem; margin: 0 auto; }
+@media screen and (max-width: 749px) {
+  .p52-feature--trim .p52-feature__grid { gap: 1rem; }
+  .p52-feature--trim.p52-feature--full .p52-feature__media { aspect-ratio: 2.5 / 1; }
+  .p52-feature--trim.p52-feature--full .p52-feature__media img { width: 120%; max-width: none; left: -10%; right: auto; }
+}
 
 /* Feature detail rows: short label / value pairs under the copy */
 .p52-feature__rows { margin: 2.4rem 0 2rem; padding: 0; border-top: 1px solid rgba(var(--color-foreground), 0.12); text-align: left; }

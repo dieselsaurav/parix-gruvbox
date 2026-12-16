@@ -5,14 +5,14 @@
       "blocks": {},
       "block_order": [],
       "settings": {
-        "eyebrow": "New from the workshop",
+        "eyebrow": "",
         "heading": "Parix 42. <strong>The compact split keyboard with a trackpad.</strong>",
         "heading_size": "h0",
-        "subtext": "<p>Point and click from under your right thumb. Wireless, low-profile, forty-two keys, tented, hand-built in Bengaluru.</p>",
+        "subtext": "<p>Wireless, low-profile, forty-two keys, tented, hand-built in Bengaluru.</p>",
         "show_price": true,
         "price_note": "In stock, dispatched the same week. Free shipping across India.",
         "cta_label": "Order now",
-        "cta2_label": "See what's on it",
+        "cta2_label": "",
         "cta2_link": "#p42-trackpad",
         "color_scheme": "scheme-3",
         "image": "shopify://shop_images/parix-42-hero-black-topdown-yellow-dark-black-case-bright.jpg",
@@ -28,48 +28,23 @@
     },
     "f1": {
       "type": "p52-feature",
-      "blocks": {
-        "r1": {
-          "type": "row",
-          "settings": {
-            "label": "Keys",
-            "value": "42, column-staggered"
-          }
-        },
-        "r2": {
-          "type": "row",
-          "settings": {
-            "label": "Spacing",
-            "value": "19.05 mm"
-          }
-        },
-        "r3": {
-          "type": "row",
-          "settings": {
-            "label": "Switches",
-            "value": "Kailh Choc v2 Red linear, hot-swap"
-          }
-        }
-      },
-      "block_order": [
-        "r1",
-        "r2",
-        "r3"
-      ],
+      "blocks": {},
+      "block_order": [],
       "settings": {
         "anchor": "p42-layout",
         "eyebrow": "02 / layout",
         "heading": "Forty-two keys. <strong>Every one under a finger.</strong>",
-        "text": "<p>Each half has three rows of six keys and three thumb keys, in columns staggered to the length of your fingers. No number row: numbers, symbols and navigation sit on layers, so your hands stay on the home row.</p><p>Kailh Choc v2 Red linear switches under blank black low-profile caps. Hot-swap, so any Choc v2 switch can go in later.</p>",
+        "text": "<p>No number row: numbers, symbols and navigation sit on layers, so your hands stay on the home row.</p>",
         "shot_note": "",
         "media_position": "right",
         "full_bleed": false,
         "color_scheme": "scheme-1",
         "cta_label": "Keymap and firmware guide",
         "cta_link": "/pages/firmware",
-        "padding_top": 72,
-        "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-42-left-half-black-yellow-dark.jpg"
+        "padding_top": 44,
+        "padding_bottom": 44,
+        "image": "shopify://shop_images/parix-42-left-half-black-yellow-dark.jpg",
+        "trim": true
       }
     },
     "f2": {
@@ -80,16 +55,17 @@
         "anchor": "p42-wireless",
         "eyebrow": "03 / wireless and tenting",
         "heading": "Each half goes <strong>where your hand is.</strong>",
-        "text": "<p>No cable between the halves, and none needed to the computer. The halves link over Bluetooth; the board connects to your machine over Bluetooth or USB-C. Each half has its own rechargeable battery, charged over USB-C.</p><p>Two magnetic legs per half tent the board at 10°: on for the desk, off for the bag. An OLED on the left half shows the active layer. No backlight.</p>",
+        "text": "<p>The halves link over Bluetooth; the board connects to your machine over Bluetooth or USB-C. Two magnetic legs per half tent the board at 10°: on for the desk, off for the bag.</p>",
         "shot_note": "",
         "media_position": "left",
         "full_bleed": true,
         "color_scheme": "scheme-1",
         "cta_label": "",
         "cta_link": "",
-        "padding_top": 72,
-        "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-42-pair-wide-black-yellow-dark.jpg"
+        "padding_top": 44,
+        "padding_bottom": 44,
+        "image": "shopify://shop_images/parix-42-pair-wide-black-yellow-dark.jpg",
+        "trim": true
       }
     },
     "specs": {
@@ -106,7 +82,7 @@
           "type": "row",
           "settings": {
             "label": "Switches",
-            "value": "Kailh Choc v2 Red linear, hot-swap"
+            "value": "Kailh Choc v2 Red linear, hot-swap; any Choc v2 switch can go in later"
           }
         },
         "s3": {
@@ -119,43 +95,64 @@
         "s4": {
           "type": "row",
           "settings": {
+            "label": "Spacing",
+            "value": "19.05 mm"
+          }
+        },
+        "s5": {
+          "type": "row",
+          "settings": {
             "label": "Trackpad",
             "value": "Azoteq TPS43, 43 × 40 mm, right half"
           }
         },
-        "s5": {
+        "s6": {
           "type": "row",
           "settings": {
             "label": "Wireless",
             "value": "Bluetooth, multi-device; USB-C"
           }
         },
-        "s6": {
+        "s7": {
+          "type": "row",
+          "settings": {
+            "label": "Battery",
+            "value": "Rechargeable, one per half, charged over USB-C"
+          }
+        },
+        "s8": {
           "type": "row",
           "settings": {
             "label": "Display",
-            "value": "OLED, left half"
+            "value": "OLED, left half; shows the active layer"
           }
         },
-        "s7": {
+        "s9": {
           "type": "row",
           "settings": {
             "label": "Lighting",
             "value": "None"
           }
         },
-        "s8": {
+        "s10": {
           "type": "row",
           "settings": {
             "label": "Tenting and case",
-            "value": "10° magnetic legs; black PLA"
+            "value": "10° magnetic legs, two per half; black PLA"
           }
         },
-        "s9": {
+        "s11": {
           "type": "row",
           "settings": {
             "label": "Firmware",
             "value": "RMK; remap live in Vial"
+          }
+        },
+        "s12": {
+          "type": "row",
+          "settings": {
+            "label": "In the box",
+            "value": "Both halves, assembled and tested, with switches and keycaps fitted; tenting legs. No cable."
           }
         }
       },
@@ -168,43 +165,18 @@
         "s6",
         "s7",
         "s8",
-        "s9"
+        "s9",
+        "s10",
+        "s11",
+        "s12"
       ],
       "settings": {
         "eyebrow": "cat specs.txt",
         "heading": "At a glance",
         "color_scheme": "scheme-3",
-        "padding_top": 56,
-        "padding_bottom": 56,
+        "padding_top": 44,
+        "padding_bottom": 44,
         "columns": "3"
-      }
-    },
-    "box": {
-      "type": "p52-box",
-      "blocks": {
-        "i1": {
-          "type": "item",
-          "settings": {
-            "item": "Parix 42, both halves, assembled and tested, with switches and keycaps fitted"
-          }
-        },
-        "i2": {
-          "type": "item",
-          "settings": {
-            "item": "10° magnetic tenting legs, two per half, in black"
-          }
-        }
-      },
-      "block_order": [
-        "i1",
-        "i2"
-      ],
-      "settings": {
-        "eyebrow": "ls ./box",
-        "heading": "What's in the box",
-        "color_scheme": "scheme-1",
-        "padding_top": 72,
-        "padding_bottom": 72
       }
     },
     "faq": {
@@ -287,8 +259,8 @@
         "open_first_collapsible_row": false,
         "image_ratio": "adapt",
         "desktop_layout": "image_second",
-        "padding_top": 72,
-        "padding_bottom": 72
+        "padding_top": 44,
+        "padding_bottom": 44
       }
     },
     "buy": {
@@ -331,7 +303,7 @@
         "hide_variants": false,
         "enable_video_looping": false,
         "padding_top": 24,
-        "padding_bottom": 72
+        "padding_bottom": 36
       }
     },
     "buy_anchor": {
@@ -343,13 +315,6 @@
     "f4b": {
       "type": "p52-feature",
       "blocks": {
-        "r1": {
-          "type": "row",
-          "settings": {
-            "label": "Trackpad",
-            "value": "Azoteq TPS43, 43 × 40 mm"
-          }
-        },
         "r2": {
           "type": "row",
           "settings": {
@@ -380,7 +345,6 @@
         }
       },
       "block_order": [
-        "r1",
         "r2",
         "r3",
         "r4",
@@ -390,16 +354,17 @@
         "anchor": "p42-trackpad",
         "eyebrow": "01 / trackpad",
         "heading": "Point, scroll, click. <strong>Without leaving home row.</strong>",
-        "text": "<p>An Azoteq TPS43 trackpad sits under your right thumb. Move the pointer, then carry on typing; your hand never leaves the board.</p><p>While the pointer moves, the left thumb keys become mouse buttons. Touch the pad and a sleeping board wakes.</p>",
+        "text": "<p>An Azoteq TPS43 trackpad sits under your right thumb. While the pointer moves, the left thumb keys become mouse buttons.</p>",
         "shot_note": "",
         "media_position": "left",
         "full_bleed": false,
         "color_scheme": "scheme-3",
         "cta_label": "",
         "cta_link": "",
-        "padding_top": 72,
-        "padding_bottom": 72,
-        "image": "shopify://shop_images/parix-42-right-half-trackpad-black-yellow-dark.jpg"
+        "padding_top": 44,
+        "padding_bottom": 44,
+        "image": "shopify://shop_images/parix-42-right-half-trackpad-black-yellow-dark.jpg",
+        "trim": true
       }
     },
     "other_board": {
@@ -416,7 +381,7 @@
         "media_caption": "The first unit, filmed in the workshop.",
         "tone": "dark",
         "color_scheme": "scheme-3",
-        "padding_bottom": 72,
+        "padding_bottom": 48,
         "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-home-topdown-720p.mp4?v=1792399208"
       }
     }
@@ -430,7 +395,6 @@
     "f1",
     "f2",
     "specs",
-    "box",
     "faq",
     "other_board"
   ]
