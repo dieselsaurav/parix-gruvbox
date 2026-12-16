@@ -89,7 +89,7 @@
           "type": "row",
           "settings": {
             "label": "Keycaps",
-            "value": "Low-profile black, MX stem"
+            "value": "Low-profile black with two yellow keys, MX stem"
           }
         },
         "s4": {
@@ -152,7 +152,7 @@
           "type": "row",
           "settings": {
             "label": "In the box",
-            "value": "Both halves, assembled and tested, with switches and keycaps fitted; tenting legs. No cable."
+            "value": "Both halves, assembled and tested, with switches, keycaps and the contour-line trackpad skin fitted; tenting legs. No cable."
           }
         }
       },
