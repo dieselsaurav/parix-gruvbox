@@ -3,7 +3,7 @@
   assign variant = product.selected_or_first_available_variant
   assign cta_link = section.settings.cta_link | default: '#p52-buy'
 -%}
-<section id="p52-hero" class="p52-hero{% if section.settings.compact %} p52-hero--compact{% endif %} color-{{ section.settings.color_scheme }} gradient">
+<section id="p52-hero" class="p52-hero{% if section.settings.compact %} p52-hero--compact{% if section.settings.video_url != blank %} p52-hero--film{% endif %}{% endif %} color-{{ section.settings.color_scheme }} gradient">
   <div class="p52-hero__content">
     {%- if section.settings.eyebrow != blank -%}
       <span class="p52-eyebrow">{{ section.settings.eyebrow | escape }}</span>

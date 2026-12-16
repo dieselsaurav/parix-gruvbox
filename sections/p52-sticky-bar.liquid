@@ -11,17 +11,20 @@
   (function () {
     var bar = document.getElementById('p52-bar');
     var hero = document.getElementById('p52-hero');
-    var buy = document.getElementById('p52-buy');
     if (!bar || !hero) return;
     var heroGone = false, buyVisible = false, footerVisible = false;
     function update() { var show = heroGone && !buyVisible && !footerVisible; bar.classList.toggle('is-visible', show); bar.setAttribute('aria-hidden', show ? 'false' : 'true'); }
     new IntersectionObserver(function (e) { heroGone = !e[0].isIntersecting; update(); }, { threshold: 0 }).observe(hero);
-    if (buy) new IntersectionObserver(function (e) { buyVisible = e[0].isIntersecting; update(); }, { threshold: 0.2 }).observe(buy);
-    function watchFooter() {
+    /* the buy section and the footer come after this script, so look for them once the page is parsed */
+    function watchRest() {
+      /* the whole buy section, not the zero-height anchor above it, so the bar hides while the real button is there */
+      var anchor = document.getElementById('p52-buy');
+      var buy = anchor && anchor.closest('.shopify-section') && anchor.closest('.shopify-section').nextElementSibling;
+      if (buy) new IntersectionObserver(function (e) { buyVisible = e[0].isIntersecting; update(); }, { threshold: 0.2 }).observe(buy);
       var footer = document.querySelector('.shopify-section-group-footer-group, #shopify-section-footer, .footer');
       if (footer) new IntersectionObserver(function (e) { footerVisible = e[0].isIntersecting; update(); }, { threshold: 0 }).observe(footer);
     }
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watchFooter); else watchFooter();
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', watchRest); else watchRest();
   })();
 </script>
 {% schema %}

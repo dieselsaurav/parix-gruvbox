@@ -302,8 +302,8 @@
         "mobile_thumbnails": "hide",
         "hide_variants": false,
         "enable_video_looping": false,
-        "padding_top": 24,
-        "padding_bottom": 36
+        "padding_top": 44,
+        "padding_bottom": 44
       }
     },
     "buy_anchor": {
@@ -389,11 +389,11 @@
   "order": [
     "hero",
     "bar",
-    "buy_anchor",
-    "buy",
     "f4b",
     "f1",
     "f2",
+    "buy_anchor",
+    "buy",
     "specs",
     "faq",
     "other_board"

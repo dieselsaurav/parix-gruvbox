@@ -5,19 +5,20 @@
       "blocks": {},
       "block_order": [],
       "settings": {
-        "eyebrow": "Our own design",
+        "eyebrow": "",
         "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
         "heading_size": "h0",
         "subtext": "<p>Wireless, with a trackpad built in. Fifty-two keys, tented, lit, designed and built in Bengaluru.</p>",
         "show_price": true,
-        "price_note": "Everything included, free shipping across India. Pre-order. Ships in 3–4 weeks.",
+        "price_note": "Pre-order. Ships in 3–4 weeks. Free shipping across India.",
         "cta_label": "Order now",
-        "cta2_label": "See what's on it",
+        "cta2_label": "",
         "cta2_link": "#p52-layout",
         "color_scheme": "scheme-3",
         "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-product-angled-1080p-v2.mp4?v=1792396362",
         "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
-        "media_caption": "The first unit, filmed in the workshop."
+        "media_caption": "The first unit, filmed in the workshop.",
+        "compact": true
       }
     },
     "bar": {
@@ -33,15 +34,15 @@
         "anchor": "p52-layout",
         "eyebrow": "01 / layout",
         "heading": "Fifty-two keys. <strong>Nothing out of reach.</strong>",
-        "text": "<p>A laptop keyboard is one flat slab with the rows shifted sideways, a shape left over from typewriters. The Parix 52 is two halves, each with six columns, four rows and two thumb keys, staggered to the length of your own fingers. Numbers, symbols and arrows all sit under your hands. Your pinkies stretch less and your wrists stay straight.</p><p>Kailh Choc v2 Red linear switches underneath, with a clear top so the lights come through: 43 gf, short travel, smooth and quiet. Hot-swap, so any Choc v2 switch can go in later.</p>",
+        "text": "<p>The Parix 52 is two halves, each with six columns, four rows and two thumb keys, staggered to the length of your own fingers. Numbers, symbols and arrows all sit under your hands.</p>",
         "shot_note": "Top-down, one half, hand at rest with fingers on home row; the column stagger and the two thumb keys must read at a glance.",
         "media_position": "left",
         "full_bleed": false,
         "color_scheme": "scheme-1",
         "cta_label": "See the default layout",
         "cta_link": "https://github.com/dieselsaurav/parix52",
-        "padding_top": 72,
-        "padding_bottom": 72,
+        "padding_top": 44,
+        "padding_bottom": 44,
         "image": "shopify://shop_images/parix-52-left-half-black.jpg",
         "media_caption": "Left half, first unit"
       }
@@ -52,15 +53,15 @@
         "anchor": "p52-wireless",
         "eyebrow": "03 / wireless and tenting",
         "heading": "Each half goes <strong>where your hand is.</strong>",
-        "text": "<p>No cable between the halves, none needed to the computer. Bluetooth to your machines, switch between them from the board, USB-C to charge. Set the halves a shoulder's width apart and your shoulders open up; your wrists stop bending inward the way they do on a single slab.</p><p>The 10° tenting bar holds on with magnets: on for the desk, off for the bag. An RGB LED under every key, a small OLED on the left half for layer and charge, and a 1200 mAh cell in each half, so it runs for weeks with the lights off.</p>",
+        "text": "<p>No cable between the halves, none needed to the computer. The 10° tenting bar holds on with magnets: on for the desk, off for the bag.</p>",
         "shot_note": "Wide, both halves a shoulder apart with the laptop between them, tenting bars on, no cable anywhere in frame.",
         "media_position": "left",
         "full_bleed": true,
         "color_scheme": "scheme-1",
         "cta_label": "",
         "cta_link": "",
-        "padding_top": 72,
-        "padding_bottom": 72,
+        "padding_top": 44,
+        "padding_bottom": 44,
         "image": "shopify://shop_images/parix-52-pair-wide-black.jpg",
         "media_caption": "First unit, no cable between the halves"
       }
@@ -79,7 +80,7 @@
           "type": "row",
           "settings": {
             "label": "Switches",
-            "value": "Kailh Choc v2 Red linear, 43 gf, hot-swap"
+            "value": "Kailh Choc v2 Red linear, 43 gf, hot-swap; any Choc v2 switch can go in later"
           }
         },
         "s3": {
@@ -107,35 +108,49 @@
           "type": "row",
           "settings": {
             "label": "Battery",
-            "value": "1200 mAh per half"
+            "value": "1200 mAh per half; runs for weeks with the lights off"
           }
         },
         "s7": {
           "type": "row",
           "settings": {
-            "label": "Lights and display",
-            "value": "Per-key RGB; OLED, left half"
+            "label": "Lighting",
+            "value": "Per-key RGB"
           }
         },
         "s8": {
           "type": "row",
           "settings": {
-            "label": "Tenting and case",
-            "value": "10° magnetic bar; black PLA"
+            "label": "Display",
+            "value": "OLED, left half; shows layer and charge"
           }
         },
         "s9": {
+          "type": "row",
+          "settings": {
+            "label": "Tenting and case",
+            "value": "10° magnetic bars, one per half; black PLA"
+          }
+        },
+        "s10": {
           "type": "row",
           "settings": {
             "label": "Size",
             "value": "140 × 135 mm per half"
           }
         },
-        "s10": {
+        "s11": {
           "type": "row",
           "settings": {
             "label": "Firmware",
             "value": "RMK; remap live in Vial"
+          }
+        },
+        "s12": {
+          "type": "row",
+          "settings": {
+            "label": "In the box",
+            "value": "Both halves, assembled and tested, with switches and keycaps fitted; tenting bars. No cable."
           }
         }
       },
@@ -149,43 +164,17 @@
         "s7",
         "s8",
         "s9",
-        "s10"
+        "s10",
+        "s11",
+        "s12"
       ],
       "settings": {
         "eyebrow": "cat specs.txt",
         "heading": "At a glance",
         "color_scheme": "scheme-3",
-        "padding_top": 56,
-        "padding_bottom": 56,
-        "columns": "5"
-      }
-    },
-    "box": {
-      "type": "p52-box",
-      "blocks": {
-        "i1": {
-          "type": "item",
-          "settings": {
-            "item": "Parix 52, both halves, assembled and tested, Kailh Choc v2 Red linear switches and black shine-through keycaps fitted"
-          }
-        },
-        "i2": {
-          "type": "item",
-          "settings": {
-            "item": "10° magnetic tenting bars, one per half, printed in black to match the case"
-          }
-        }
-      },
-      "block_order": [
-        "i1",
-        "i2"
-      ],
-      "settings": {
-        "eyebrow": "ls ./box",
-        "heading": "What's in the box",
-        "color_scheme": "scheme-1",
-        "padding_top": 72,
-        "padding_bottom": 72
+        "padding_top": 44,
+        "padding_bottom": 44,
+        "columns": "3"
       }
     },
     "faq": {
@@ -277,8 +266,8 @@
         "open_first_collapsible_row": false,
         "image_ratio": "adapt",
         "desktop_layout": "image_second",
-        "padding_top": 72,
-        "padding_bottom": 72
+        "padding_top": 44,
+        "padding_bottom": 44
       }
     },
     "buy": {
@@ -337,7 +326,7 @@
         "hide_variants": false,
         "enable_video_looping": false,
         "padding_top": 24,
-        "padding_bottom": 72
+        "padding_bottom": 44
       }
     },
     "buy_anchor": {
@@ -352,15 +341,15 @@
         "anchor": "p52-trackpad",
         "eyebrow": "02 / trackpad",
         "heading": "Point, scroll, click. <strong>Without leaving home row.</strong>",
-        "text": "<p>A 40 mm Cirque trackpad on the inner edge of the right half, a thumb's reach from the keys. Move the pointer, scroll, click, then carry on typing. Your hand stays on the board.</p><p>No mouse in the bag. No reach to the right every time you need a cursor.</p>",
+        "text": "<p>A 40 mm Cirque trackpad on the inner edge of the right half, a thumb's reach from the keys. Move the pointer, scroll, click, then carry on typing.</p>",
         "shot_note": "Right half, three-quarter view, thumb on the concave overlay, cursor visible on the screen behind.",
         "media_position": "right",
         "full_bleed": false,
         "color_scheme": "scheme-3",
         "cta_label": "",
         "cta_link": "",
-        "padding_top": 72,
-        "padding_bottom": 72,
+        "padding_top": 44,
+        "padding_bottom": 44,
         "image": "shopify://shop_images/parix-52-right-half-trackpad-black.jpg",
         "media_caption": "Right half, first unit"
       }
@@ -391,7 +380,6 @@
     "f4b",
     "f2",
     "specs",
-    "box",
     "faq",
     "other_board"
   ]
