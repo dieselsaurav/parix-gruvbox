@@ -11,7 +11,7 @@
         "subtext": "<p>Wireless, with a trackpad built in. Fifty-two keys, tented, lit, designed and built in Bengaluru.</p>",
         "show_price": true,
         "price_note": "Pre-order. Ships in 3–4 weeks. Free shipping across India.",
-        "cta_label": "Order now",
+        "cta_label": "Buy now",
         "cta2_label": "",
         "cta2_link": "#p52-layout",
         "color_scheme": "scheme-3",
@@ -24,7 +24,7 @@
     "bar": {
       "type": "p52-sticky-bar",
       "settings": {
-        "cta_label": "Order now",
+        "cta_label": "Buy now",
         "color_scheme": "scheme-2"
       }
     },
