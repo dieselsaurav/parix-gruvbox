@@ -20,8 +20,15 @@
       var r = root.getBoundingClientRect();
       var top = parseFloat(getComputedStyle(pin).top) || 0;
       var span = r.height - pin.offsetHeight;
-      var p = span > 0 ? Math.min(1, Math.max(0, (top - r.top) / span)) : 0;
-      var i = Math.round(Math.min(1, p / 0.85) * (n - 1)); /* the last 15% of the travel holds on the final frame */
+      var p;
+      if (span > 20) {
+        p = (top - r.top) / span / 0.85; /* pinned: the last 15% of the travel holds on the final frame */
+      } else {
+        /* phones: not pinned, so play while the block scrolls up and the keyboard is still on screen */
+        var start = Math.min(r.top + window.scrollY, window.innerHeight * 0.35);
+        p = (start - r.top) / (pin.offsetHeight * 0.65);
+      }
+      var i = Math.round(Math.min(1, Math.max(0, p)) * (n - 1));
       while (i > 0 && !ready(i)) i--;
       if (i === shown) return;
       shown = i;

@@ -27,12 +27,14 @@
   <div class="pxs__pin">
   <div class="pxs__copy">
     {%- if section.settings.lead_in != blank -%}<p class="pxs__leadin">{{ section.settings.lead_in | escape }}</p>{%- endif -%}
-    {%- if section.settings.eyebrow != blank -%}<span class="pxs__eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
     <{{ name_tag }} class="pxs__name">{{ section.settings.heading }}</{{ name_tag }}>
     {%- if section.settings.note != blank -%}<p class="pxs__note">{{ section.settings.note | escape }}</p>{%- endif -%}
     <div class="pxs__actions">
       {%- if section.settings.cta_label != blank -%}<a href="{{ show_url }}" class="button button--primary">{{ section.settings.cta_label | escape }}</a>{%- endif -%}
-      {%- if show_price != blank -%}<span class="pxs__price">{{ show_price | escape }}</span>{%- endif -%}
+      <span class="pxs__buy">
+        {%- if show_price != blank -%}<span class="pxs__price">{{ show_price | escape }}</span>{%- endif -%}
+        {%- if section.settings.eyebrow != blank -%}<span class="pxs__eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
+      </span>
     </div>
   </div>
   <a class="pxs__media" href="{{ show_url }}" tabindex="-1" aria-hidden="true">
@@ -103,7 +105,7 @@
     { "type": "url", "id": "link", "label": "Link (used while the product is a draft)" },
     { "type": "text", "id": "price", "label": "Price (used while the product is a draft)" },
     { "type": "text", "id": "lead_in", "label": "Lead-in title (optional)", "info": "A line above the block that says why this keyboard is shown here, for the foot of another keyboard's page." },
-    { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+    { "type": "text", "id": "eyebrow", "label": "Stock status, under the price" },
     { "type": "inline_richtext", "id": "heading", "default": "Parix 52. <strong>The split ergonomic keyboard.</strong>", "label": "Name and tagline", "info": "Bold text becomes the smaller line under the name." },
     { "type": "text", "id": "note", "label": "Who it is for (optional)", "info": "One short line under the tagline that sets this keyboard apart from the other one." },
     { "type": "text", "id": "cta_label", "label": "Button label" },

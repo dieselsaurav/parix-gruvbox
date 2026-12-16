@@ -419,6 +419,13 @@ body {
   box-shadow: 0 0 8px rgba(250, 189, 47, 0.2);
 }
 
+/* Footer links — one centred row instead of a lone column */
+.footer .footer__blocks-wrapper { justify-content: center; }
+.footer .footer-block--menu:only-child { width: 100%; max-width: 100%; margin: 0; }
+.footer .footer-block--menu:only-child ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 2.8rem; }
+.footer .footer-block--menu:only-child ul li:first-child .list-menu__item--link { padding-top: 1rem; }
+@media screen and (min-width: 750px) { .footer .footer-block--menu:only-child ul li:first-child .list-menu__item--link { padding-top: 0.5rem; } }
+
 /* Footer social icons — large, yellow */
 .footer .list-social__link svg {
   width: 3rem;

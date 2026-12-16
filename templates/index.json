@@ -41,7 +41,7 @@
         "media_caption": "The first unit, filmed in the workshop.",
         "tone": "dark",
         "color_scheme": "scheme-3",
-        "padding_bottom": 72,
+        "padding_bottom": 48,
         "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-home-topdown-720p.mp4?v=1792399208"
       }
     },
@@ -54,11 +54,8 @@
         "products": [
           "corne-choc-wireless-custom-low-profile-split-keyboard",
           "corne-mx-wireless-custom-split-keyboard",
-          "sofle-choc-58-key-low-profile-split-keyboard",
-          "sofle-mx-58-key-wireless-split-keyboard",
           "totem-low-profile-split-keyboard",
-          "forager-34-key-wireless-split-keyboard",
-          "cheapino2-custom-split-keyboard"
+          "forager-34-key-wireless-split-keyboard"
         ],
         "products_to_show": 12,
         "columns_desktop": 4,
@@ -71,34 +68,10 @@
         "show_vendor": false,
         "show_rating": false,
         "columns_mobile": "2",
-        "padding_top": 64,
-        "padding_bottom": 64,
+        "padding_top": 44,
+        "padding_bottom": 32,
         "eyebrow": "~/parix/keyboards/other",
         "show_description": false
-      }
-    },
-    "featured_keycaps": {
-      "type": "featured-collection",
-      "settings": {
-        "title": "",
-        "heading_size": "h2",
-        "collection": "keycaps",
-        "show_description": true,
-        "description_style": "subtitle",
-        "products_to_show": 12,
-        "columns_desktop": 3,
-        "color_scheme": "scheme-3",
-        "show_view_all": true,
-        "view_all_style": "link",
-        "swipe_on_mobile": false,
-        "image_ratio": "square",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "columns_mobile": "1",
-        "padding_top": 64,
-        "padding_bottom": 64,
-        "eyebrow": "// keycaps.md"
       }
     },
     "why_split": {
@@ -107,97 +80,62 @@
         "benefit-0": {
           "type": "benefit",
           "settings": {
-            "icon_text": "ergonomics()",
+            "icon_text": "",
             "title": "Ergonomic by Design",
-            "text": "<p>Your hands rest at natural shoulder width. No more hunching over a single keyboard slab. Columnar stagger aligns keys to your finger lengths.</p>"
+            "text": "<p>Your hands rest at natural shoulder width.</p>"
           }
         },
         "benefit-1": {
           "type": "benefit",
           "settings": {
-            "icon_text": "typing.optimize()",
+            "icon_text": "",
             "title": "Fewer Keys, More Speed",
-            "text": "<p>Thumb clusters and layers replace reaching for distant keys. Your fingers travel less and stay close to home row.</p>"
+            "text": "<p>Your fingers travel less and stay close to home row.</p>"
           }
         },
         "benefit-2": {
           "type": "benefit",
           "settings": {
-            "icon_text": "firmware.flash()",
+            "icon_text": "",
             "title": "Fully Programmable",
-            "text": "<p>Open-source firmware lets you remap every key. Macros, layers, tap-dance, combos — your keyboard, your rules. Open source, forever.</p>"
+            "text": "<p>Open-source firmware lets you remap every key.</p>"
+          }
+        },
+        "benefit-3": {
+          "type": "benefit",
+          "settings": {
+            "icon_text": "",
+            "title": "300+ built",
+            "text": "<p>Every keyboard is built by hand in our workshop.</p>"
           }
         }
       },
       "block_order": [
         "benefit-0",
         "benefit-1",
-        "benefit-2"
+        "benefit-2",
+        "benefit-3"
       ],
       "settings": {
         "heading": "Why Split Keyboards?",
         "heading_size": "h2",
-        "subheading": "Designed for developers who type 8+ hours a day",
-        "columns_desktop": 3,
-        "button_label": "Shop All Keyboards",
-        "button_link": "shopify://collections/split-keyboards",
+        "subheading": "",
+        "columns_desktop": 4,
+        "button_label": "",
         "color_scheme": "scheme-2",
-        "padding_top": 64,
-        "padding_bottom": 64
+        "padding_top": 44,
+        "padding_bottom": 44,
+        "strip": true
       }
     },
-    "multicolumn": {
-      "type": "multicolumn",
-      "blocks": {
-        "column-0": {
-          "type": "column",
-          "settings": {
-            "title": "Hand-Assembled",
-            "text": "<p>Every keyboard is built by hand in our workshop. No mass production — just careful assembly, testing, and quality checks before shipping.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column-1": {
-          "type": "column",
-          "settings": {
-            "title": "300+ built",
-            "text": "<p>More than 300 split keyboards hand-built in Bengaluru since Parix started. Every unit is assembled and tested here before it ships.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column-2": {
-          "type": "column",
-          "settings": {
-            "title": "In Stock or Pre-order",
-            "text": "<p>The Parix 42 is in stock and dispatched the same week. The Parix 52 is on pre-order and ships in 3–4 weeks. Free shipping anywhere in India.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column-0",
-        "column-1",
-        "column-2"
-      ],
+    "keycap_row": {
+      "type": "parix-slim-product",
       "settings": {
-        "eyebrow": "// about-parix.md",
-        "title": "Built by hand, shipped with care.",
-        "heading_size": "h2",
-        "image_width": "third",
-        "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "button_label": "",
-        "button_link": "",
-        "swipe_on_mobile": false,
+        "product": "klp-lame-sculpted-low-profile-keycap-set",
+        "eyebrow": "// keycaps.md",
         "color_scheme": "scheme-3",
-        "columns_mobile": "1",
-        "padding_top": 64,
-        "padding_bottom": 64
+        "padding_top": 0,
+        "padding_bottom": 48
       }
     }
   },
@@ -205,8 +143,7 @@
     "show42",
     "show52",
     "why_split",
-    "multicolumn",
     "classic_keyboards",
-    "featured_keycaps"
+    "keycap_row"
   ]
 }

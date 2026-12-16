@@ -13,7 +13,7 @@
   }
 {%- endstyle -%}
 
-<div id="why-split" class="why-split color-{{ section.settings.color_scheme }} gradient">
+<div id="why-split" class="why-split{% if section.settings.strip %} why-split--strip{% endif %} color-{{ section.settings.color_scheme }} gradient">
   <div class="page-width section-{{ section.id }}-padding">
     <div class="why-split__header">
       {%- if section.settings.eyebrow != blank -%}
@@ -30,10 +30,10 @@
     <div class="why-split__grid grid grid--1-col-tablet-down grid--{{ section.settings.columns_desktop }}-col-desktop">
       {%- for block in section.blocks -%}
         <div class="why-split__card grid__item" {{ block.shopify_attributes }}>
-          <span class="why-split__index" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+          {%- unless section.settings.strip -%}<span class="why-split__index" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>{%- endunless -%}
           <h3 class="why-split__card-title h3">{{ block.settings.title }}</h3>
           <div class="why-split__card-text rte">{{ block.settings.text }}</div>
-          {%- if block.settings.icon_text != blank -%}
+          {%- if block.settings.icon_text != blank and section.settings.strip != true -%}
             <div class="why-split__card-spec">{{ block.settings.icon_text }}</div>
           {%- endif -%}
         </div>
@@ -86,6 +86,13 @@
       "id": "subheading",
       "default": "Designed for developers who type 8+ hours a day",
       "label": "Subheading"
+    },
+    {
+      "type": "checkbox",
+      "id": "strip",
+      "label": "Compact strip",
+      "info": "One short line per point: no numbers, corner brackets or code notes.",
+      "default": false
     },
     {
       "type": "range",

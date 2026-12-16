@@ -122,3 +122,13 @@
 .why-split__cta-bracket:last-child {
   margin-left: 0.4em;
 }
+
+/* Compact strip: title and one line per point, no card furniture */
+.why-split--strip .why-split__header { margin-bottom: 2.4rem; }
+.why-split--strip .why-split__card { padding: 1.4rem 0 0; border-top: 1px solid rgba(var(--color-foreground), 0.2); }
+.why-split--strip .why-split__card::before,
+.why-split--strip .why-split__card::after { content: none; }
+.why-split--strip .why-split__card-title { margin-bottom: 0.6rem; font-size: 1.8rem; }
+.why-split--strip .why-split__card-text { margin-bottom: 0; font-size: 1.5rem; line-height: 1.5; }
+.why-split--strip .why-split__card-text p { margin: 0; }
+@media screen and (max-width: 989px) { .why-split--strip .why-split__grid { row-gap: 1.6rem; } }
