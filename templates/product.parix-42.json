@@ -263,49 +263,6 @@
         "padding_bottom": 44
       }
     },
-    "buy": {
-      "type": "main-product",
-      "blocks": {
-        "price": {
-          "type": "price",
-          "settings": {}
-        },
-        "buy_buttons": {
-          "type": "buy_buttons",
-          "settings": {
-            "show_dynamic_checkout": false,
-            "show_gift_card_recipient": false
-          }
-        },
-        "text": {
-          "type": "text",
-          "settings": {
-            "text": "In stock, dispatched the same week. Free shipping across India. 12-month warranty.",
-            "text_style": "body"
-          }
-        }
-      },
-      "block_order": [
-        "price",
-        "text",
-        "buy_buttons"
-      ],
-      "settings": {
-        "enable_sticky_info": true,
-        "color_scheme": "scheme-3",
-        "media_size": "small",
-        "constrain_to_viewport": true,
-        "media_fit": "contain",
-        "gallery_layout": "stacked",
-        "media_position": "left",
-        "image_zoom": "lightbox",
-        "mobile_thumbnails": "hide",
-        "hide_variants": false,
-        "enable_video_looping": false,
-        "padding_top": 44,
-        "padding_bottom": 44
-      }
-    },
     "buy_anchor": {
       "type": "p52-anchor",
       "settings": {
@@ -384,16 +341,67 @@
         "padding_bottom": 48,
         "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-home-topdown-720p.mp4?v=1792399208"
       }
+    },
+    "p42buy": {
+      "type": "main-product",
+      "blocks": {
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "In stock, dispatched the same week. Free shipping across India. 12-month warranty.",
+            "text_style": "body"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "none"
+          }
+        }
+      },
+      "block_order": [
+        "price",
+        "text",
+        "variant_picker",
+        "buy_buttons"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-3",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 24,
+        "padding_bottom": 44
+      }
     }
   },
   "order": [
     "hero",
     "bar",
+    "buy_anchor",
+    "p42buy",
     "f4b",
     "f1",
     "f2",
-    "buy_anchor",
-    "buy",
     "specs",
     "faq",
     "other_board"
