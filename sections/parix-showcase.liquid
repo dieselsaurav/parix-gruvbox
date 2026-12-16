@@ -61,7 +61,7 @@
         </script>
       {%- endif -%}
       {%- if scroll_on -%}
-        {%- comment -%} Scroll frames: the block pins while the page scrolls and the picture steps through numbered frames (assets named prefix-s-00.webp / prefix-l-00.webp, small and large). Frame 0 must match the picture. Without JS or with reduced motion the picture simply stays. {%- endcomment -%}
+        {%- comment -%} Scroll frames: as the block scrolls past, the picture steps through numbered frames (assets named prefix-s-00.webp / prefix-l-00.webp, small and large). Frame 0 must match the picture. Without JS or with reduced motion the picture simply stays. {%- endcomment -%}
         <canvas class="pxs__frames" hidden></canvas>
         <script type="application/json" data-pxs-frames>
           {%- liquid
@@ -113,7 +113,7 @@
     { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
     { "type": "text", "id": "intro_video_url", "label": "MP4 intro clip URL (optional)", "info": "Plays once over the picture when the page loads, then the picture stays. Its first and last frames should match the picture." },
     { "type": "text", "id": "media_caption", "label": "Caption over the picture" },
-    { "type": "text", "id": "scroll_frames", "label": "Scroll frames: asset name prefix (optional)", "info": "Pins the block while the page scrolls and steps the picture through frames. Needs theme assets named prefix-s-00.webp and prefix-l-00.webp onwards; frame 00 must match the picture." },
+    { "type": "text", "id": "scroll_frames", "label": "Scroll frames: asset name prefix (optional)", "info": "Steps the picture through frames as the block scrolls past. Needs theme assets named prefix-s-00.webp and prefix-l-00.webp onwards; frame 00 must match the picture." },
     { "type": "number", "id": "scroll_count", "label": "Scroll frames: how many", "default": 0 },
     { "type": "select", "id": "tone", "label": "Tone", "default": "dark", "options": [ { "value": "light", "label": "Light, for white studio renders" }, { "value": "render", "label": "Dark, for renders on the site colour" }, { "value": "dark", "label": "Dark, framed film" } ] },
     { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme (dark tones)" },

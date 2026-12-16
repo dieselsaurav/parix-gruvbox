@@ -426,6 +426,9 @@ body {
 .footer .footer-block--menu:only-child ul li:first-child .list-menu__item--link { padding-top: 1rem; }
 @media screen and (min-width: 750px) { .footer .footer-block--menu:only-child ul li:first-child .list-menu__item--link { padding-top: 0.5rem; } }
 
+.footer .footer-block--newsletter { margin-top: 0.4rem; }
+.footer .footer__content-bottom { border-top: 0; padding-top: 1.2rem; }
+
 /* Footer social icons — large, yellow */
 .footer .list-social__link svg {
   width: 3rem;

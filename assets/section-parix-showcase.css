@@ -35,7 +35,7 @@
 /* Intro clip: sits exactly over the picture, shown only once it is playing; the picture stays underneath and remains when the clip ends */
 .pxs__media .pxs__intro { position: absolute; inset: 0; height: 100%; object-fit: cover; visibility: hidden; }
 .pxs__media .pxs__intro--on { visibility: visible; }
-/* Scroll frames: script adds pxs--scroll. The block pins under the header while the spacer scrolls past, and a canvas over the picture shows the frame for the scroll position */
+/* Scroll frames: a canvas over the picture shows the frame for the scroll position. The block is not pinned: holding it left the rest of the window empty */
 .pxs__frames { position: absolute; inset: 0; width: 100%; height: 100%; }
 .pxs__frames[hidden] { display: none; }
 /* Fade the bottom edge as well as the top and sides, so the picture has no hard edge on any side */
@@ -43,9 +43,6 @@
 /* Scroll-frame block: as large as the window allows (the height term is the room left under the text, so the whole keyboard fits a short laptop screen), with the empty floor at the bottom of the render trimmed */
 .pxs--frames { --pxs-w: min(100vw, 150rem, max(76rem, 350vh - 150rem)); }
 .pxs--frames.pxs--studio .pxs__media { max-width: var(--pxs-w); margin-top: calc(var(--pxs-w) * -0.08); margin-bottom: calc(var(--pxs-w) * -0.045); }
-.pxs--scroll { overflow: visible; }
-.pxs--scroll .pxs__pin { position: sticky; top: var(--header-height, 0px); overflow: hidden; }
-.pxs--scroll::after { content: ""; display: block; height: 80vh; }
 /* Phones: the render has empty floor either side of the keyboard, so show it 28% larger and let the sides run off the screen */
 @media screen and (max-width: 749px) {
   /* A smaller button and price on phones, so the keyboard is the largest thing in the block */
@@ -58,9 +55,6 @@
   .pxs--studio .pxs__media { overflow: hidden; margin-top: -10.5vw; }
   .pxs--studio .pxs__media img { width: 128%; max-width: none; margin-left: -14%; }
   .pxs--studio .pxs__media .pxs__intro, .pxs--studio .pxs__media .pxs__frames { width: 128%; left: -14%; right: auto; }
-  /* No pinning on phones: the block is half a screen tall, so holding it would leave the rest of the screen empty. The frames play as it scrolls past */
-  .pxs--scroll .pxs__pin { position: static; }
-  .pxs--scroll::after { display: none; }
   .pxs--frames.pxs--studio .pxs__media { max-width: none; margin-top: -10.5vw; margin-bottom: -4vw; }
   /* With scroll frames, show the keyboard as large as the screen allows: the low front view is wider than the top-down one, so the script eases the zoom out as the camera drops (--pxs-zoom, 1.07 at the top-down picture to 1 at the last frame) */
   .pxs--frames.pxs--studio .pxs__media img { width: 126%; margin-left: -13%; transform: scale(var(--pxs-zoom, 1.07)); transform-origin: 50% 45%; }
