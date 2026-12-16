@@ -153,9 +153,9 @@ div.p52-anchor[aria-hidden] { display: block; height: 0; margin: 0; padding: 0; 
 [id$="buy"] .product-form__input.product-form__input--pill input[value="Shine-through Black"] + label::after { content: "Only the legends light up; the cap stays dark. The first batch ships black."; }
 [id$="buy"] .product-form__input.product-form__input--pill input[value="White"] + label::after { content: "Matte white PLA, printed here to order."; }
 [id$="buy"] .product-form__input.product-form__input--pill input[value="Black"] + label::after { content: "Matte black PLA, printed here. The first batch ships black."; }
-/* Parix 42: its buy section is keyed p42buy, because "Black" is both a keycap and a case value there and the 52's card text does not fit it */
+/* Parix 42: its buy section is keyed p42buy, because the 52's card text does not fit its options. The keycap card goes by option name, not value, so renaming the value cannot break it */
 [id$="__p42buy"] .product-form__input.product-form__input--pill input[value="Kailh Choc v2 Red Linear"] + label::after { content: "Linear, 43 gf, 1.3 mm to actuate, 3.2 mm travel, clear top.\A Hot-swap, so you can change later."; }
-[id$="__p42buy"] .product-form__input.product-form__input--pill input[name^="Keycaps"][value="Black"] + label::after { content: "Blank, low-profile, MX stem."; }
+[id$="__p42buy"] .product-form__input.product-form__input--pill input[name^="Keycaps"] + label::after { content: "Blank, low-profile, MX stem."; }
 [id$="__p42buy"] .product-form__input.product-form__input--pill input[name^="Case"][value="Black"] + label::after { content: "Matte black PLA, printed here."; }
-[id$="__p42buy"] .product-form__input.product-form__input--pill input[name^="Keycaps"][value="Black"] + label::before { background-image: url("p42-swatch-keycaps.webp"); }
+[id$="__p42buy"] .product-form__input.product-form__input--pill input[name^="Keycaps"] + label::before { content: ''; position: static; grid-row: 1 / 3; grid-column: 1; align-self: center; width: 5.6rem; height: 5.6rem; border-radius: 0.5rem; background: #1D2021 url("p42-swatch-keycaps-yellow.webp") center / cover no-repeat; box-shadow: none; margin: 0; }
 [id$="__p42buy"] .product-form__input.product-form__input--pill input[name^="Case"][value="Black"] + label::before { background-image: url("p42-swatch-case.webp"); }
