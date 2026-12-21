@@ -9,46 +9,10 @@
  */
 {
   "sections": {
-    "show42": {
-      "type": "parix-showcase",
-      "settings": {
-        "product": "parix-42-wireless-low-profile-split-keyboard",
-        "link": "/products/parix-42-wireless-low-profile-split-keyboard",
-        "price": "₹14,999",
-        "eyebrow": "New · in stock",
-        "heading": "Parix 42. <strong>The compact split keyboard with a trackpad.</strong>",
-        "note": "42 keys, numbers on a layer, no lights. The smaller one.",
-        "cta_label": "Shop now",
-        "image": "shopify://shop_images/parix-42-hero-black-topdown-yellow-dark-black-case-bright.jpg",
-        "scroll_frames": "p42-scroll",
-        "scroll_count": 48,
-        "tone": "render",
-        "color_scheme": "scheme-3",
-        "padding_bottom": 0
-      }
-    },
-    "show52": {
-      "type": "parix-showcase",
-      "settings": {
-        "product": "parix-52-wireless-low-profile-split-keyboard",
-        "link": "/products/parix-52-wireless-low-profile-split-keyboard",
-        "price": "₹21,999",
-        "eyebrow": "Pre-order · ships in 3–4 weeks",
-        "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
-        "note": "52 keys with a number row and per-key RGB. Our own design.",
-        "cta_label": "Shop now",
-        "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
-        "media_caption": "The first unit, filmed in the workshop.",
-        "tone": "dark",
-        "color_scheme": "scheme-3",
-        "padding_bottom": 48,
-        "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-home-topdown-720p.mp4?v=1792399208"
-      }
-    },
     "classic_keyboards": {
       "type": "featured-collection",
       "settings": {
-        "title": "Other split keyboards",
+        "title": "Other keyboards",
         "heading_size": "h2",
         "collection": "split-keyboards",
         "products": [
@@ -63,87 +27,110 @@
         "show_view_all": true,
         "view_all_style": "solid",
         "swipe_on_mobile": false,
-        "image_ratio": "square",
+        "image_ratio": "adapt",
         "show_secondary_image": true,
         "show_vendor": false,
         "show_rating": false,
         "columns_mobile": "2",
-        "padding_top": 44,
-        "padding_bottom": 32,
+        "padding_top": 72,
+        "padding_bottom": 48,
         "eyebrow": "~/parix/keyboards/other",
         "show_description": false
       }
     },
-    "why_split": {
-      "type": "why-split-keyboards",
+    "featured_pair": {
+      "type": "parix-featured-pair",
       "blocks": {
-        "benefit-0": {
-          "type": "benefit",
+        "p42": {
+          "type": "model",
           "settings": {
-            "icon_text": "",
-            "title": "Ergonomic by Design",
-            "text": "<p>Your hands rest at natural shoulder width.</p>"
+            "product": "parix-42-wireless-low-profile-split-keyboard",
+            "link": "/products/parix-42-wireless-low-profile-split-keyboard",
+            "price": "₹14,999",
+            "name": "Parix 42",
+            "tagline": "The compact split keyboard with a trackpad.",
+            "chips": "Trackpad, Wireless, Low-profile",
+            "status": "In stock",
+            "badge": "New",
+            "label": "01 / 42 keys",
+            "cta_label": "Shop now",
+            "image": "shopify://shop_images/parix-42-hero-black-topdown-white.jpg"
           }
         },
-        "benefit-1": {
-          "type": "benefit",
+        "p52": {
+          "type": "model",
           "settings": {
-            "icon_text": "",
-            "title": "Fewer Keys, More Speed",
-            "text": "<p>Your fingers travel less and stay close to home row.</p>"
-          }
-        },
-        "benefit-2": {
-          "type": "benefit",
-          "settings": {
-            "icon_text": "",
-            "title": "Fully Programmable",
-            "text": "<p>Open-source firmware lets you remap every key.</p>"
-          }
-        },
-        "benefit-3": {
-          "type": "benefit",
-          "settings": {
-            "icon_text": "",
-            "title": "300+ built",
-            "text": "<p>Every keyboard is built by hand in our workshop.</p>"
+            "product": "parix-52-wireless-low-profile-split-keyboard",
+            "link": "/products/parix-52-wireless-low-profile-split-keyboard",
+            "price": "₹21,999",
+            "name": "Parix 52",
+            "tagline": "The split ergonomic keyboard.",
+            "chips": "Trackpad, Number row, Per-key RGB",
+            "status": "Pre-order · ships in 3–4 weeks",
+            "label": "02 / 52 keys",
+            "cta_label": "Shop now",
+            "image_asset": "p52-topdown-white.jpg"
           }
         }
       },
       "block_order": [
-        "benefit-0",
-        "benefit-1",
-        "benefit-2",
-        "benefit-3"
+        "p42",
+        "p52"
       ],
       "settings": {
-        "heading": "Why Split Keyboards?",
-        "heading_size": "h2",
-        "subheading": "",
-        "columns_desktop": 4,
-        "button_label": "",
-        "color_scheme": "scheme-2",
-        "padding_top": 44,
-        "padding_bottom": 44,
-        "strip": true
+        "heading": "Split keyboards, built by <strong>hand.</strong>",
+        "aside": "Parix workshop · Bengaluru, India · 300+ built"
       }
     },
-    "keycap_row": {
-      "type": "parix-slim-product",
+    "workshop_band": {
+      "type": "parix-workshop-band",
+      "blocks": {
+        "f1": {
+          "type": "fact",
+          "settings": {
+            "value": "300+",
+            "text": "keyboards built"
+          }
+        },
+        "f2": {
+          "type": "fact",
+          "settings": {
+            "value": "12 mo",
+            "text": "warranty"
+          }
+        },
+        "f3": {
+          "type": "fact",
+          "settings": {
+            "value": "Free",
+            "text": "shipping in India"
+          }
+        },
+        "f4": {
+          "type": "fact",
+          "settings": {
+            "value": "Open",
+            "text": "source firmware"
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
       "settings": {
-        "product": "klp-lame-sculpted-low-profile-keycap-set",
-        "eyebrow": "// keycaps.md",
-        "color_scheme": "scheme-3",
-        "padding_top": 0,
-        "padding_bottom": 48
+        "label": "The workshop",
+        "heading": "Hand-built in Bengaluru.",
+        "image_asset": "p42-scroll-l-34.webp",
+        "image_alt": "Parix 42 split keyboard seen from the front"
       }
     }
   },
   "order": [
-    "show42",
-    "show52",
-    "classic_keyboards",
-    "keycap_row",
-    "why_split"
+    "featured_pair",
+    "workshop_band",
+    "classic_keyboards"
   ]
 }

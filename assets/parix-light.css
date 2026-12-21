@@ -1,0 +1,48 @@
+/* === Light redesign (mock-up D), 21 Dec 2026 ===
+   Off-white page, black text, red buttons, Inter + Bricolage Grotesque. Replaces the Gruvbox
+   colours by overriding the scheme variables. Loaded last; remove its stylesheet tag in
+   layout/theme.liquid to go back to the dark clean pass. */
+:root {
+  --font-body-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-prose-family: var(--font-body-family);
+  --font-display-family: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
+  --font-heading-family: var(--font-display-family);
+  --font-mono-family: var(--font-body-family);
+  --parix-font-mono: var(--font-body-family);
+  --clean-bg: 244, 243, 239;
+  --gruvbox-bg: #ffffff; --gruvbox-bg2: #d9d7d0; --gruvbox-bg3: #bdbab2;
+  --gruvbox-yellow: #d92b2b; --gruvbox-orange: #d92b2b; --gruvbox-aqua: #5e5d58;
+  --gruvbox-neutral: #5e5d58; --gruvbox-green: #12805c; --gruvbox-red: #d92b2b; --gruvbox-red-dim: #b32020;
+}
+body, .gradient,
+.color-scheme-1, .color-scheme-2, .color-scheme-3, .color-scheme-4, .color-scheme-5 {
+  --color-background: 244, 243, 239;
+  --gradient-background: rgb(244, 243, 239);
+  --color-foreground: 19, 19, 19;
+  --color-background-contrast: 217, 215, 208;
+  --color-shadow: 19, 19, 19;
+  --color-button: 217, 43, 43;
+  --color-button-text: 255, 255, 255;
+  --color-secondary-button: 244, 243, 239;
+  --color-secondary-button-text: 19, 19, 19;
+  --color-link: 19, 19, 19;
+  --color-badge-foreground: 19, 19, 19;
+  --color-badge-background: 255, 255, 255;
+  --color-badge-border: 19, 19, 19;
+  --payment-terms-background-color: rgb(244, 243, 239);
+}
+body { background: rgb(244, 243, 239); color: rgb(19, 19, 19); }
+h1, .h1, h2, .h2, h3, .h3 { font-family: var(--font-heading-family); letter-spacing: -0.03em; color: rgb(19, 19, 19); }
+.header__heading-logo { width: 19rem; height: auto; }
+@media screen and (max-width: 749px) { .header__heading-logo { width: 16rem; } }
+.header__inline-menu .header__menu-item { color: rgb(19, 19, 19); font-weight: 500; }
+.header__active-menu-item { color: #d92b2b; }
+.announcement-bar, .utility-bar { background: #111; --color-foreground: 255, 255, 255; color: #fff; }
+.announcement-bar__message, .announcement-bar__link { color: #fff; }
+.card .card__inner, .card__inner.ratio { background: #ececec; }
+.button, .shopify-payment-button__button { box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.16); }
+.button--secondary { box-shadow: inset 0 0 0 1px rgb(19, 19, 19); }
+.footer { background: rgb(244, 243, 239); }
+.header__heading-logo-wrapper { width: auto !important; }
+.header__heading-logo { width: 20rem !important; max-width: none !important; height: auto !important; }
+@media screen and (max-width: 749px) { .header__heading-logo { width: 17rem !important; } }
