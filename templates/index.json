@@ -61,7 +61,7 @@
         "columns_desktop": 4,
         "color_scheme": "scheme-3",
         "show_view_all": true,
-        "view_all_style": "link",
+        "view_all_style": "solid",
         "swipe_on_mobile": false,
         "image_ratio": "square",
         "show_secondary_image": true,
@@ -142,8 +142,8 @@
   "order": [
     "show42",
     "show52",
-    "why_split",
     "classic_keyboards",
-    "keycap_row"
+    "keycap_row",
+    "why_split"
   ]
 }

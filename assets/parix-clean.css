@@ -1,0 +1,79 @@
+/* === Clean pass, 21 Dec 2026 ===
+   Owner: "looks amateurish, too much text, everything looks oddly placed" (reference: a plain,
+   picture-led store). One typeface, one background, bigger pictures, borderless cards,
+   no terminal decoration. Loaded after parix-overrides.css; remove the one stylesheet tag in
+   layout/theme.liquid to go back. */
+
+:root {
+  --font-display-family: 'Iosevka Aile', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono-family: 'Iosevka Aile', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-heading-family: var(--font-display-family);
+  --parix-font-mono: var(--font-mono-family);
+  --page-width: 136rem;
+  --clean-bg: 29, 32, 33;
+}
+
+/* one background everywhere */
+body, .gradient,
+.color-scheme-1, .color-scheme-2, .color-scheme-3, .color-scheme-4, .color-scheme-5 {
+  --color-background: var(--clean-bg);
+  --gradient-background: rgb(var(--clean-bg));
+}
+body { background: rgb(var(--clean-bg)); }
+.footer { border-top: 1px solid rgba(var(--color-foreground), 0.1); }
+.header-wrapper { border-bottom: 1px solid rgba(var(--color-foreground), 0.08); }
+
+/* type: larger, plainer */
+body { font-size: 1.6rem; line-height: 1.6; letter-spacing: 0; }
+h1, .h1, h2, .h2, h3, .h3, h4, .h4 { letter-spacing: -0.01em; font-weight: 700; }
+h2, .h2 { font-size: 2.6rem; }
+@media screen and (min-width: 750px) { h2, .h2 { font-size: 3.2rem; } h1, .h1 { font-size: 4.8rem; } }
+.header__inline-menu .header__menu-item { font-size: 1.5rem; letter-spacing: 0; }
+.header__inline-menu .header__menu-item > span::before, .header__inline-menu .header__menu-item > span::after { content: none !important; }
+.header__active-menu-item { text-decoration: none; color: var(--gruvbox-yellow); }
+.announcement-bar__message { font-size: 1.3rem; letter-spacing: 0.02em; text-transform: none; }
+
+/* no terminal labels */
+.featured-collection__eyebrow, .why-split__eyebrow, .psp__eyebrow, .multicolumn__eyebrow, .eyebrow { display: none !important; }
+.product__title-eyebrow { color: rgba(var(--color-foreground), 0.55); font-size: 1.3rem; }
+.product-form__submit > span::before, .product-form__submit > span::after { content: none !important; }
+.card__badge .badge::before, .card__badge .badge::after { content: none; }
+
+/* buttons: one shape */
+.button, .shopify-payment-button__button, .pxs__cta, .p52-hero__cta, .p52-bar__cta { border-radius: 0.8rem !important; letter-spacing: 0.01em !important; text-transform: none !important; font-size: 1.6rem; font-weight: 700; }
+.button::before, .button::after { border-radius: 0.8rem !important; }
+
+/* product cards: picture, name, price. No box. */
+.card, .product-card-wrapper .card { border: 0; background: transparent; box-shadow: none; }
+.product-card-wrapper:hover .card { border: 0; box-shadow: none; transform: none; }
+.card .card__inner, .card__inner.ratio { border-radius: 1.2rem; overflow: hidden; --ratio-percent: 75% !important; background: #141617; }
+.card .card__inner img { transition: transform 0.4s ease; }
+.product-card-wrapper:hover .card__inner img { transform: scale(1.03); }
+.card-wrapper > .card > .card__content { padding: 1.4rem 0.2rem 0; }
+.card__heading, .card__heading a { font-size: 1.8rem; font-weight: 700; }
+.product-card-wrapper .price { font-size: 1.6rem; margin-top: 0.2rem; }
+.product-card-wrapper .price, .product-card-wrapper .price .price-item--regular, .product-card-wrapper .price .price-item--sale, .product-card-wrapper .price .price-item--last { color: rgba(var(--color-foreground), 0.85); font-weight: 400; }
+.card__spec { font-size: 1.4rem; margin-top: 0.4rem; color: rgba(var(--color-foreground), 0.55); }
+.card__badge .badge { border-radius: 2rem; padding: 0.5rem 1.2rem; font-size: 1.2rem; text-transform: none; letter-spacing: 0; }
+:root { --grid-desktop-horizontal-spacing: 2rem; --grid-desktop-vertical-spacing: 3.6rem; --grid-mobile-horizontal-spacing: 1.2rem; --grid-mobile-vertical-spacing: 2.4rem; }
+@media screen and (max-width: 749px) { .card__heading, .card__heading a { font-size: 1.6rem; } .product-card-wrapper .price { font-size: 1.5rem; } .card__spec { display: none; } }
+
+/* section headings sit on the left with room above */
+.title-wrapper-with-link, .collection__title { margin-bottom: 2.4rem; }
+
+/* keycap row: same plain treatment as the cards */
+.psp__card, .psp a { border: 0 !important; background: transparent !important; }
+.psp img { border-radius: 1rem; }
+/* footer text is readable */
+.footer .list-menu__item--link { font-size: 1.5rem; }
+.footer .copyright__content, .footer .policies { font-size: 1.3rem; }
+.card .card__inner, .card .card__inner .card__media, .card .card__inner .media { border-radius: 1.2rem !important; }
+/* option labels without the terminal prompt */
+.product-form__input .form__label::before { content: none !important; }
+.product-form__input .form__label { font-size: 1.4rem; letter-spacing: 0; text-transform: none; }
+.product-form__input--pill input[type='radio'] + label { border-radius: 0.8rem; font-size: 1.5rem; letter-spacing: 0; }
+
+/* flagship pages: no terminal labels, no bracketed buttons */
+.p52-feature .p52-eyebrow, .p52-specs .p52-eyebrow, .p52-box .p52-eyebrow, .p52-family .p52-eyebrow, .collapsible-content .caption-with-letter-spacing { display: none; }
+.button::before, a.button > span::before, a.button > span::after, .p52-hero__ctas .button::before, .p52-hero__ctas .button::after { content: none !important; }
+.p52-bracket { display: none; }
