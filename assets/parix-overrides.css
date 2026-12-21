@@ -1047,3 +1047,39 @@ details-modal[id*="Search"],
   color: var(--gruvbox-neutral);
   font-weight: 400;
 }
+
+
+/* ===== Design pass, 21 Dec 2026 ===== */
+
+/* Cards: the name alone is the title, one line, a little larger */
+.card__heading, .card__heading a { font-size: 1.7rem; }
+.product-card-wrapper .card__heading { min-height: 0; }
+.card__heading-text { -webkit-line-clamp: 1; }
+.product-card-wrapper .card__spec { line-height: 1.5; }
+
+/* Product page on phones: every gallery slide is the same 4:3 frame. Before, one tall
+   slide (a portrait video) stretched all the others and left a band of empty space. */
+@media screen and (max-width: 749px) {
+  [id$="__main"] .product__media-item .product__media { padding-top: 75% !important; }
+  [id$="__main"] .product__media-item .product__media img,
+  [id$="__main"] .product__media-item .product__media video,
+  [id$="__main"] .product__media-item .product__media iframe { object-fit: contain; }
+  /* the terminal path stays on one line */
+  .product__title-eyebrow { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+}
+
+/* Footer: links, socials and payment icons sit as one group */
+.footer .footer__content-top { padding-bottom: 1rem; }
+.footer .footer-block--newsletter, .footer .footer__list-social { margin-top: 0.4rem; margin-bottom: 0; }
+.footer .footer__content-bottom { padding-top: 0.4rem; }
+.footer .footer__content-bottom-wrapper { row-gap: 0.6rem; }
+
+/* Cart: check out is the purchase step, so it gets the purchase colour */
+.cart__checkout-button.button { background: var(--gruvbox-orange); border-color: var(--gruvbox-orange); color: var(--gruvbox-bg, #1D2021); }
+.cart__checkout-button.button::after { box-shadow: none; }
+
+/* Text pages: a readable line length, and the contact title lines up with its form */
+.main-page-title ~ .rte, .page-content__body { max-width: 78rem; }
+main:has(.contact.page-width--narrow) .main-page-title { max-width: 72.6rem; margin-left: auto; margin-right: auto; }
+.footer .footer-block--menu:only-child ul { margin-bottom: 0; }
+.footer .footer__blocks-wrapper { margin-bottom: 0.8rem; }
