@@ -104,3 +104,5 @@ body [id$="buy"] .product-form__input.product-form__input--pill input[type='radi
 .footer { padding-top: 5.6rem; margin-top: 4rem; border-top: 1px solid #d9d7d0; }
 /* no terminal prompt in the top bar */
 .announcement-bar__prefix { display: none; }
+/* Parix 42 photos: show the whole picture on phones */
+@media screen and (max-width: 749px) { .p52-feature--trim.p52-feature--full .p52-feature__media img[src*="p42-photo"] { width: 100%; left: 0; } }

@@ -16,7 +16,8 @@
         "cta2_link": "#p42-trackpad",
         "color_scheme": "scheme-3",
         "image": "shopify://shop_images/parix-42-hero-black-topdown-white.jpg",
-        "compact": true
+        "compact": true,
+        "image_asset": "p42-photo-hero.jpg"
       }
     },
     "bar": {
@@ -44,7 +45,8 @@
         "padding_top": 44,
         "padding_bottom": 44,
         "image": "shopify://shop_images/parix-42-left-half-black-white.jpg",
-        "trim": true
+        "trim": true,
+        "image_asset": "p42-photo-left.jpg"
       }
     },
     "f2": {
@@ -65,7 +67,8 @@
         "padding_top": 44,
         "padding_bottom": 44,
         "image": "shopify://shop_images/parix-42-pair-wide-black-white.jpg",
-        "trim": true
+        "trim": true,
+        "image_asset": "p42-photo-side.jpg"
       }
     },
     "specs": {
@@ -321,7 +324,8 @@
         "padding_top": 44,
         "padding_bottom": 44,
         "image": "shopify://shop_images/parix-42-right-half-trackpad-black-white.jpg",
-        "trim": true
+        "trim": true,
+        "image_asset": "p42-photo-trackpad.jpg"
       }
     },
     "other_board": {
