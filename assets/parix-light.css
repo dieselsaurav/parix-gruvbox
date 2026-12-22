@@ -106,3 +106,8 @@ body [id$="buy"] .product-form__input.product-form__input--pill input[type='radi
 .announcement-bar__prefix { display: none; }
 /* Parix 42 photos: show the whole picture on phones */
 @media screen and (max-width: 749px) { .p52-feature--trim.p52-feature--full .p52-feature__media img[src*="p42-photo"] { width: 100%; left: 0; } }
+/* gallery: one rounded white tile per photo, no square frame behind it */
+.product__media-wrapper .product__media-item { border: 0; border-radius: 1.6rem; overflow: hidden; background: #fff; }
+.product__media-item .product__media, .product__media-list .media { background: #fff; }
+.product__media-item .product-media-container, .product__media-item .product-media-container::after, .product__media-item .product__modal-opener, .product__media-item .media { border: 0 !important; box-shadow: none !important; }
+.product__media-item .media, .product__media-item img { border-radius: 0; }
