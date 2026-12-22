@@ -54,7 +54,7 @@
             "badge": "New",
             "label": "01 / 42 keys",
             "cta_label": "Shop now",
-            "image": "shopify://shop_images/parix-42-hero-black-topdown-white.jpg"
+            "image_asset": "p42-home.jpg"
           }
         },
         "p52": {
@@ -69,7 +69,7 @@
             "status": "Pre-order · ships in 3–4 weeks",
             "label": "02 / 52 keys",
             "cta_label": "Shop now",
-            "image_asset": "p52-topdown-white.jpg"
+            "image_asset": "p52-home.jpg"
           }
         }
       },
