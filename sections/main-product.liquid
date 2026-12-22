@@ -74,8 +74,8 @@
 
   {% assign variant_images = product.images | where: 'attached_to_variant?', true | map: 'src' %}
   <div class="page-width">
-    {%- comment -%} The Parix 52 template puts its own h1 in the hero, so skip the header there. {%- endcomment -%}
-    {%- unless product.template_suffix == 'parix-52' -%}
+    {%- comment -%} The Parix 52 and Parix 42 templates put their own h1 in the hero, so skip the header there. {%- endcomment -%}
+    {%- unless template.suffix == 'parix-52' or template.suffix == 'parix-42' -%}
     <header class="product__header">
       {%- liquid
         assign breadcrumb_collection = collection

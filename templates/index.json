@@ -9,179 +9,128 @@
  */
 {
   "sections": {
-    "featured_collection": {
+    "classic_keyboards": {
       "type": "featured-collection",
       "settings": {
-        "title": "Hand-built split keyboards",
+        "title": "Other keyboards",
         "heading_size": "h2",
         "collection": "split-keyboards",
+        "products": [
+          "corne-choc-wireless-custom-low-profile-split-keyboard",
+          "corne-mx-wireless-custom-split-keyboard",
+          "totem-low-profile-split-keyboard",
+          "forager-34-key-wireless-split-keyboard"
+        ],
         "products_to_show": 12,
-        "columns_desktop": 3,
+        "columns_desktop": 4,
         "color_scheme": "scheme-3",
         "show_view_all": true,
-        "view_all_style": "link",
+        "view_all_style": "solid",
         "swipe_on_mobile": false,
-        "image_ratio": "square",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "columns_mobile": "1",
-        "padding_top": 64,
-        "padding_bottom": 64,
-        "eyebrow": "~/parix/keyboards",
-        "description": "<p>Hand-assembled in Bengaluru, built to order with open-source firmware. Free shipping India-wide.</p>",
-        "show_description": true
-      }
-    },
-    "featured_keycaps": {
-      "type": "featured-collection",
-      "settings": {
-        "title": "",
-        "heading_size": "h2",
-        "collection": "keycaps",
-        "show_description": true,
-        "description_style": "subtitle",
-        "products_to_show": 12,
-        "columns_desktop": 3,
-        "color_scheme": "scheme-3",
-        "show_view_all": true,
-        "view_all_style": "link",
-        "swipe_on_mobile": false,
-        "image_ratio": "square",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "columns_mobile": "1",
-        "padding_top": 64,
-        "padding_bottom": 64,
-        "eyebrow": "// keycaps.md"
-      }
-    },
-    "why_split": {
-      "type": "why-split-keyboards",
-      "blocks": {
-        "benefit-0": {
-          "type": "benefit",
-          "settings": {
-            "icon_text": "ergonomics()",
-            "title": "Ergonomic by Design",
-            "text": "<p>Your hands rest at natural shoulder width. No more hunching over a single keyboard slab. Columnar stagger aligns keys to your finger lengths.</p>"
-          }
-        },
-        "benefit-1": {
-          "type": "benefit",
-          "settings": {
-            "icon_text": "typing.optimize()",
-            "title": "Fewer Keys, More Speed",
-            "text": "<p>Thumb clusters and layers replace reaching for distant keys. Your fingers travel less, and every key is within one key of home row.</p>"
-          }
-        },
-        "benefit-2": {
-          "type": "benefit",
-          "settings": {
-            "icon_text": "firmware.flash()",
-            "title": "Fully Programmable",
-            "text": "<p>Open-source firmware (RMK, ZMK or QMK) lets you remap every key. Macros, layers, tap-dance, combos — your keyboard, your rules. Open source, forever.</p>"
-          }
-        }
-      },
-      "block_order": [
-        "benefit-0",
-        "benefit-1",
-        "benefit-2"
-      ],
-      "settings": {
-        "heading": "Why Split Keyboards?",
-        "heading_size": "h2",
-        "subheading": "Designed for developers who type 8+ hours a day",
-        "columns_desktop": 3,
-        "button_label": "Shop All Keyboards",
-        "button_link": "shopify://collections/split-keyboards",
-        "color_scheme": "scheme-2",
-        "padding_top": 64,
-        "padding_bottom": 64
-      }
-    },
-    "multicolumn": {
-      "type": "multicolumn",
-      "blocks": {
-        "column-0": {
-          "type": "column",
-          "settings": {
-            "title": "Hand-Assembled",
-            "text": "<p>Every keyboard is built by hand in our workshop. No mass production — just careful assembly, testing, and quality checks before shipping.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column-1": {
-          "type": "column",
-          "settings": {
-            "title": "Open firmware, out of the box",
-            "text": "<p>All our keyboards ship with open-source firmware — RMK, ZMK or QMK. Remap keys, build layers, flash macros — your layout, your rules. No vendor lock-in, ever.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        },
-        "column-2": {
-          "type": "column",
-          "settings": {
-            "title": "Made to Order, Not Off a Shelf",
-            "text": "<p>We build your keyboard after you order it — hand-assembled, tested, and dispatched in 3–4 weeks. Free shipping anywhere in India.</p>",
-            "link_label": "",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "column-0",
-        "column-1",
-        "column-2"
-      ],
-      "settings": {
-        "eyebrow": "// about-parix.md",
-        "title": "Built by hand, shipped with care.",
-        "heading_size": "h2",
-        "image_width": "third",
         "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "button_label": "",
-        "button_link": "",
-        "swipe_on_mobile": false,
-        "color_scheme": "scheme-3",
-        "columns_mobile": "1",
-        "padding_top": 64,
-        "padding_bottom": 64
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 72,
+        "padding_bottom": 48,
+        "eyebrow": "~/parix/keyboards/other",
+        "show_description": false
       }
     },
-    "parix52": {
-      "type": "p52-feature",
+    "featured_pair": {
+      "type": "parix-featured-pair",
+      "blocks": {
+        "p42": {
+          "type": "model",
+          "settings": {
+            "product": "parix-42-wireless-low-profile-split-keyboard",
+            "link": "/products/parix-42-wireless-low-profile-split-keyboard",
+            "price": "₹14,999",
+            "name": "Parix 42",
+            "tagline": "The compact split keyboard with a trackpad.",
+            "chips": "Trackpad, Wireless, Low-profile",
+            "status": "In stock",
+            "badge": "New",
+            "label": "01 / 42 keys",
+            "cta_label": "Shop now",
+            "image": "shopify://shop_images/parix-42-hero-black-topdown-white.jpg"
+          }
+        },
+        "p52": {
+          "type": "model",
+          "settings": {
+            "product": "parix-52-wireless-low-profile-split-keyboard",
+            "link": "/products/parix-52-wireless-low-profile-split-keyboard",
+            "price": "₹21,999",
+            "name": "Parix 52",
+            "tagline": "The split ergonomic keyboard.",
+            "chips": "Trackpad, Number row, Per-key RGB",
+            "status": "Pre-order · ships in 3–4 weeks",
+            "label": "02 / 52 keys",
+            "cta_label": "Shop now",
+            "image_asset": "p52-topdown-white.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "p42",
+        "p52"
+      ],
       "settings": {
-        "anchor": "parix-52",
-        "eyebrow": "Order now · built to order",
-        "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
-        "text": "<p>Our own design: fifty-two keys, wireless, a trackpad built in, tented and lit. Designed and built in Bengaluru. ₹21,999, everything included. Built to order, ships in 3–4 weeks.</p>",
-        "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-home-topdown-720p.mp4?v=1792399208",
-        "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
-        "media_caption": "The first unit, filmed in the workshop.",
-        "shot_note": "",
-        "media_position": "left",
-        "full_bleed": true,
-        "cta_label": "See the Parix 52",
-        "cta_link": "/products/parix-52-wireless-low-profile-split-keyboard",
-        "color_scheme": "scheme-3",
-        "padding_top": 0,
-        "padding_bottom": 64
+        "heading": "Split keyboards, built by <strong>hand.</strong>",
+        "aside": "Parix workshop · Bengaluru, India · 300+ built"
+      }
+    },
+    "workshop_band": {
+      "type": "parix-workshop-band",
+      "blocks": {
+        "f1": {
+          "type": "fact",
+          "settings": {
+            "value": "300+",
+            "text": "keyboards built"
+          }
+        },
+        "f2": {
+          "type": "fact",
+          "settings": {
+            "value": "12 mo",
+            "text": "warranty"
+          }
+        },
+        "f3": {
+          "type": "fact",
+          "settings": {
+            "value": "Free",
+            "text": "shipping in India"
+          }
+        },
+        "f4": {
+          "type": "fact",
+          "settings": {
+            "value": "Open",
+            "text": "source firmware"
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4"
+      ],
+      "settings": {
+        "label": "The workshop",
+        "heading": "Hand-built in Bengaluru.",
+        "image_asset": "p42-scroll-l-34.webp",
+        "image_alt": "Parix 42 split keyboard seen from the front"
       }
     }
   },
   "order": [
-    "parix52",
-    "featured_collection",
-    "featured_keycaps",
-    "why_split",
-    "multicolumn"
+    "featured_pair",
+    "workshop_band",
+    "classic_keyboards"
   ]
 }

@@ -3,12 +3,14 @@
   .section-{{ section.id }}-padding { padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px; padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px; }
   @media screen and (min-width: 750px) { .section-{{ section.id }}-padding { padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px; } }
 {%- endstyle -%}
-<section id="{{ section.settings.anchor | default: section.id }}" class="p52-feature color-{{ section.settings.color_scheme }} gradient p52-feature--media-{{ section.settings.media_position }}{% if section.settings.full_bleed %} p52-feature--full{% endif %}">
+<section id="{{ section.settings.anchor | default: section.id }}" class="p52-feature color-{{ section.settings.color_scheme }} gradient p52-feature--media-{{ section.settings.media_position }}{% if section.settings.full_bleed %} p52-feature--full{% endif %}{% if section.settings.trim %} p52-feature--trim{% endif %}">
   <div class="{% unless section.settings.full_bleed %}page-width {% endunless %}section-{{ section.id }}-padding">
     <div class="p52-feature__grid">
       <div class="p52-feature__media">
         {%- if section.settings.video_url != blank -%}
           <video autoplay muted loop playsinline preload="metadata" poster="{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1500 }}{% endif %}"><source src="{{ section.settings.video_url }}" type="video/mp4"></video>
+        {%- elsif section.settings.image_asset != blank -%}
+          <img src="{{ section.settings.image_asset | asset_url }}" alt="{{ section.settings.heading | strip_html | escape }}" width="1800" height="1200" loading="lazy">
         {%- elsif section.settings.image != blank -%}
           {%- assign media_alt = section.settings.image.alt | default: section.settings.heading | strip_html -%}
           {{ section.settings.image | image_url: width: 1800 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600, 900, 1200, 1800', alt: media_alt }}
@@ -22,6 +24,13 @@
         {%- if section.settings.eyebrow != blank -%}<span class="p52-eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
         <h2 class="p52-heading h1">{{ section.settings.heading }}</h2>
         <div class="p52-text">{{ section.settings.text }}</div>
+        {%- if section.blocks.size > 0 -%}
+          <dl class="p52-feature__rows">
+            {%- for block in section.blocks -%}
+              <div class="p52-feature__row" {{ block.shopify_attributes }}><dt>{{ block.settings.label | escape }}</dt><dd>{{ block.settings.value }}</dd></div>
+            {%- endfor -%}
+          </dl>
+        {%- endif -%}
         {%- if section.settings.cta_label != blank -%}
           <a href="{{ section.settings.cta_link }}" class="link">{{ section.settings.cta_label | escape }} &rarr;</a>
         {%- endif -%}
@@ -41,17 +50,22 @@
     { "type": "inline_richtext", "id": "heading", "default": "Low profile. <strong>Short travel.</strong>", "label": "Heading" },
     { "type": "richtext", "id": "text", "default": "<p>Two or three sentences. One idea per section.</p>", "label": "Text" },
     { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "image_asset", "label": "Theme asset file name (used instead of the image)" },
     { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
     { "type": "text", "id": "shot_note", "label": "Placeholder shot note (shown until an image is set)" },
     { "type": "text", "id": "media_caption", "label": "Caption over the image (e.g. Engineering render)" },
     { "type": "select", "id": "media_position", "options": [ { "value": "left", "label": "Left" }, { "value": "right", "label": "Right" } ], "default": "left", "label": "Media position (desktop)" },
     { "type": "checkbox", "id": "full_bleed", "default": false, "label": "Full-bleed media with centred copy" },
+    { "type": "checkbox", "id": "trim", "label": "Trim the picture", "info": "Crops the empty space above and below the keyboard. For pictures rendered on the section colour.", "default": false },
     { "type": "text", "id": "cta_label", "label": "Link label" },
     { "type": "url", "id": "cta_link", "label": "Link" },
     { "type": "color_scheme", "id": "color_scheme", "default": "scheme-1", "label": "Color scheme" },
     { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding top", "default": 72 },
     { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding bottom", "default": 72 }
   ],
+  "blocks": [ { "type": "row", "name": "Detail row", "limit": 5, "settings": [
+    { "type": "text", "id": "label", "default": "Trackpad", "label": "Label" },
+    { "type": "inline_richtext", "id": "value", "default": "43 × 40 mm", "label": "Value" } ] } ],
   "presets": [ { "name": "P52 Feature" } ]
 }
 {% endschema %}

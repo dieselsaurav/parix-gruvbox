@@ -29,9 +29,9 @@
     "featured-collection": {
       "type": "featured-collection",
       "settings": {
-        "title": "Featured collection",
+        "title": "Split keyboards",
         "heading_size": "h2",
-        "collection": "all",
+        "collection": "split-keyboards",
         "products_to_show": 4,
         "columns_desktop": 4,
         "color_scheme": "scheme-1",

@@ -1,0 +1,124 @@
+{{ 'section-parix-showcase.css' | asset_url | stylesheet_tag }}
+{%- comment -%}
+  A full-width showcase for one flagship keyboard (home page, and at the foot of the other flagship's product page). Centred name, tagline, price and
+  button, then the keyboard large underneath on the same background. Stack one per keyboard.
+{%- endcomment -%}
+{%- liquid
+  assign p = section.settings.product
+  assign show_url = section.settings.link
+  assign show_price = section.settings.price
+  if p != blank
+    assign show_url = p.url
+    assign show_price = p.price | money_without_currency | remove: '.00' | prepend: '₹'
+  endif
+  assign media_alt = section.settings.image.alt | default: section.settings.heading | strip_html
+  assign scroll_on = false
+  if section.settings.scroll_frames != blank and section.settings.scroll_count > 1 and section.settings.image != blank and section.settings.video_url == blank
+    assign scroll_on = true
+  endif
+  assign name_tag = 'h2'
+  assign img_loading = 'lazy'
+  if section.index == 1
+    assign name_tag = 'h1'
+    assign img_loading = 'eager'
+  endif
+-%}
+<div class="pxs pxs--{{ section.settings.tone }}{% if section.settings.tone != 'dark' %} pxs--studio{% endif %}{% if scroll_on %} pxs--frames{% endif %}{% if section.settings.tone != 'light' %} color-{{ section.settings.color_scheme }} gradient{% endif %}" style="padding-bottom: {{ section.settings.padding_bottom }}px;">
+  <div class="pxs__pin">
+  <div class="pxs__copy">
+    {%- if section.settings.lead_in != blank -%}<p class="pxs__leadin">{{ section.settings.lead_in | escape }}</p>{%- endif -%}
+    <{{ name_tag }} class="pxs__name">{{ section.settings.heading }}</{{ name_tag }}>
+    {%- if section.settings.note != blank -%}<p class="pxs__note">{{ section.settings.note | escape }}</p>{%- endif -%}
+    <div class="pxs__actions">
+      {%- if section.settings.cta_label != blank -%}<a href="{{ show_url }}" class="button button--primary">{{ section.settings.cta_label | escape }}</a>{%- endif -%}
+      <span class="pxs__buy">
+        {%- if show_price != blank -%}<span class="pxs__price">{{ show_price | escape }}</span>{%- endif -%}
+        {%- if section.settings.eyebrow != blank -%}<span class="pxs__eyebrow">{{ section.settings.eyebrow | escape }}</span>{%- endif -%}
+      </span>
+    </div>
+  </div>
+  <a class="pxs__media" href="{{ show_url }}" tabindex="-1" aria-hidden="true">
+    {%- if section.settings.video_url != blank -%}
+      <video autoplay muted loop playsinline preload="metadata" poster="{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1500 }}{% endif %}"><source src="{{ section.settings.video_url }}" type="video/mp4"></video>
+    {%- elsif section.settings.image != blank -%}
+      {{ section.settings.image | image_url: width: 3200 | image_tag: loading: img_loading, sizes: '(min-width: 1600px) 1600px, 100vw', widths: '750, 1100, 1500, 2000, 2400, 3200', alt: media_alt }}
+      {%- if section.settings.intro_video_url != blank -%}
+        {%- comment -%} A short clip that plays once over the picture; it must start and end on the picture's framing. The picture shows throughout, and the clip only appears over it once it is playing, so without JS, with reduced motion, or if the clip is slow to start, the picture simply stays. {%- endcomment -%}
+        <video class="pxs__intro" muted playsinline preload="auto" hidden><source src="{{ section.settings.intro_video_url }}" type="video/mp4"></video>
+        <script>
+          (function () {
+            var v = document.currentScript.previousElementSibling, done = false;
+            function end() { if (done) return; done = true; v.remove(); }
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.remove(); return; }
+            v.hidden = false;
+            var late = setTimeout(end, 2500);
+            v.addEventListener('playing', function () { clearTimeout(late); v.classList.add('pxs__intro--on'); });
+            v.addEventListener('ended', end);
+            v.addEventListener('error', end, true);
+            var p = v.play();
+            if (p && p.catch) p.catch(end);
+          })();
+        </script>
+      {%- endif -%}
+      {%- if scroll_on -%}
+        {%- comment -%} Scroll frames: as the block scrolls past, the picture steps through numbered frames (assets named prefix-s-00.webp / prefix-l-00.webp, small and large). Frame 0 must match the picture. Without JS or with reduced motion the picture simply stays. {%- endcomment -%}
+        <canvas class="pxs__frames" hidden></canvas>
+        <script type="application/json" data-pxs-frames>
+          {%- liquid
+            assign last = section.settings.scroll_count | minus: 1
+            echo '{"s":['
+            for i in (0..last)
+              assign n = i | prepend: '0' | slice: -2, 2
+              echo section.settings.scroll_frames | append: '-s-' | append: n | append: '.webp' | asset_url | json
+              unless forloop.last
+                echo ','
+              endunless
+            endfor
+            echo '],"l":['
+            for i in (0..last)
+              assign n = i | prepend: '0' | slice: -2, 2
+              echo section.settings.scroll_frames | append: '-l-' | append: n | append: '.webp' | asset_url | json
+              unless forloop.last
+                echo ','
+              endunless
+            endfor
+            echo ']}'
+          -%}
+        </script>
+      {%- endif -%}
+    {%- else -%}
+      {{ 'product-2' | placeholder_svg_tag: 'placeholder-svg' }}
+    {%- endif -%}
+    {%- if section.settings.media_caption != blank -%}<span class="pxs__caption">{{ section.settings.media_caption | escape }}</span>{%- endif -%}
+  </a>
+  </div>
+</div>
+{%- if scroll_on -%}<script src="{{ 'parix-showcase-scroll.js' | asset_url }}" defer="defer"></script>{%- endif -%}
+{% schema %}
+{
+  "name": "Keyboard showcase",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["index", "product"] },
+  "settings": [
+    { "type": "product", "id": "product", "label": "Product", "info": "Supplies the price and the link once the product is active." },
+    { "type": "url", "id": "link", "label": "Link (used while the product is a draft)" },
+    { "type": "text", "id": "price", "label": "Price (used while the product is a draft)" },
+    { "type": "text", "id": "lead_in", "label": "Lead-in title (optional)", "info": "A line above the block that says why this keyboard is shown here, for the foot of another keyboard's page." },
+    { "type": "text", "id": "eyebrow", "label": "Stock status, under the price" },
+    { "type": "inline_richtext", "id": "heading", "default": "Parix 52. <strong>The split ergonomic keyboard.</strong>", "label": "Name and tagline", "info": "Bold text becomes the smaller line under the name." },
+    { "type": "text", "id": "note", "label": "Who it is for (optional)", "info": "One short line under the tagline that sets this keyboard apart from the other one." },
+    { "type": "text", "id": "cta_label", "label": "Button label" },
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
+    { "type": "text", "id": "intro_video_url", "label": "MP4 intro clip URL (optional)", "info": "Plays once over the picture when the page loads, then the picture stays. Its first and last frames should match the picture." },
+    { "type": "text", "id": "media_caption", "label": "Caption over the picture" },
+    { "type": "text", "id": "scroll_frames", "label": "Scroll frames: asset name prefix (optional)", "info": "Steps the picture through frames as the block scrolls past. Needs theme assets named prefix-s-00.webp and prefix-l-00.webp onwards; frame 00 must match the picture." },
+    { "type": "number", "id": "scroll_count", "label": "Scroll frames: how many", "default": 0 },
+    { "type": "select", "id": "tone", "label": "Tone", "default": "dark", "options": [ { "value": "light", "label": "Light, for white studio renders" }, { "value": "render", "label": "Dark, for renders on the site colour" }, { "value": "dark", "label": "Dark, framed film" } ] },
+    { "type": "color_scheme", "id": "color_scheme", "default": "scheme-3", "label": "Color scheme (dark tones)" },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding bottom", "default": 0 }
+  ],
+  "presets": [ { "name": "Keyboard showcase" } ]
+}
+{% endschema %}

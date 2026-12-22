@@ -1,0 +1,413 @@
+{
+  "sections": {
+    "hero": {
+      "type": "p52-hero",
+      "blocks": {},
+      "block_order": [],
+      "settings": {
+        "eyebrow": "",
+        "heading": "Parix 42. <strong>The compact split keyboard with a trackpad.</strong>",
+        "heading_size": "h0",
+        "subtext": "<p>Wireless, low-profile, forty-two keys, tented, hand-built in Bengaluru.</p>",
+        "show_price": true,
+        "price_note": "In stock, dispatched the same week. Free shipping across India.",
+        "cta_label": "Buy now",
+        "cta2_label": "",
+        "cta2_link": "#p42-trackpad",
+        "color_scheme": "scheme-3",
+        "image": "shopify://shop_images/parix-42-hero-black-topdown-white.jpg",
+        "compact": true,
+        "image_asset": "p42-photo-hero.jpg"
+      }
+    },
+    "bar": {
+      "type": "p52-sticky-bar",
+      "settings": {
+        "cta_label": "Buy now",
+        "color_scheme": "scheme-2"
+      }
+    },
+    "f1": {
+      "type": "p52-feature",
+      "blocks": {},
+      "block_order": [],
+      "settings": {
+        "anchor": "p42-layout",
+        "eyebrow": "02 / layout",
+        "heading": "Forty-two keys. <strong>Every one under a finger.</strong>",
+        "text": "<p>No number row: numbers, symbols and navigation sit on layers, so your hands stay on the home row.</p>",
+        "shot_note": "",
+        "media_position": "right",
+        "full_bleed": false,
+        "color_scheme": "scheme-1",
+        "cta_label": "Keymap and firmware guide",
+        "cta_link": "/pages/firmware",
+        "padding_top": 44,
+        "padding_bottom": 44,
+        "image": "shopify://shop_images/parix-42-left-half-black-white.jpg",
+        "trim": true,
+        "image_asset": "p42-photo-left.jpg"
+      }
+    },
+    "f2": {
+      "type": "p52-feature",
+      "blocks": {},
+      "block_order": [],
+      "settings": {
+        "anchor": "p42-wireless",
+        "eyebrow": "03 / wireless and tenting",
+        "heading": "Each half goes <strong>where your hand is.</strong>",
+        "text": "<p>The halves link over Bluetooth; the board connects to your machine over Bluetooth or USB-C. Two magnetic legs per half tent the board at 10°: on for the desk, off for the bag.</p>",
+        "shot_note": "",
+        "media_position": "left",
+        "full_bleed": true,
+        "color_scheme": "scheme-1",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 44,
+        "padding_bottom": 44,
+        "image": "shopify://shop_images/parix-42-pair-wide-black-white.jpg",
+        "trim": true,
+        "image_asset": "p42-photo-side.jpg"
+      }
+    },
+    "specs": {
+      "type": "p52-specs",
+      "blocks": {
+        "s1": {
+          "type": "row",
+          "settings": {
+            "label": "Keys",
+            "value": "42, Corne layout, column-staggered, three thumb keys per half"
+          }
+        },
+        "s2": {
+          "type": "row",
+          "settings": {
+            "label": "Switches",
+            "value": "Kailh Choc v2 Red linear, hot-swap; any Choc v2 switch can go in later"
+          }
+        },
+        "s3": {
+          "type": "row",
+          "settings": {
+            "label": "Keycaps",
+            "value": "Low-profile black with two yellow keys, MX stem"
+          }
+        },
+        "s4": {
+          "type": "row",
+          "settings": {
+            "label": "Spacing",
+            "value": "19.05 mm"
+          }
+        },
+        "s5": {
+          "type": "row",
+          "settings": {
+            "label": "Trackpad",
+            "value": "Multi-touch, 43 × 40 mm, right half"
+          }
+        },
+        "s6": {
+          "type": "row",
+          "settings": {
+            "label": "Wireless",
+            "value": "Bluetooth, multi-device; USB-C"
+          }
+        },
+        "s7": {
+          "type": "row",
+          "settings": {
+            "label": "Battery",
+            "value": "Rechargeable, one per half, charged over USB-C"
+          }
+        },
+        "s8": {
+          "type": "row",
+          "settings": {
+            "label": "Display",
+            "value": "OLED, left half; shows the active layer"
+          }
+        },
+        "s9": {
+          "type": "row",
+          "settings": {
+            "label": "Lighting",
+            "value": "None"
+          }
+        },
+        "s10": {
+          "type": "row",
+          "settings": {
+            "label": "Tenting and case",
+            "value": "10° magnetic legs, two per half; black PLA"
+          }
+        },
+        "s11": {
+          "type": "row",
+          "settings": {
+            "label": "Firmware",
+            "value": "RMK; remap live in Vial"
+          }
+        },
+        "s12": {
+          "type": "row",
+          "settings": {
+            "label": "In the box",
+            "value": "Both halves, assembled and tested, with switches, keycaps and the contour-line trackpad skin fitted; tenting legs. No cable."
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "settings": {
+        "eyebrow": "cat specs.txt",
+        "heading": "At a glance",
+        "color_scheme": "scheme-3",
+        "padding_top": 44,
+        "padding_bottom": 44,
+        "columns": "3"
+      }
+    },
+    "faq": {
+      "type": "collapsible-content",
+      "blocks": {
+        "q1": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "When does it ship?",
+            "icon": "none",
+            "row_content": "<p>It is in stock and dispatched the same week from Bengaluru. Shipping is free across India.</p>"
+          }
+        },
+        "q2": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "I've never used a split keyboard. Will I manage?",
+            "icon": "none",
+            "row_content": "<p>Yes. The stagger and thumb keys feel odd for a few days; most people are back to their usual speed within two weeks. You get a starter layout and <a href=\"/pages/firmware\">a short guide</a>, and you can ask us anything.</p>"
+          }
+        },
+        "q3": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "There is no number row. Where are the numbers?",
+            "icon": "none",
+            "row_content": "<p>On a layer. Hold a thumb key and the keys under your hand become numbers, symbols or navigation. The board runs RMK, open-source firmware, and you remap it in Vial: plug in over USB-C, click a key, choose what it does. The change is live, with nothing to flash. <a href=\"/pages/firmware\">Keymap and firmware guide.</a></p>"
+          }
+        },
+        "q4": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What does the trackpad do?",
+            "icon": "none",
+            "row_content": "<p>Move the pointer, tap to click, two-finger tap for a right click, two-finger scroll, tap and hold to drag. While the pointer moves, the left thumb keys become left, right and middle click, two keys step the pointer speed up or down, and holding another slows it for fine work. A touch also wakes the board from sleep. For drawing or gaming, keep a mouse.</p>"
+          }
+        },
+        "q5": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What if something goes wrong? What's the warranty?",
+            "icon": "none",
+            "row_content": "<p>Twelve months from dispatch, the same warranty as every Parix board, covering defects in the board, controller, display, trackpad, sockets and case under normal use. We build it in our own workshop, so we can fix it: the controller and every switch are socketed, so most fixes are a part, not a board. We cover return shipping within India. Changing switches, keycaps or the keymap does not affect the warranty. <a href=\"/pages/warranty\">Full terms.</a></p>"
+          }
+        },
+        "q6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is there a cable in the box?",
+            "icon": "none",
+            "row_content": "<p>No. Any USB-C cable charges each half and connects the board to Vial. Day to day it runs over Bluetooth with no cable.</p>"
+          }
+        },
+        "q7": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Is it a Corne?",
+            "icon": "none",
+            "row_content": "<p>Yes, in layout. The Parix 42 is based on the open-source Corne V4 PCB, in our own case, with a trackpad, tenting legs and RMK firmware.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7"
+      ],
+      "settings": {
+        "caption": "man parix-42",
+        "heading": "Questions",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "color_scheme": "scheme-1",
+        "container_color_scheme": "scheme-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "buy_anchor": {
+      "type": "p52-anchor",
+      "settings": {
+        "anchor_id": "p52-buy"
+      }
+    },
+    "f4b": {
+      "type": "p52-feature",
+      "blocks": {
+        "r2": {
+          "type": "row",
+          "settings": {
+            "label": "Click",
+            "value": "Tap to click; two-finger tap for right click"
+          }
+        },
+        "r3": {
+          "type": "row",
+          "settings": {
+            "label": "Scroll",
+            "value": "Two fingers"
+          }
+        },
+        "r4": {
+          "type": "row",
+          "settings": {
+            "label": "Drag",
+            "value": "Tap, then hold"
+          }
+        },
+        "r5": {
+          "type": "row",
+          "settings": {
+            "label": "Pointer",
+            "value": "Speed in nine steps; hold a key to slow it for fine work"
+          }
+        }
+      },
+      "block_order": [
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "settings": {
+        "anchor": "p42-trackpad",
+        "eyebrow": "01 / trackpad",
+        "heading": "Point, scroll, click. <strong>Without leaving home row.</strong>",
+        "text": "<p>A multi-touch trackpad sits beside your right index finger. While the pointer moves, the left thumb keys become mouse buttons.</p>",
+        "shot_note": "",
+        "media_position": "left",
+        "full_bleed": false,
+        "color_scheme": "scheme-3",
+        "cta_label": "",
+        "cta_link": "",
+        "padding_top": 44,
+        "padding_bottom": 44,
+        "image": "shopify://shop_images/parix-42-right-half-trackpad-black-white.jpg",
+        "trim": true,
+        "image_asset": "p42-photo-trackpad.jpg"
+      }
+    },
+    "other_board": {
+      "type": "parix-showcase",
+      "settings": {
+        "product": "parix-52-wireless-low-profile-split-keyboard",
+        "link": "/products/parix-52-wireless-low-profile-split-keyboard",
+        "price": "₹21,999",
+        "lead_in": "Need more keys?",
+        "eyebrow": "Pre-order · ships in 3–4 weeks",
+        "heading": "Parix 52. <strong>The split ergonomic keyboard.</strong>",
+        "cta_label": "Shop now",
+        "image": "shopify://shop_images/parix-52-hero-black-topdown.jpg",
+        "media_caption": "The first unit, filmed in the workshop.",
+        "tone": "dark",
+        "color_scheme": "scheme-3",
+        "padding_bottom": 48,
+        "video_url": "https://cdn.shopify.com/s/files/1/0977/5451/3696/files/parix-52-hero-home-topdown-720p.mp4?v=1792399208"
+      }
+    },
+    "p42buy": {
+      "type": "main-product",
+      "blocks": {
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": false
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "In stock, dispatched the same week. Free shipping across India. 12-month warranty.",
+            "text_style": "body"
+          }
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "none"
+          }
+        }
+      },
+      "block_order": [
+        "price",
+        "text",
+        "variant_picker",
+        "buy_buttons"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-3",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "stacked",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 24,
+        "padding_bottom": 44
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "bar",
+    "buy_anchor",
+    "p42buy",
+    "f4b",
+    "f1",
+    "f2",
+    "specs",
+    "faq",
+    "other_board"
+  ]
+}

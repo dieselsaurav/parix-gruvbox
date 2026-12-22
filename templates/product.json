@@ -61,6 +61,12 @@
           "settings": {
             "share_label": "Share"
           }
+        },
+        "closed_orders": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{%- render 'parix-closed-orders' -%}"
+          }
         }
       },
       "block_order": [
@@ -68,6 +74,7 @@
         "caption",
         "price",
         "checkout_meta",
+        "closed_orders",
         "variant_picker",
         "buy_buttons",
         "description",

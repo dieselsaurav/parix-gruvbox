@@ -1,0 +1,45 @@
+{%- comment -%}
+  Shown on the default product template when nothing on the product can be ordered
+  (every variant tracked at 0 / DENY). Points to the Parix 42 and takes an email
+  address (Shopify customer form, tagged parix-42-list). Buying controls are hidden;
+  price, photos and description stay. Schema.org availability is left to Dawn (OutOfStock).
+{%- endcomment -%}
+{%- liquid
+  assign parix_next_handle = 'parix-42-wireless-low-profile-split-keyboard'
+  assign parix_show_closed = false
+  if product.available == false and product.handle != parix_next_handle
+    assign parix_show_closed = true
+  endif
+-%}
+{%- if parix_show_closed -%}
+  <div class="parix-closed">
+    <h2 class="parix-closed__heading h3">Closed to new orders</h2>
+    <p class="parix-closed__text">The Parix 42 is the board we build now.</p>
+    <a class="button button--primary parix-closed__button" href="{{ routes.root_url }}products/{{ parix_next_handle }}">See the Parix 42</a>
+    {%- form 'customer', id: 'ParixClosedForm', class: 'parix-closed__form' -%}
+      <input type="hidden" name="contact[tags]" value="newsletter, parix-42-list">
+      {%- if form.posted_successfully? -%}
+        <p class="parix-closed__note" tabindex="-1" autofocus>Thanks. We'll write to you from the workshop.</p>
+      {%- else -%}
+        <label class="parix-closed__label" for="ParixClosedEmail">News from the workshop, by email</label>
+        <div class="parix-closed__row">
+          <input id="ParixClosedEmail" class="parix-closed__input" type="email" name="contact[email]" value="{{ form.email }}" autocomplete="email" autocapitalize="off" autocorrect="off" placeholder="you@example.com" required>
+          <button type="submit" class="button button--secondary">Notify me</button>
+        </div>
+        {%- if form.errors -%}<p class="parix-closed__note">{{ form.errors.translated_fields.email | capitalize }} {{ form.errors.messages.email }}</p>{%- endif -%}
+      {%- endif -%}
+    {%- endform -%}
+  </div>
+  <style>
+    .parix-closed { margin: 2.4rem 0; padding: 2.4rem; border: 1px solid rgba(var(--color-foreground), 0.22); border-radius: 0.6rem; background: rgba(var(--color-foreground), 0.03); }
+    .parix-closed__heading { margin: 0 0 0.8rem; }
+    .parix-closed__text { margin: 0 0 1.8rem; font-size: 1.6rem; }
+    .parix-closed__button { margin-bottom: 2.4rem; }
+    .parix-closed__label { display: block; margin: 0 0 0.8rem; font-family: var(--font-mono-family); font-size: 1.2rem; letter-spacing: 0.06em; color: rgba(var(--color-foreground), 0.65); }
+    .parix-closed__row { display: flex; flex-wrap: wrap; gap: 1rem; }
+    .parix-closed__input { flex: 1 1 22rem; min-height: 4.5rem; padding: 0 1.4rem; font: inherit; color: rgb(var(--color-foreground)); background: rgb(var(--color-background)); border: 1px solid rgba(var(--color-foreground), 0.35); border-radius: 0.4rem; }
+    .parix-closed__note { margin: 1rem 0 0; font-size: 1.4rem; }
+    /* Nothing can be ordered here: hide the buying controls and the Sold out badge, keep price, photos and description. */
+    .product__info-container:has(.parix-closed) :is(variant-selects, product-form, .product-form, .product-form__quantity, .parix-meta--product, .price__badge-sold-out) { display: none !important; }
+  </style>
+{%- endif -%}

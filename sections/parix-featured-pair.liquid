@@ -1,0 +1,74 @@
+{{ 'section-parix-home.css' | asset_url | stylesheet_tag }}
+<div class="pxh pxh-pair page-width">
+  <div class="pxh-pair__top">
+    <h1 class="pxh-pair__title">{{ section.settings.heading }}</h1>
+    {%- if section.settings.aside != blank -%}
+      <p class="pxh-pair__aside">{{ section.settings.aside | newline_to_br }}</p>
+    {%- endif -%}
+  </div>
+  <div class="pxh-pair__grid">
+    {%- for block in section.blocks -%}
+      {%- liquid
+        assign p = block.settings.product
+        assign url = block.settings.link
+        assign price = block.settings.price
+        if p != blank and p.available != nil
+          assign url = p.url
+          assign price = p.price | money_without_trailing_zeros | replace: 'Rs. ', '₹' | replace: 'Rs.', '₹'
+        endif
+        assign chips = block.settings.chips | split: ','
+      -%}
+      <article class="pxh-card" {{ block.shopify_attributes }}>
+        <a class="pxh-card__media" href="{{ url }}" tabindex="-1" aria-hidden="true">
+          {%- if block.settings.badge != blank -%}<span class="pxh-card__badge">{{ block.settings.badge | escape }}</span>{%- endif -%}
+          {%- if block.settings.label != blank -%}<span class="pxh-card__label">{{ block.settings.label | escape }}</span>{%- endif -%}
+          {%- if block.settings.image != blank -%}
+            {{ block.settings.image | image_url: width: 1600 | image_tag: widths: '600, 900, 1200, 1600', sizes: '(min-width: 990px) 640px, 100vw', alt: block.settings.name, loading: 'eager' }}
+          {%- elsif block.settings.image_asset != blank -%}
+            <img src="{{ block.settings.image_asset | asset_url }}" alt="{{ block.settings.name | escape }}" width="1920" height="822" loading="eager">
+          {%- endif -%}
+        </a>
+        <div class="pxh-card__body">
+          <h2 class="pxh-card__name"><a href="{{ url }}">{{ block.settings.name | escape }}</a></h2>
+          <p class="pxh-card__tag">{{ block.settings.tagline | escape }}</p>
+          {%- if chips.size > 0 -%}
+            <ul class="pxh-card__chips" role="list">{%- for c in chips -%}<li>{{ c | strip | escape }}</li>{%- endfor -%}</ul>
+          {%- endif -%}
+          <div class="pxh-card__buy">
+            <div>
+              <div class="pxh-card__price">{{ price }}</div>
+              <div class="pxh-card__status">{{ block.settings.status | escape }}</div>
+            </div>
+            <a class="pxh-btn" href="{{ url }}">{{ block.settings.cta_label | escape }}<span aria-hidden="true"> →</span></a>
+          </div>
+        </div>
+      </article>
+    {%- endfor -%}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Parix featured pair",
+  "settings": [
+    { "type": "inline_richtext", "id": "heading", "label": "Headline", "info": "Bold text sits on a red key.", "default": "Split keyboards, built by <strong>hand.</strong>" },
+    { "type": "textarea", "id": "aside", "label": "Small lines beside the headline" }
+  ],
+  "blocks": [
+    { "type": "model", "name": "Keyboard", "limit": 2, "settings": [
+      { "type": "product", "id": "product", "label": "Product", "info": "Supplies price and link once the product is active." },
+      { "type": "url", "id": "link", "label": "Link (used while the product is a draft)" },
+      { "type": "text", "id": "price", "label": "Price (used while the product is a draft)" },
+      { "type": "text", "id": "name", "label": "Name" },
+      { "type": "text", "id": "tagline", "label": "Tagline" },
+      { "type": "text", "id": "chips", "label": "Feature chips, comma separated" },
+      { "type": "text", "id": "status", "label": "Stock status" },
+      { "type": "text", "id": "badge", "label": "Badge (optional)" },
+      { "type": "text", "id": "label", "label": "Small label, top right (optional)" },
+      { "type": "text", "id": "cta_label", "label": "Button label", "default": "Shop now" },
+      { "type": "image_picker", "id": "image", "label": "Picture" },
+      { "type": "text", "id": "image_asset", "label": "Picture: theme asset name (used if no picture is chosen)" }
+    ] }
+  ],
+  "presets": [ { "name": "Parix featured pair" } ]
+}
+{% endschema %}

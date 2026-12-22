@@ -4,10 +4,10 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="theme-color" content="#282828">
+    <meta name="theme-color" content="#111111">
     <link rel="canonical" href="{{ canonical_url }}">
 
-    <link rel="icon" type="image/svg+xml" href="{{ 'favicon.svg' | asset_url }}">
+    <link rel="icon" type="image/svg+xml" href="{{ 'parix-icon-p.svg' | asset_url }}">
 
     {%- comment -%}
       No preconnect to fonts.shopifycdn.com: the picker fonts are never
@@ -291,6 +291,10 @@
 
     {{ 'base.css' | asset_url | stylesheet_tag }}
     {{ 'parix-overrides.css' | asset_url | stylesheet_tag }}
+    {{ 'parix-clean.css' | asset_url | stylesheet_tag }}
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    {{ 'parix-light.css' | asset_url | stylesheet_tag }}
     <link rel="stylesheet" href="{{ 'component-cart-items.css' | asset_url }}" media="print" onload="this.media='all'">
 
     {%- if settings.cart_type == 'drawer' -%}

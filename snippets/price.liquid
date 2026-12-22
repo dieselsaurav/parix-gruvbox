@@ -38,6 +38,13 @@
   if target == product and product.price_varies
     assign money_price = 'products.product.price.from_price_html' | t: price: money_price
   endif
+
+  comment
+    One price style across the store: ₹12,999, as on the flagship sections (was Rs. 12,999.00).
+  endcomment
+  assign money_price = money_price | replace: 'Rs. ', '₹' | replace: 'Rs.', '₹' | remove: '.00'
+  assign money_price_min = money_price_min | replace: 'Rs. ', '₹' | replace: 'Rs.', '₹' | remove: '.00'
+  assign money_price_max = money_price_max | replace: 'Rs. ', '₹' | replace: 'Rs.', '₹' | remove: '.00'
 -%}
 
 {%- unless target == null and placeholder == null -%}
