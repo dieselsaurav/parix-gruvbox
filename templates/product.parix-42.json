@@ -17,7 +17,8 @@
         "color_scheme": "scheme-3",
         "image": "shopify://shop_images/parix-42-hero-black-topdown-white.jpg",
         "compact": true,
-        "image_asset": "p42-photo-hero.jpg"
+        "image_asset": "p42-photo-hero.jpg",
+        "image_alt": "Parix 42 split keyboard, both halves side by side, black with two yellow keys, trackpad on the right half"
       }
     },
     "bar": {
@@ -46,7 +47,8 @@
         "padding_bottom": 44,
         "image": "shopify://shop_images/parix-42-left-half-black-white.jpg",
         "trim": true,
-        "image_asset": "p42-photo-left.jpg"
+        "image_asset": "p42-photo-left.jpg",
+        "image_alt": "Left half of the Parix 42: three rows of six keys, three thumb keys and the OLED display"
       }
     },
     "f2": {
@@ -68,7 +70,8 @@
         "padding_bottom": 44,
         "image": "shopify://shop_images/parix-42-pair-wide-black-white.jpg",
         "trim": true,
-        "image_asset": "p42-photo-side.jpg"
+        "image_asset": "p42-photo-side.jpg",
+        "image_alt": "Both halves of the Parix 42 from the side, raised on their magnetic tenting legs"
       }
     },
     "specs": {
@@ -174,7 +177,7 @@
         "s12"
       ],
       "settings": {
-        "eyebrow": "cat specs.txt",
+        "eyebrow": "",
         "heading": "At a glance",
         "color_scheme": "scheme-3",
         "padding_top": 44,
@@ -252,7 +255,7 @@
         "q7"
       ],
       "settings": {
-        "caption": "man parix-42",
+        "caption": "",
         "heading": "Questions",
         "heading_size": "h1",
         "heading_alignment": "left",
@@ -325,7 +328,8 @@
         "padding_bottom": 44,
         "image": "shopify://shop_images/parix-42-right-half-trackpad-black-white.jpg",
         "trim": true,
-        "image_asset": "p42-photo-trackpad.jpg"
+        "image_asset": "p42-photo-trackpad.jpg",
+        "image_alt": "An index finger on the Parix 42's multi-touch trackpad, the hand resting on the keys"
       }
     },
     "other_board": {

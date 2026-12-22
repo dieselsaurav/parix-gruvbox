@@ -10,7 +10,7 @@
         {%- if section.settings.video_url != blank -%}
           <video autoplay muted loop playsinline preload="metadata" poster="{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1500 }}{% endif %}"><source src="{{ section.settings.video_url }}" type="video/mp4"></video>
         {%- elsif section.settings.image_asset != blank -%}
-          <img src="{{ section.settings.image_asset | asset_url }}" alt="{{ section.settings.heading | strip_html | escape }}" width="1800" height="1200" loading="lazy">
+          <img src="{{ section.settings.image_asset | asset_url }}" alt="{{ section.settings.image_alt | default: section.settings.heading | strip_html | escape }}" width="1800" height="1200" loading="lazy">
         {%- elsif section.settings.image != blank -%}
           {%- assign media_alt = section.settings.image.alt | default: section.settings.heading | strip_html -%}
           {{ section.settings.image | image_url: width: 1800 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600, 900, 1200, 1800', alt: media_alt }}
@@ -51,6 +51,7 @@
     { "type": "richtext", "id": "text", "default": "<p>Two or three sentences. One idea per section.</p>", "label": "Text" },
     { "type": "image_picker", "id": "image", "label": "Image" },
     { "type": "text", "id": "image_asset", "label": "Theme asset file name (used instead of the image)" },
+    { "type": "text", "id": "image_alt", "label": "Picture description (for the theme asset)" },
     { "type": "text", "id": "video_url", "label": "MP4 video URL (optional, replaces image)" },
     { "type": "text", "id": "shot_note", "label": "Placeholder shot note (shown until an image is set)" },
     { "type": "text", "id": "media_caption", "label": "Caption over the image (e.g. Engineering render)" },
