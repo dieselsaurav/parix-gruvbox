@@ -106,7 +106,7 @@
           "type": "row",
           "settings": {
             "label": "Trackpad",
-            "value": "Azoteq TPS43, 43 × 40 mm, right half"
+            "value": "Multi-touch, 43 × 40 mm, right half"
           }
         },
         "s6": {
@@ -314,7 +314,7 @@
         "anchor": "p42-trackpad",
         "eyebrow": "01 / trackpad",
         "heading": "Point, scroll, click. <strong>Without leaving home row.</strong>",
-        "text": "<p>An Azoteq TPS43 trackpad sits beside your right index finger. While the pointer moves, the left thumb keys become mouse buttons.</p>",
+        "text": "<p>A multi-touch trackpad sits beside your right index finger. While the pointer moves, the left thumb keys become mouse buttons.</p>",
         "shot_note": "",
         "media_position": "left",
         "full_bleed": false,
