@@ -102,3 +102,5 @@ body [id$="buy"] .product-form__input.product-form__input--pill input[type='radi
 /* footer: logo above the links */
 .footer .footer__content-top::before, .footer > .footer__content-bottom:first-child::before { content: ''; display: block; width: 18rem; height: 3.4rem; margin: 0 auto 2.8rem; background: url("parix-logo-keycaps-corner.svg") center / contain no-repeat; }
 .footer { padding-top: 5.6rem; margin-top: 4rem; border-top: 1px solid #d9d7d0; }
+/* no terminal prompt in the top bar */
+.announcement-bar__prefix { display: none; }
