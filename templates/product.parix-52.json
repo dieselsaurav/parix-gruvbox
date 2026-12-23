@@ -169,7 +169,7 @@
         "s12"
       ],
       "settings": {
-        "eyebrow": "cat specs.txt",
+        "eyebrow": "",
         "heading": "At a glance",
         "color_scheme": "scheme-3",
         "padding_top": 44,
@@ -256,7 +256,7 @@
         "q7"
       ],
       "settings": {
-        "caption": "man parix-52",
+        "caption": "",
         "heading": "Questions",
         "heading_size": "h1",
         "heading_alignment": "left",

@@ -25,7 +25,7 @@
           {%- if block.settings.image != blank -%}
             {{ block.settings.image | image_url: width: 1600 | image_tag: widths: '600, 900, 1200, 1600', sizes: '(min-width: 990px) 640px, 100vw', alt: block.settings.name, loading: 'eager' }}
           {%- elsif block.settings.image_asset != blank -%}
-            <img src="{{ block.settings.image_asset | asset_url }}" alt="{{ block.settings.name | escape }}" width="1920" height="822" loading="eager">
+            <img src="{{ block.settings.image_asset | asset_url }}" alt="{{ block.settings.image_alt | default: block.settings.name | escape }}" width="1920" height="822" loading="eager"{% if forloop.first %} fetchpriority="high"{% endif %}>
           {%- endif -%}
         </a>
         <div class="pxh-card__body">
@@ -66,7 +66,8 @@
       { "type": "text", "id": "label", "label": "Small label, top right (optional)" },
       { "type": "text", "id": "cta_label", "label": "Button label", "default": "Shop now" },
       { "type": "image_picker", "id": "image", "label": "Picture" },
-      { "type": "text", "id": "image_asset", "label": "Picture: theme asset name (used if no picture is chosen)" }
+      { "type": "text", "id": "image_asset", "label": "Picture: theme asset name (used if no picture is chosen)" },
+      { "type": "text", "id": "image_alt", "label": "Picture description" }
     ] }
   ],
   "presets": [ { "name": "Parix featured pair" } ]

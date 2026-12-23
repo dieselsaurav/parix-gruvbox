@@ -34,7 +34,7 @@
         "columns_mobile": "2",
         "padding_top": 72,
         "padding_bottom": 48,
-        "eyebrow": "~/parix/keyboards/other",
+        "eyebrow": "",
         "show_description": false
       }
     },
@@ -54,7 +54,8 @@
             "badge": "New",
             "label": "01 / 42 keys",
             "cta_label": "Shop now",
-            "image_asset": "p42-home.jpg"
+            "image_asset": "p42-home.jpg",
+            "image_alt": "Parix 42 wireless split keyboard, both halves, black with two yellow keys and a trackpad on the right half"
           }
         },
         "p52": {
@@ -69,7 +70,8 @@
             "status": "Pre-order · ships in 3–4 weeks",
             "label": "02 / 52 keys",
             "cta_label": "Shop now",
-            "image_asset": "p52-home.jpg"
+            "image_asset": "p52-home.jpg",
+            "image_alt": "Parix 52 wireless split keyboard, both halves from above, black keycaps with a number row"
           }
         }
       },

@@ -83,8 +83,9 @@
           assign breadcrumb_collection = product.collections.first
         endif
       -%}
-      <span class="product__title-eyebrow">~/{% if breadcrumb_collection -%}
-        <a href="{{ breadcrumb_collection.url }}">{{ breadcrumb_collection.handle }}</a>/{%- endif -%}{{ product.handle }}</span>
+      {%- if breadcrumb_collection -%}
+        <span class="product__title-eyebrow"><a href="{{ breadcrumb_collection.url }}">{{ breadcrumb_collection.title | escape }}</a></span>
+      {%- endif -%}
       <h1 class="product__header-title">{{ product.title | escape }}</h1>
     </header>
     {%- endunless -%}
