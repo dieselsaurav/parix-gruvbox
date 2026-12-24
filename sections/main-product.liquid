@@ -739,8 +739,27 @@
       endif
     -%}
 
+    {%- comment -%}
+      Shopify writes the product structured data. Shipping and returns are added to every
+      offer here: free shipping within India, the days before dispatch set on this section,
+      2 to 7 days in transit, and no returns for a change of mind (the refund policy).
+    {%- endcomment -%}
+    {%- liquid
+      assign parix_handling_min = section.settings.handling_days_min | default: 21
+      assign parix_handling_max = section.settings.handling_days_max | default: 28
+      if section.settings.handling_days_min == 0
+        assign parix_handling_min = 0
+      endif
+      if parix_handling_max < parix_handling_min
+        assign parix_handling_max = parix_handling_min
+      endif
+      assign parix_currency = cart.currency.iso_code | json
+    -%}
+    {%- capture parix_offer_extra -%}
+      "@type":"Offer","shippingDetails":{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":0,"currency":{{ parix_currency }}},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"IN"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":{{ parix_handling_min }},"maxValue":{{ parix_handling_max }},"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":2,"maxValue":7,"unitCode":"DAY"}}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"IN","returnPolicyCategory":"https://schema.org/MerchantReturnNotPermitted"}
+    {%- endcapture -%}
     <script type="application/ld+json">
-      {{ product | structured_data }}
+      {{ product | structured_data | replace: '"@type":"Offer"', parix_offer_extra }}
     </script>
   </div>
 </product-info>
@@ -2245,6 +2264,22 @@
       "id": "enable_video_looping",
       "default": false,
       "label": "t:sections.main-product.settings.enable_video_looping.label"
+    },
+    {
+      "type": "header",
+      "content": "Dispatch time (for Google)"
+    },
+    {
+      "type": "number",
+      "id": "handling_days_min",
+      "label": "Days before dispatch, shortest",
+      "default": 21
+    },
+    {
+      "type": "number",
+      "id": "handling_days_max",
+      "label": "Days before dispatch, longest",
+      "default": 28
     },
     {
       "type": "header",
