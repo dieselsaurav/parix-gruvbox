@@ -10,25 +10,36 @@
     <link rel="icon" type="image/svg+xml" href="{{ 'parix-icon-p.svg' | asset_url }}">
 
     {%- comment -%}
-      No preconnect to fonts.shopifycdn.com: the picker fonts are never
-      rendered (parix-overrides.css reassigns the family variables to the
-      self-hosted Iosevka faces), and their font_face/preload emissions were
-      removed below. Opening a connection to a host we never fetch from is the
-      same waste those removals set out to fix.
+      No preconnect to fonts.shopifycdn.com or to Google Fonts: every font the
+      site renders is a theme asset (see the font-face rules below).
     {%- endcomment -%}
 
+    {%- comment -%}
+      /collections/all is Shopify's built-in list of every product. It has no admin
+      record, so its title ("Products") and empty description cannot be edited there;
+      they are set here instead.
+    {%- endcomment -%}
+    {%- liquid
+      assign seo_title = page_title
+      assign seo_description = page_description
+      if request.page_type == 'collection' and collection.handle == 'all'
+        assign seo_title = 'All Keyboards and Keycaps | Parix.in'
+        assign seo_description = 'Every Parix product in one place: wireless split keyboards and keycap sets, hand-built in Bengaluru. 12-month warranty, free shipping across India.'
+      endif
+    -%}
+
     <title>
-      {{ page_title }}
+      {{ seo_title }}
       {%- if current_tags %} &ndash; tagged "{{ current_tags | join: ', ' }}"{% endif -%}
       {%- if current_page != 1 %} &ndash; Page {{ current_page }}{% endif -%}
-      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+      {%- unless seo_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
     </title>
 
-    {% if page_description %}
-      <meta name="description" content="{{ page_description | escape }}">
+    {% if seo_description %}
+      <meta name="description" content="{{ seo_description | escape }}">
     {% endif %}
 
-    {% render 'meta-tags' %}
+    {% render 'meta-tags', seo_title: seo_title, seo_description: seo_description %}
 
     <script src="{{ 'constants.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'pubsub.js' | asset_url }}" defer="defer"></script>
@@ -45,47 +56,47 @@
 
     {% style %}
       {%- comment -%}
-        The Shopify font-picker faces (IBM Plex) are intentionally NOT emitted.
-        parix-overrides.css reassigns --font-body-family / --font-heading-family
-        to Iosevka, so nothing on the site ever rendered in Plex — the files were
-        downloaded, and two of them preloaded at high priority, purely as waste.
-        See also the removed preloads below.
+        Inter (400 to 700) and Bricolage Grotesque 700, served from the theme's own
+        assets. They used to come from Google Fonts, which cost a render-blocking
+        stylesheet request and two extra connections on every page. Same files,
+        same unicode ranges as Google served; the latin-ext files carry the rupee sign.
+        The Shopify font-picker faces are still not emitted: parix-light.css sets
+        every font family variable to these two.
       {%- endcomment -%}
 
       @font-face {
-        font-family: 'Iosevka Slab';
-        src: url('{{ "iosevka-slab-regular.woff2" | asset_url }}') format('woff2');
-        font-weight: 400;
+        font-family: 'Inter';
+        src: url('{{ "inter-latin-ext.woff2" | asset_url }}') format('woff2');
+        font-weight: 400 700;
         font-style: normal;
         font-display: swap;
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
       }
       @font-face {
-        font-family: 'Iosevka Slab';
-        src: url('{{ "iosevka-slab-bold.woff2" | asset_url }}') format('woff2');
+        font-family: 'Inter';
+        src: url('{{ "inter-latin.woff2" | asset_url }}') format('woff2');
+        font-weight: 400 700;
+        font-style: normal;
+        font-display: swap;
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+      }
+      @font-face {
+        font-family: 'Bricolage Grotesque';
+        src: url('{{ "bricolage-grotesque-700-latin-ext.woff2" | asset_url }}') format('woff2');
         font-weight: 700;
         font-style: normal;
+        font-stretch: 100%;
         font-display: swap;
+        unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
       }
       @font-face {
-        font-family: 'Iosevka Aile';
-        src: url('{{ "iosevka-aile-regular.woff2" | asset_url }}') format('woff2');
-        font-weight: 400;
-        font-style: normal;
-        font-display: swap;
-      }
-      @font-face {
-        font-family: 'Iosevka Aile';
-        src: url('{{ "iosevka-aile-italic.woff2" | asset_url }}') format('woff2');
-        font-weight: 400;
-        font-style: italic;
-        font-display: swap;
-      }
-      @font-face {
-        font-family: 'Iosevka Aile';
-        src: url('{{ "iosevka-aile-bold.woff2" | asset_url }}') format('woff2');
+        font-family: 'Bricolage Grotesque';
+        src: url('{{ "bricolage-grotesque-700-latin.woff2" | asset_url }}') format('woff2');
         font-weight: 700;
         font-style: normal;
+        font-stretch: 100%;
         font-display: swap;
+        unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
       }
 
       {% for scheme in settings.color_schemes -%}
@@ -292,8 +303,6 @@
     {{ 'base.css' | asset_url | stylesheet_tag }}
     {{ 'parix-overrides.css' | asset_url | stylesheet_tag }}
     {{ 'parix-clean.css' | asset_url | stylesheet_tag }}
-    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     {{ 'parix-light.css' | asset_url | stylesheet_tag }}
     <link rel="stylesheet" href="{{ 'component-cart-items.css' | asset_url }}" media="print" onload="this.media='all'">
 
@@ -306,14 +315,13 @@
     {%- endif -%}
 
     {%- comment -%}
-      Picker-font preloads removed: they fetched IBM Plex at high priority on
-      every page and competed with the Iosevka preloads below, which are the
-      faces actually rendered.
+      The two faces used above the fold on every page. The latin-ext files load
+      only when a page needs a character from them.
     {%- endcomment -%}
 
     {% comment %}theme-check-disable AssetPreload{% endcomment %}
-    <link rel="preload" as="font" href="{{ 'iosevka-slab-regular.woff2' | asset_url }}" type="font/woff2" crossorigin>
-    <link rel="preload" as="font" href="{{ 'iosevka-aile-regular.woff2' | asset_url }}" type="font/woff2" crossorigin>
+    <link rel="preload" as="font" href="{{ 'inter-latin.woff2' | asset_url }}" type="font/woff2" crossorigin>
+    <link rel="preload" as="font" href="{{ 'bricolage-grotesque-700-latin.woff2' | asset_url }}" type="font/woff2" crossorigin>
     {% comment %}theme-check-enable AssetPreload{% endcomment %}
 
     {%- if localization.available_countries.size > 1 or localization.available_languages.size > 1 -%}

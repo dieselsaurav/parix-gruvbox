@@ -39,7 +39,25 @@
   </div>
   <a class="pxs__media" href="{{ show_url }}" tabindex="-1" aria-hidden="true">
     {%- if section.settings.video_url != blank -%}
-      <video autoplay muted loop playsinline preload="metadata" poster="{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1500 }}{% endif %}"><source src="{{ section.settings.video_url }}" type="video/mp4"></video>
+      {%- comment -%} The clip is fetched and played only when this section scrolls near the screen, and paused when it leaves. Before that, without JS, or with reduced motion, the poster picture shows. {%- endcomment -%}
+      <video muted loop playsinline preload="none" poster="{% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 1500 }}{% endif %}"><source src="{{ section.settings.video_url }}" type="video/mp4"></video>
+      <script>
+        (function () {
+          var v = document.currentScript.previousElementSibling;
+          if (!('IntersectionObserver' in window)) { return; }
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { return; }
+          new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                var p = v.play();
+                if (p && p.catch) { p.catch(function () {}); }
+              } else {
+                v.pause();
+              }
+            });
+          }, { rootMargin: '200px 0px' }).observe(v);
+        })();
+      </script>
     {%- elsif section.settings.image != blank -%}
       {{ section.settings.image | image_url: width: 3200 | image_tag: loading: img_loading, sizes: '(min-width: 1600px) 1600px, 100vw', widths: '750, 1100, 1500, 2000, 2400, 3200', alt: media_alt }}
       {%- if section.settings.intro_video_url != blank -%}
