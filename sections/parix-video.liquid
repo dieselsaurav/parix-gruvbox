@@ -1,0 +1,94 @@
+{%- comment -%}
+  A YouTube video that loads only when the visitor presses play.
+  Until then the page shows a picture from the theme's assets, so nothing from YouTube is fetched on page load.
+{%- endcomment -%}
+{%- if section.settings.youtube_id != blank -%}
+{{ 'section-p52.css' | asset_url | stylesheet_tag }}
+{%- style -%}
+  .section-{{ section.id }}-padding { padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px; padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px; }
+  @media screen and (min-width: 750px) { .section-{{ section.id }}-padding { padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px; } }
+  .parix-video__frame { position: relative; aspect-ratio: 16 / 9; border-radius: 0.8rem; overflow: hidden; background: rgba(var(--color-foreground), 0.06); }
+  .parix-video__link { display: block; width: 100%; height: 100%; }
+  .parix-video__frame img, .parix-video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; object-fit: cover; }
+  .parix-video__play { position: absolute; left: 50%; top: 50%; width: 8.4rem; height: 8.4rem; margin: -4.2rem 0 0 -4.2rem; border-radius: 50%; background: #D92B2B; display: flex; align-items: center; justify-content: center; box-shadow: 0 0.6rem 2.4rem rgba(0, 0, 0, 0.25); transition: transform var(--duration-short, 0.1s) ease; }
+  .parix-video__play svg { width: 3rem; height: 3rem; margin-left: 0.4rem; fill: #fff; }
+  .parix-video__link:hover .parix-video__play { transform: scale(1.06); }
+  .parix-video__link:focus-visible { outline: 0.3rem solid #D92B2B; outline-offset: -0.3rem; }
+  .parix-video__note { margin: 1.2rem 0 0; font-size: 1.4rem; color: rgba(var(--color-foreground), 0.65); }
+  @media screen and (max-width: 749px) { .parix-video__play { width: 6.4rem; height: 6.4rem; margin: -3.2rem 0 0 -3.2rem; } .parix-video__play svg { width: 2.4rem; height: 2.4rem; } }
+  @media (prefers-reduced-motion: reduce) { .parix-video__play { transition: none; } }
+{%- endstyle -%}
+{%- assign video_title = section.settings.video_title | default: section.settings.heading | strip_html -%}
+<section id="{{ section.settings.anchor | default: section.id }}" class="parix-video color-{{ section.settings.color_scheme }} gradient">
+  <div class="page-width section-{{ section.id }}-padding">
+    {%- if section.settings.heading != blank -%}<h2 class="p52-heading h1">{{ section.settings.heading }}</h2>{%- endif -%}
+    <div class="parix-video__frame">
+      <a class="parix-video__link" href="https://www.youtube.com/watch?v={{ section.settings.youtube_id | url_encode }}" data-parix-video="{{ section.settings.youtube_id | escape }}" data-title="{{ video_title | escape }}" aria-label="Play video: {{ video_title | escape }}">
+        {%- if section.settings.poster_asset != blank -%}
+          <img src="{{ section.settings.poster_asset | asset_url }}" alt="{{ section.settings.poster_alt | default: video_title | escape }}" width="1280" height="720" loading="lazy">
+        {%- endif -%}
+        <span class="parix-video__play" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 3.5v17l14-8.5z"/></svg></span>
+      </a>
+    </div>
+    {%- if section.settings.note != blank -%}<p class="parix-video__note">{{ section.settings.note | escape }}</p>{%- endif -%}
+  </div>
+</section>
+<script>
+  (function () {
+    var link = document.querySelector('#shopify-section-{{ section.id }} [data-parix-video]');
+    if (!link) return;
+    link.addEventListener('click', function (event) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      var frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(link.dataset.parixVideo) + '?autoplay=1&rel=0&playsinline=1';
+      frame.title = link.dataset.title;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      link.replaceWith(frame);
+      frame.focus();
+    });
+  })();
+</script>
+{%- if section.settings.upload_date != blank and section.settings.poster_asset != blank -%}
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": {{ video_title | json }},
+    "description": {{ section.settings.video_description | default: video_title | json }},
+    "thumbnailUrl": {{ section.settings.poster_asset | asset_url | prepend: 'https:' | json }},
+    "uploadDate": {{ section.settings.upload_date | json }},
+    {%- if section.settings.duration != blank %}
+    "duration": {{ section.settings.duration | json }},
+    {%- endif %}
+    "embedUrl": {{ 'https://www.youtube.com/embed/' | append: section.settings.youtube_id | json }}
+  }
+</script>
+{%- endif -%}
+{%- endif -%}
+{% schema %}
+{
+  "name": "Parix video",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": { "templates": ["product", "index", "page"] },
+  "settings": [
+    { "type": "text", "id": "anchor", "label": "Anchor id (for in-page links)" },
+    { "type": "inline_richtext", "id": "heading", "default": "See it in use", "label": "Heading" },
+    { "type": "text", "id": "youtube_id", "label": "YouTube video id", "info": "The part after youtu.be/ in the video's link." },
+    { "type": "text", "id": "poster_asset", "label": "Picture shown before play (theme asset file name)", "info": "A 16:9 picture, 1280 × 720." },
+    { "type": "text", "id": "poster_alt", "label": "Picture description" },
+    { "type": "text", "id": "note", "label": "Line under the video (optional)" },
+    { "type": "header", "content": "Details for Google" },
+    { "type": "text", "id": "video_title", "label": "Video title" },
+    { "type": "textarea", "id": "video_description", "label": "Video description" },
+    { "type": "text", "id": "upload_date", "label": "Date posted", "info": "For example 2026-12-28T00:00:00+05:30" },
+    { "type": "text", "id": "duration", "label": "Length", "info": "For example PT2M7S for 2 minutes 7 seconds" },
+    { "type": "color_scheme", "id": "color_scheme", "default": "scheme-1", "label": "Color scheme" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding top", "default": 44 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 120, "step": 4, "unit": "px", "label": "Padding bottom", "default": 44 }
+  ],
+  "presets": [ { "name": "Parix video" } ]
+}
+{% endschema %}
