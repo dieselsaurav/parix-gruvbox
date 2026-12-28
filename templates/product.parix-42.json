@@ -402,6 +402,24 @@
         "padding_top": 24,
         "padding_bottom": 44
       }
+    },
+    "p42video": {
+      "type": "parix-video",
+      "settings": {
+        "anchor": "p42-video",
+        "heading": "See the Parix 42 in use",
+        "youtube_id": "QGaAPPvE0lg",
+        "poster_asset": "p42-video-poster.jpg",
+        "poster_alt": "Both halves of the Parix 42 split keyboard, with the trackpad on the right half",
+        "note": "",
+        "video_title": "Parix 42: a wireless split keyboard with a trackpad",
+        "video_description": "A two-minute look at the Parix 42: a wireless, low-profile split keyboard with forty-two keys and a multi-touch trackpad beside the right index finger. Hand-built in Bengaluru.",
+        "upload_date": "2026-12-28T00:00:00+05:30",
+        "duration": "PT2M7S",
+        "color_scheme": "scheme-3",
+        "padding_top": 20,
+        "padding_bottom": 44
+      }
     }
   },
   "order": [
@@ -409,6 +427,7 @@
     "bar",
     "buy_anchor",
     "p42buy",
+    "p42video",
     "f4b",
     "f1",
     "f2",
